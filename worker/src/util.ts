@@ -59,7 +59,17 @@ export async function bump(env: Env, metric: string, n = 1): Promise<void> {
 }
 
 /** Counts a hit in a fixed window and throws 429 when over the cap. */
+/** Browser tests run every request from one address; they may turn limits off, but only with the AI mocked. */
+export function limitsOffForTest(env: Env): boolean {
+  return limitsOff(env);
+}
+
+function limitsOff(env: Env): boolean {
+  return env.AI_MODE === 'mock' && env.TEST_NO_LIMITS === '1';
+}
+
 export async function windowLimit(env: Env, bucket: string, windowKey: string, cap: number): Promise<void> {
+  if (limitsOff(env)) return;
   const row = await env.DB.prepare(
     'INSERT INTO limits_window (bucket, window, n) VALUES (?, ?, 1) ON CONFLICT(bucket, window) DO UPDATE SET n = n + 1 RETURNING n',
   )
@@ -73,7 +83,7 @@ export function hourKey(): string {
 }
 
 export async function burst(env: Env, key: string): Promise<void> {
-  if (!env.BURST) return;
+  if (!env.BURST || limitsOff(env)) return;
   try {
     const r = await env.BURST.limit({ key });
     if (!r.success) throw new HttpError(429, 'rate_limited', 'Too many requests. Wait a minute.');

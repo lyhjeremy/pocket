@@ -42,19 +42,31 @@ export function toMinor(amount: number | null | undefined, currency: string | nu
   return Number.isSafeInteger(v) && v > 0 ? v : null;
 }
 
-export function draftFromT1(out: T1Output, members: MemberRef[], meId: string | null, today: string): Draft {
+const DOLLARS = new Set(['USD', 'HKD', 'TWD', 'SGD', 'AUD', 'CAD', 'NZD', 'MXN']);
+
+/** A "$" in the sentence with a non-dollar currency is a guess the person must check ("$640" in Tokyo). */
+export function dollarMismatch(sentence: string, currency: string | null): boolean {
+  return /\$/.test(sentence) && currency !== null && !DOLLARS.has(currency);
+}
+
+export function draftFromT1(out: T1Output, members: MemberRef[], meId: string | null, today: string, sentence = ''): Draft {
   const unsure = new Set(out.unsure.map((u) => u.toLowerCase()));
   const notes: string[] = [];
   const payer_id = resolveMember(out.payer, members, meId);
   if (!payer_id) unsure.add('payer');
   const currency = out.currency && isCurrency(out.currency.toUpperCase()) ? out.currency.toUpperCase() : null;
-  if (!currency) unsure.add('currency');
+  if (!currency || dollarMismatch(sentence, currency)) unsure.add('currency');
   const amount_minor = toMinor(out.amount, currency);
   if (amount_minor === null) unsure.add('amount');
   const date = out.date && isValidIso(out.date) ? out.date : today;
-  const mode = out.split_mode ?? 'equal';
+  let mode = out.split_mode ?? 'equal';
   let split: Draft['split'] = [];
   const entries = Object.entries(out.split ?? {});
+  // Models sometimes put each person's amount where a weight belongs. Values that add up to the total are amounts.
+  const vals = entries.map(([, v]) => v);
+  if (mode !== 'exact' && vals.length > 1 && out.amount && Math.abs(vals.reduce((a, b) => a + b, 0) - out.amount) < 0.005 && vals.some((v) => v > 1)) {
+    mode = vals.every((v) => Math.abs(v - vals[0]) < 0.005) ? 'equal' : 'exact';
+  }
   for (const [name, v] of entries) {
     const id = resolveMember(name, members, meId);
     if (!id) {
@@ -66,7 +78,7 @@ export function draftFromT1(out: T1Output, members: MemberRef[], meId: string | 
     if (mode === 'exact') {
       const m = toMinor(v, currency);
       split.push({ member_id: id, amount_minor: m ?? 0 });
-    } else split.push({ member_id: id, weight: Math.max(1, Math.round(v)) });
+    } else split.push({ member_id: id, weight: mode === 'equal' ? 1 : Math.max(1, Math.round(v)) });
   }
   if (split.length === 0) {
     split = members.map((m) => ({ member_id: m.id, weight: 1 }));

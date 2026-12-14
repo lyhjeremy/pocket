@@ -1,14 +1,14 @@
 name = "pocket-api"
 main = "src/index.ts"
-compatibility_date = "2026-12-01"
+compatibility_date = "2026-08-01"
 workers_dev = true
 preview_urls = false
 
 [vars]
 ALLOWED_ORIGINS = "https://lyhjeremy.com"
-MODEL_PARSE = "@cf/qwen/qwen3-30b-a3b-fp8"
-MODEL_NAME = "@cf/qwen/qwen3-30b-a3b-fp8"
-MODEL_EXPLAIN = "@cf/qwen/qwen3-30b-a3b-fp8"
+MODEL_PARSE = "@cf/google/gemma-4-26b-a4b-it"
+MODEL_NAME = "@cf/google/gemma-4-26b-a4b-it"
+MODEL_EXPLAIN = "@cf/google/gemma-4-26b-a4b-it"
 GEMINI_MODEL = "gemini-flash-latest"
 AI_MODE = "live"
 DEV_ROUTES = "0"
@@ -16,7 +16,7 @@ DEV_ROUTES = "0"
 [[d1_databases]]
 binding = "DB"
 database_name = "pocket"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "54c2abd8-ccb4-4d8e-86bf-e99f40f55eef"
 migrations_dir = "migrations"
 
 [ai]

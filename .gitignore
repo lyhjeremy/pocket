@@ -9,3 +9,4 @@ playwright-report/
 eval/.cache/
 *.log
 .DS_Store
+app/public/fonts/

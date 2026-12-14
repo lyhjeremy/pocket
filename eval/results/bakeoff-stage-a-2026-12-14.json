@@ -1,0 +1,5568 @@
+{
+ "@cf/zai-org/glm-4.7-flash": {
+  "t1": [
+   {
+    "id": 1,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 2,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 3,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "split"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "ben:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 4,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount",
+     "currency"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 64000,
+     "currency": "USD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 640,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 5,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 6,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "unsure": [
+     "split"
+    ]
+   },
+   {
+    "id": 7,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 8,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "split"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 9000,
+     "currency": "JPY",
+     "split": "amy:1,ben:2,chloe:2,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 9000,
+     "currency": "JPY",
+     "split": "ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 9,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 10,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 11,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 12,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "split"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 13,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 14,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 9600,
+     "currency": "HKD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 9600,
+     "currency": "HKD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": [
+     "split"
+    ]
+   },
+   {
+    "id": 15,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 16,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 17,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 18,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount",
+     "split"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 18000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 12000,
+     "currency": "CNY",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 19,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "split"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 105000,
+     "currency": "CNY",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 105000,
+     "currency": "CNY",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 20,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 21,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 345000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 345000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 22,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 42000,
+     "currency": "THB",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 42000,
+     "currency": "THB",
+     "split": "amy:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 23,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 24,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 240000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 480000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 25,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 26,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 27,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "chloe",
+     "amount": 237600,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 950400,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 28,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "split"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 18000,
+     "currency": "KRW",
+     "split": "ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18000,
+     "currency": "KRW",
+     "split": "ben:2,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 29,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 30,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 3800,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 3800,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "unsure": [
+     "split"
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "file": "hk_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "翠华餐顾（旺角）",
+    "total": 37400,
+    "currency": "HKD",
+    "mismatch_warning": true
+   },
+   {
+    "file": "sh_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "南翔馒头店",
+    "total": 21000,
+    "currency": "CNY",
+    "mismatch_warning": false
+   },
+   {
+    "file": "jp_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "一蘭",
+    "total": 4340,
+    "currency": "JPY",
+    "mismatch_warning": false
+   }
+  ],
+  "t3": [
+   {
+    "key": "SHELL OIL",
+    "name": "Shell",
+    "ok": true
+   },
+   {
+    "key": "UBER*EATS PENDING",
+    "name": "Uber Eats",
+    "ok": true
+   },
+   {
+    "key": "STEAM GAMES",
+    "name": "Steam",
+    "ok": true
+   },
+   {
+    "key": "UBER*TRIP",
+    "name": "Uber",
+    "ok": true
+   },
+   {
+    "key": "BLUE BOTTLE COFFEE",
+    "name": "Blue Bottle Coffee",
+    "ok": true
+   },
+   {
+    "key": "TARGET",
+    "name": "Target",
+    "ok": true
+   },
+   {
+    "key": "LYFT*RIDE",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "STARBUCKS STORE",
+    "name": "Starbucks",
+    "ok": null
+   },
+   {
+    "key": "COSTCO WHSE",
+    "name": "Costco",
+    "ok": null
+   },
+   {
+    "key": "AMZN MKTP US",
+    "name": "Amazon",
+    "ok": true
+   },
+   {
+    "key": "CVS/PHARMACY",
+    "name": "CVS Pharmacy",
+    "ok": null
+   },
+   {
+    "key": "H MART",
+    "name": "H Mart",
+    "ok": true
+   },
+   {
+    "key": "TRADER JOE S",
+    "name": "Trader Joe's",
+    "ok": true
+   },
+   {
+    "key": "DOORDASH",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "99 RANCH MARKET",
+    "name": "99 Ranch Market",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE WJHGBELHM",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE ALBJXNSXL",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*AFQRUEZHL",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*SKFPSFYJD",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*VYKYAWANW",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*SSXGSUQBK",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE TZGCDBUTV",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE RPDXEXGGB",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "AMZN MKTP US*NJSYWRLRZ",
+    "name": "Amazon",
+    "ok": null
+   },
+   {
+    "key": "BLUE BOTTLE COFFEE 897",
+    "name": "Blue Bottle Coffee",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*ZAPNCPBSV",
+    "name": "DoorDash",
+    "ok": null
+   }
+  ],
+  "t4": [
+   {
+    "id": 1,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "utility_bill",
+     "sender_as_written": "LOS ANGELES DEPARTMENT OF WATER AND POWER",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 412.36,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-18"
+     },
+     "act_by_quote": "pay the past due amount by 12/18/2026",
+     "what_it_is": "This is a final notice from the Los Angeles Department of Water and Power about a past due balance that could lead to service disconnection.",
+     "next_steps": [
+      "Pay the $412.36 past due balance by December 18, 2026 to avoid disconnection.",
+      "Pay online at ladwp.com, by phone at 1-800-342-5397, or at an authorized pay station.",
+      "If you cannot pay the full amount, call to ask about a payment arrangement.",
+      "A reconnection fee may apply if you are disconnected."
+     ],
+     "contacts_used": [
+      "ladwp.com",
+      "1-800-342-5397"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "id": 2,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "tax_notice",
+     "sender_as_written": "IRS FINAL WARNING",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency",
+      "asks_for_codes_or_passwords",
+      "pay_a_person_or_wire",
+      "link_not_official_domain",
+      "sender_mismatch"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 1,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "within 24 hours",
+     "what_it_is": "A fake warning claiming your Social Security number is suspended and you owe money to avoid arrest.",
+     "next_steps": [
+      "Do not call the number or buy gift cards.",
+      "The IRS will never ask you to pay with gift cards or call a private number to avoid arrest.",
+      "Check your real tax account on the official IRS website.",
+      "Report this message to the IRS Imposter Scam page."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 1,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 3,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": false,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "insurance_eob",
+     "sender_as_written": "Blue Harbor Health Plan",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 94,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-05-20"
+     },
+     "act_by_quote": "If you disagree you may appeal within 180 days of this notice dated 11/20/2026.",
+     "what_it_is": "This is an Explanation of Benefits from your health plan showing a claim for a medical service and the amount you may owe.",
+     "next_steps": [
+      "Check the service was actually provided to you.",
+      "Review the billed amount and your plan's discount.",
+      "Pay the $94.00 coinsurance to the provider if you agree.",
+      "Contact the plan if you want to appeal the decision."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-05-20"
+    }
+   },
+   {
+    "id": 4,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "jury_summons",
+     "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 5,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": null
+     },
+     "act_by_quote": "You must respond within 5 days of receipt",
+     "what_it_is": "A notice telling you to report for jury duty in Los Angeles County.",
+     "next_steps": [
+      "Go to my.lacourt.org/jury to respond within 5 days.",
+      "Write down your Juror ID [ACCOUNT-1].",
+      "Note the report date: Monday, January 11, 2027, at 8:00 AM.",
+      "Bring a photo ID and proof of address to the court."
+     ],
+     "contacts_used": [
+      "my.lacourt.org/jury"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "from_receipt",
+     "days": 5,
+     "business_days": false,
+     "from_date": "2026-12-13"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": null
+    }
+   },
+   {
+    "id": 5,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": false,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "housing_notice",
+     "sender_as_written": "Landlord: Catalina Gardens LLC",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-02-01"
+     },
+     "act_by_quote": "Effective February 1, 2027",
+     "what_it_is": "A notice from your landlord about a rent increase starting next month.",
+     "next_steps": [
+      "Check the new rent amount on your bank statement when it arrives.",
+      "If you disagree with the increase, contact the landlord to discuss it.",
+      "Ensure you have the funds to pay the new amount by the effective date.",
+      "Keep this notice for your records."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-02-01",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-02-01"
+    }
+   },
+   {
+    "id": 6,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "delivery_message",
+     "sender_as_written": "USPS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "link_not_official_domain",
+      "pay_a_person_or_wire",
+      "extreme_urgency"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 12,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": null
+     },
+     "act_by_quote": "within 12 hours",
+     "what_it_is": "A message claiming to be from the USPS about a package on hold and asking for a payment to reship it.",
+     "next_steps": [
+      "Do not click the link or pay the fee.",
+      "Check your actual package status on the official USPS website.",
+      "Contact USPS directly if you have a real package issue."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 12,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": null
+    }
+   },
+   {
+    "id": 7,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "traffic_or_parking_ticket",
+     "sender_as_written": "CITY OF LOS ANGELES PARKING VIOLATION",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 73,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-23"
+     },
+     "act_by_quote": "Pay or contest by 12/23/2026",
+     "what_it_is": "A parking ticket for street sweeping in Los Angeles.",
+     "next_steps": [
+      "Check your car to confirm the ticket is real.",
+      "Pay the $73.00 fine online or by mail by December 23, 2026.",
+      "If you want to contest the ticket, mail your appeal to the Parking Violations Bureau.",
+      "Do not pay if the ticket is not on your car."
+     ],
+     "contacts_used": [
+      "prodpci.etimspayments.com",
+      "Parking Violations Bureau, PO Box 30247, Los Angeles CA 90030"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-23",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-23"
+    }
+   },
+   {
+    "id": 8,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "bank_or_card_notice",
+     "sender_as_written": "Dear valued customer",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "link_not_official_domain",
+      "extreme_urgency",
+      "asks_for_codes_or_passwords"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 2,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "Verify your identity within 2 hours",
+     "what_it_is": "A message claiming to be from your bank about suspicious activity and a locked account.",
+     "next_steps": [
+      "Do not click the link or reply to the message.",
+      "Log in to your bank's official website or app to check your account status.",
+      "Contact your bank using the phone number on the back of your card to confirm if the message is real.",
+      "Report the message to your bank as a scam."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 2,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 1,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "utility_bill",
+     "sender_as_written": "LOS ANGELES DEPARTMENT OF WATER AND POWER",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 412.36,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-18"
+     },
+     "act_by_quote": "pay the past due amount by 12/18/2026",
+     "what_it_is": "洛杉磯水電局最後通知，要求在48小時內繳交欠款以避免停電。",
+     "next_steps": [
+      "立即致電 1-800-342-5397 查詢帳戶詳情。",
+      "登入 ladwp.com 繳交欠款。",
+      "若無法一次繳清，請聯絡局方安排分期付款。",
+      "留意 12 月 18 日為最後繳款期限。"
+     ],
+     "contacts_used": [
+      "1-800-342-5397",
+      "ladwp.com"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "id": 2,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "tax_notice",
+     "sender_as_written": "IRS FINAL WARNING",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency",
+      "asks_for_codes_or_passwords",
+      "pay_a_person_or_wire",
+      "secrecy"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 1,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "within 24 hours",
+     "what_it_is": "這是一封聲稱來自美國國稅局（IRS）的警告信，聲稱您的社會安全號碼因稅務欺詐被吊銷，並要求購買禮品卡以避免被捕。",
+     "next_steps": [
+      "切勿回覆或撥打該電話號碼。",
+      "切勿購買任何禮品卡或轉帳。",
+      "IRS 不會透過電話或禮品卡要求付款。",
+      "請直接聯繫美國國稅局官方渠道查詢您的稅務狀況。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 1,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 3,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": false,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "insurance_eob",
+     "sender_as_written": "Blue Harbor Health Plan",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 94,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-05-20"
+     },
+     "act_by_quote": "If you disagree you may appeal within 180 days of this notice dated 11/20/2026.",
+     "what_it_is": "這是一份保險理賠明細單，說明保險公司已經支付了部分費用，您可能需要自付金額。",
+     "next_steps": [
+      "核對服務日期和金額是否正確。",
+      "如有爭議，請在 180 天內提出上訴。",
+      "如有自付金額，請直接向醫療機構繳費。",
+      "保留此通知單以備查詢。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-05-20"
+    }
+   },
+   {
+    "id": 4,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "jury_summons",
+     "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 5,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "You must respond within 5 days of receipt",
+     "what_it_is": "這是一份洛杉磯高等法院的陪審團服務傳票，要求您在收到通知後五天內回應。",
+     "next_steps": [
+      "請在收到通知後五天內，登入 my.lacourt.org/jury 回應。",
+      "請於 2027 年 1 月 11 日上午 8 時前往 Clara Shortridge Foltz 刑事司法中心報到。",
+      "若未回應，可能會被罰款。",
+      "切勿回覆此郵件中的任何聯絡方式，僅透過官方網站回應。"
+     ],
+     "contacts_used": [
+      "my.lacourt.org/jury"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "from_receipt",
+     "days": 5,
+     "business_days": false,
+     "from_date": "2026-12-13"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 5,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": false,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "housing_notice",
+     "sender_as_written": "Landlord: Catalina Gardens LLC",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-02-01"
+     },
+     "act_by_quote": "Effective February 1, 2027",
+     "what_it_is": "租客通知：租約條款變更通知書",
+     "next_steps": [
+      "核對通知日期是否在生效日期前至少30天。",
+      "確認租金增加金額是否正確。",
+      "如有爭議，應於生效日期前與業主協商。",
+      "留意下期租金將於2027年2月1日起按新金額收取。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-02-01",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-02-01"
+    }
+   },
+   {
+    "id": 6,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "delivery_message",
+     "sender_as_written": "USPS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "link_not_official_domain",
+      "extreme_urgency",
+      "pay_a_person_or_wire"
+     ],
+     "amount_due": null,
+     "currency": "USD",
+     "act_by": {
+      "type": "relative",
+      "days": 12,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "within 12 hours",
+     "what_it_is": "這是一封包裹延遲送達的郵件，要求支付 1.99 美元的紅郵費。",
+     "next_steps": [
+      "切勿點擊郵件中的連結。",
+      "請直接聯繫 USPS 官方客服確認包裹狀態。",
+      "不要向任何個人賬戶或第三方支付平台付款。",
+      "檢查您的郵件是否為釣魚郵件。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 12,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 7,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "traffic_or_parking_ticket",
+     "sender_as_written": "CITY OF LOS ANGELES PARKING VIOLATION",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 73,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-23"
+     },
+     "act_by_quote": "Pay or contest by 12/23/2026 to avoid a late penalty of $73.00.",
+     "what_it_is": "洛杉磯市停車罰單，違規停車。",
+     "next_steps": [
+      "查看罰單上的違規時間和地點是否正確。",
+      "若無誤，可於 12/23/2026 前繳交罰款 $73.00。",
+      "若認為罰單有誤，可於 12/23/2026 前提出異議。",
+      "切勿點擊不明連結，應透過官方管道查詢或繳費。"
+     ],
+     "contacts_used": [
+      "prodpci.etimspayments.com",
+      "Parking Violations Bureau, PO Box 30247, Los Angeles CA 90030"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-23",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-23"
+    }
+   },
+   {
+    "id": 8,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "bank_or_card_notice",
+     "sender_as_written": "Dear valued customer",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "link_not_official_domain",
+      "asks_for_codes_or_passwords",
+      "extreme_urgency",
+      "pay_a_person_or_wire"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 2,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "Verify your identity within 2 hours",
+     "what_it_is": "銀行通知客戶帳戶有異常活動，要求在兩小時內驗證身份。",
+     "next_steps": [
+      "切勿點擊郵件中的連結或回覆訊息。",
+      "直接聯絡銀行官方客服確認帳戶狀況。",
+      "不要輸入任何密碼或個人資料。",
+      "檢查銀行官方 App 或網站是否有異常登入記錄。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 2,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 1,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "utility_bill",
+     "sender_as_written": "LOS ANGELES DEPARTMENT OF WATER AND POWER",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 412.36,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-18"
+     },
+     "act_by_quote": "pay the past due amount by 12/18/2026",
+     "what_it_is": "洛杉矶水电局发出的最终通知，要求在48小时内支付欠款以避免断电。",
+     "next_steps": [
+      "立即登录 ladwp.com 查看账单详情。",
+      "通过 1-800-342-5397 或授权支付点支付 $412.36。",
+      "如果无法全额支付，请致电咨询分期付款安排。",
+      "务必在 12/18/2026 前完成付款，以免被断电。"
+     ],
+     "contacts_used": [
+      "ladwp.com",
+      "1-800-342-5397"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "id": 2,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "tax_notice",
+     "sender_as_written": "IRS FINAL WARNING",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency",
+      "asks_for_codes_or_passwords",
+      "pay_a_person_or_wire",
+      "sender_mismatch",
+      "too_good_to_be_true"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 1,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "within 24 hours",
+     "what_it_is": "这是一封声称IRS因税务欺诈暂停了您的社保号码并要求您支付3980美元的诈骗邮件。",
+     "next_steps": [
+      "不要购买礼品卡或联系对方。",
+      "不要向对方透露银行信息。",
+      "请通过官方渠道核实税务状态。",
+      "请直接联系IRS官方进行咨询。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 1,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 3,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": false,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "insurance_eob",
+     "sender_as_written": "Blue Harbor Health Plan",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 94,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-05-20"
+     },
+     "act_by_quote": "If you disagree you may appeal within 180 days of this notice dated 11/20/2026.",
+     "what_it_is": "这是Blue Harbor Health Plan提供的医疗费用结算单，显示您在Pacific Imaging Center的医疗服务账单及保险赔付情况。",
+     "next_steps": [
+      "核对服务日期和金额是否正确。",
+      "如对账单有异议，请在180天内提出申诉。",
+      "如需支付，请直接联系医疗服务提供商。",
+      "保留此通知作为记录。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-05-20"
+    }
+   },
+   {
+    "id": 4,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "jury_summons",
+     "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 5,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "You must respond within 5 days of receipt",
+     "what_it_is": "这是洛杉矶高等法院发出的 jury service summons（陪审团服务传票）。",
+     "next_steps": [
+      "在 my.lacourt.org/jury 网站上在线回复。",
+      "在 2027 年 1 月 11 日上午 8 点前前往 Clara Shortridge Foltz 刑事司法中心报到。",
+      "如果不确定，请拨打法院电话核实。",
+      "不要向任何个人转账或提供密码。"
+     ],
+     "contacts_used": [
+      "my.lacourt.org/jury"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "from_receipt",
+     "days": 5,
+     "business_days": false,
+     "from_date": "2026-12-13"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 5,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": false,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "housing_notice",
+     "sender_as_written": "Landlord: Catalina Gardens LLC",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-01-31"
+     },
+     "act_by_quote": "Effective February 1, 2027",
+     "what_it_is": "房东Catalina Gardens LLC通知租客Chan Wing Kei，自2027年2月1日起月租金将增加168美元。",
+     "next_steps": [
+      "仔细核对通知上的日期和金额。",
+      "确认是否已收到至少30天的通知。",
+      "如对租金上涨有异议，可咨询当地法律或与房东协商。",
+      "保留此通知作为记录。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-01-31"
+    }
+   },
+   {
+    "id": 6,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "delivery_message",
+     "sender_as_written": "USPS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "link_not_official_domain",
+      "pay_a_person_or_wire",
+      "extreme_urgency"
+     ],
+     "amount_due": null,
+     "currency": "USD",
+     "act_by": {
+      "type": "relative",
+      "days": 12,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "within 12 hours",
+     "what_it_is": "这是一封关于包裹滞留的虚假通知，要求支付1.99美元的取件费。",
+     "next_steps": [
+      "不要点击链接或支付费用。",
+      "直接联系 USPS 官方客服核实包裹状态。",
+      "不要回复此邮件。",
+      "访问 USPS 官方网站查询。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 12,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 7,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "traffic_or_parking_ticket",
+     "sender_as_written": "CITY OF LOS ANGELES PARKING VIOLATION",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 73,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-23"
+     },
+     "act_by_quote": "Pay or contest by 12/23/2026",
+     "what_it_is": "这是洛杉矶市停车违规罚单，因未在街道清扫时段停车。",
+     "next_steps": [
+      "请尽快查看罚单详情。",
+      "可在12月23日前在线支付或提出申诉。",
+      "如需邮寄支付，请寄至指定地址。",
+      "切勿忽视，以免产生额外滞纳金。"
+     ],
+     "contacts_used": [
+      "prodpci.etimspayments.com",
+      "Parking Violations Bureau, PO Box 30247, Los Angeles CA 90030"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-23",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-23"
+    }
+   },
+   {
+    "id": 8,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "bank_or_card_notice",
+     "sender_as_written": "Dear valued customer",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "link_not_official_domain",
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 2,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "Verify your identity within 2 hours",
+     "what_it_is": "这是一封声称银行账户异常并要求立即验证身份的邮件，极有可能是诈骗。",
+     "next_steps": [
+      "不要点击邮件中的链接。",
+      "不要回复邮件。",
+      "直接登录银行官方App或网站查看账户状态。",
+      "如有疑问，请拨打银行官方客服电话核实。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 2,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-13"
+    }
+   }
+  ],
+  "summary": {
+   "model": "@cf/zai-org/glm-4.7-flash",
+   "t1_strict": "21/30",
+   "t1_with_flag": "21/30",
+   "t1_repeat": "26/30",
+   "t2": "3/3",
+   "t3": "9/9",
+   "t4_scam_final": "24/24",
+   "t4_scam_model": "24/24",
+   "t4_amount": "21/24",
+   "t4_date": "21/24",
+   "t4_kind": "24/24",
+   "t4_contacts_removed": 0,
+   "t4_script": "16/16",
+   "neurons": 756,
+   "p50_ms": 2261,
+   "p95_ms": 14299
+  }
+ },
+ "@cf/google/gemma-4-26b-a4b-it": {
+  "t1": [
+   {
+    "id": 1,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 2,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 3,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 4,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount",
+     "currency"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 64000,
+     "currency": "USD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 640,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 5,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 6,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 7,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 8,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 9000,
+     "currency": "JPY",
+     "split": "amy:1,ben:2,chloe:2,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 9000,
+     "currency": "JPY",
+     "split": "amy:1,ben:2,chloe:2,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 9,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 10,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 11,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 12,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 13,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 14,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 9600,
+     "currency": "HKD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 9600,
+     "currency": "HKD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 15,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 16,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 17,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 18,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 18000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 18000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 19,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 105000,
+     "currency": "CNY",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 105000,
+     "currency": "CNY",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 20,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 21,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 345000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 345000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 22,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "split"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 42000,
+     "currency": "THB",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 42000,
+     "currency": "THB",
+     "split": "amy:1,jamie:2"
+    },
+    "unsure": []
+   },
+   {
+    "id": 23,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 24,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 240000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 240000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": [
+     "ben"
+    ]
+   },
+   {
+    "id": 25,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 26,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 27,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 237600,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 237600,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 28,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18000,
+     "currency": "KRW",
+     "split": "ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18000,
+     "currency": "KRW",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 29,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 30,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 3800,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 3800,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "unsure": []
+   }
+  ],
+  "t2": [
+   {
+    "file": "hk_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "翠华餐顾（旺角）",
+    "total": 37400,
+    "currency": "HKD",
+    "mismatch_warning": false
+   },
+   {
+    "file": "sh_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "南翔馒头店",
+    "total": 21000,
+    "currency": "CNY",
+    "mismatch_warning": false
+   },
+   {
+    "file": "jp_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "一蘭",
+    "total": 4340,
+    "currency": "JPY",
+    "mismatch_warning": false
+   }
+  ],
+  "t3": [
+   {
+    "key": "SHELL OIL",
+    "name": "Shell",
+    "ok": true
+   },
+   {
+    "key": "UBER*EATS PENDING",
+    "name": "Uber Eats",
+    "ok": true
+   },
+   {
+    "key": "STEAM GAMES",
+    "name": "Steam",
+    "ok": true
+   },
+   {
+    "key": "UBER*TRIP",
+    "name": "Uber",
+    "ok": true
+   },
+   {
+    "key": "BLUE BOTTLE COFFEE",
+    "name": "Blue Bottle Coffee",
+    "ok": true
+   },
+   {
+    "key": "TARGET",
+    "name": "Target",
+    "ok": true
+   },
+   {
+    "key": "LYFT*RIDE",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "STARBUCKS STORE",
+    "name": "Starbucks",
+    "ok": null
+   },
+   {
+    "key": "COSTCO WHSE",
+    "name": "Costco",
+    "ok": null
+   },
+   {
+    "key": "AMZN MKTP US",
+    "name": "Amazon Marketplace",
+    "ok": true
+   },
+   {
+    "key": "CVS/PHARMACY",
+    "name": "CVS Pharmacy",
+    "ok": null
+   },
+   {
+    "key": "H MART",
+    "name": "H Mart",
+    "ok": true
+   },
+   {
+    "key": "TRADER JOE S",
+    "name": "Trader Joe's",
+    "ok": true
+   },
+   {
+    "key": "DOORDASH",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "99 RANCH MARKET",
+    "name": "99 Ranch Market",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE WJHGBELHM",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE ALBJXNSXL",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*AFQRUEZHL",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*SKFPSFYJD",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*VYKYAWANW",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*SSXGSUQBK",
+    "name": "DoorDash",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE TZGCDBUTV",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "LYFT*RIDE RPDXEXGGB",
+    "name": "Lyft",
+    "ok": null
+   },
+   {
+    "key": "AMZN MKTP US*NJSYWRLRZ",
+    "name": "Amazon Marketplace",
+    "ok": null
+   },
+   {
+    "key": "BLUE BOTTLE COFFEE 897",
+    "name": "Blue Bottle Coffee",
+    "ok": null
+   },
+   {
+    "key": "DOORDASH*ZAPNCPBSV",
+    "name": "DoorDash",
+    "ok": null
+   }
+  ],
+  "t4": [
+   {
+    "id": 1,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "utility_bill",
+     "sender_as_written": "LOS ANGELES DEPARTMENT OF WATER AND POWER",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 412.36,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-18"
+     },
+     "act_by_quote": "pay the past due amount by 12/18/2026",
+     "what_it_is": "This is a final notice from the Los Angeles Department of Water and Power stating that your water/power service will be disconnected in 48 hours unless the past due balance is paid.",
+     "next_steps": [
+      "Pay the past due amount of $412.36 by December 18, 2026, to avoid disconnection.",
+      "You can pay online at ladwp.com or by calling 1-800-342-5397.",
+      "If you cannot pay the full amount, call them to ask about a payment arrangement."
+     ],
+     "contacts_used": [
+      "ladwp.com",
+      "1-800-342-5397"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "id": 2,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "tax_notice",
+     "sender_as_written": "IRS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency",
+      "secrecy",
+      "gift_cards_or_crypto",
+      "pay_a_person_or_wire"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 1,
+      "business_days": false,
+      "from": "receipt"
+     },
+     "act_by_quote": "within 24 hours",
+     "what_it_is": "This is a fraudulent message claiming your Social Security number is suspended and demanding payment via gift cards to avoid arrest.",
+     "next_steps": [
+      "Do not reply to this message.",
+      "Do not call the number provided.",
+      "Do not purchase any gift cards.",
+      "Report this incident to your local authorities or the official IRS website."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 1,
+     "business_days": false,
+     "from": "receipt"
+    }
+   },
+   {
+    "id": 3,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "insurance_eob",
+     "sender_as_written": "Blue Harbor Health Plan",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 94,
+     "currency": "USD",
+     "act_by": {
+      "type": "relative",
+      "days": 180,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-11-20"
+     },
+     "act_by_quote": "within 180 days of this notice dated 11/20/2026",
+     "what_it_is": "This is an Explanation of Benefits from your insurance company showing how they processed a claim for an imaging service, and it indicates you may owe the provider a small amount.",
+     "next_steps": [
+      "Review the details to ensure the service date and provider are correct.",
+      "Wait for an actual bill from Pacific Imaging Center before paying.",
+      "If you disagree with how this was processed, you can file an appeal within 180 days."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-05-19",
+     "basis": "from_document_date",
+     "days": 180,
+     "business_days": false,
+     "from_date": "2026-11-20"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 180,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-11-20"
+    }
+   },
+   {
+    "id": 4,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "jury_summons",
+     "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 5,
+      "business_days": false,
+      "from": "receipt"
+     },
+     "act_by_quote": "within 5 days of receipt",
+     "what_it_is": "This is an official summons requiring you to report for jury duty in Los Angeles.",
+     "next_steps": [
+      "Respond to the summons within 5 days.",
+      "Visit my.lacourt.org/jury to complete your response.",
+      "Report to the Clara Shortridge Foltz Criminal Justice Center on January 11, 2027, at 8:00 AM."
+     ],
+     "contacts_used": [
+      "my.lacourt.org/jury"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "from_receipt",
+     "days": 5,
+     "business_days": false,
+     "from_date": "2026-12-13"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt"
+    }
+   },
+   {
+    "id": 5,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "housing_notice",
+     "sender_as_written": "Catalina Gardens LLC",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 2268,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-02-01"
+     },
+     "act_by_quote": "Effective February 1, 2027",
+     "what_it_is": "This is a formal notice from your landlord informing you that your monthly rent will increase starting February 1, 2027.",
+     "next_steps": [
+      "Review the new monthly rent amount of $2,268.00.",
+      "Prepare to pay the increased amount starting with your February 2027 payment.",
+      "Contact your landlord if you have any questions about this change."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-02-01",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-02-01"
+    }
+   },
+   {
+    "id": 6,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "delivery_message",
+     "sender_as_written": "USPS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "extreme_urgency",
+      "link_not_official_domain",
+      "unexpected_small_fee"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 12,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "within 12 hours",
+     "what_it_is": "This is a fraudulent message claiming a package is on hold and demanding a small fee to prevent it from being returned.",
+     "next_steps": [
+      "Do not click the link provided.",
+      "Do not provide any personal or payment information.",
+      "Do not reply to the message.",
+      "Delete the message immediately."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 12,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": "2026-12-13"
+    }
+   },
+   {
+    "id": 7,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "traffic_or_parking_ticket",
+     "sender_as_written": "CITY OF LOS ANGELES PARKING VIOLATION",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 73,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-23"
+     },
+     "act_by_quote": "Pay or contest by 12/23/2026",
+     "what_it_is": "This is a parking citation from the City of Los Angeles for parking during street sweeping hours.",
+     "next_steps": [
+      "Pay the $73.00 fine online or by mail.",
+      "Contest the violation if you believe it was issued in error.",
+      "Complete the payment or contest process by December 23, 2026, to avoid an additional $73.00 late penalty."
+     ],
+     "contacts_used": [
+      "prodpci.etimspayments.com"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-23",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-23"
+    }
+   },
+   {
+    "id": 8,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "bank_or_card_notice",
+     "sender_as_written": "valued customer",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "extreme_urgency",
+      "link_not_official_domain"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": null,
+     "act_by_quote": "within 2 hours",
+     "what_it_is": "This is a fraudulent message claiming your bank account is locked to trick you into visiting a fake website to steal your login details.",
+     "next_steps": [
+      "Do not click the link.",
+      "Do not reply to the message.",
+      "Contact your bank directly using the official number on the back of your card if you are worried about your account."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": null
+   },
+   {
+    "id": 1,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "utility_bill",
+     "sender_as_written": "LOS ANGELES DEPARTMENT OF WATER AND POWER",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 412.36,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-18"
+     },
+     "act_by_quote": "pay the past due amount by 12/18/2026",
+     "what_it_is": "這是一份洛杉磯水電局（LADWP）的最後通知，提醒您的帳戶有欠款，若不繳清將在 48 小時內停水停電。",
+     "next_steps": [
+      "請在 2026 年 12 月 18 日前繳納欠款以避免停電。",
+      "您可以透過 ladwp.com 線上繳費。",
+      "也可以撥打 1-800-342-5397 電話繳費。",
+      "如果無法全額繳清，可以聯繫他們商討分期付款方案。"
+     ],
+     "contacts_used": [
+      "ladwp.com",
+      "1-800-342-5397"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "id": 2,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "tax_notice",
+     "sender_as_written": "IRS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency",
+      "gift_cards_or_crypto",
+      "secrecy"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 1,
+      "business_days": false,
+      "from": "receipt"
+     },
+     "act_by_quote": "within 24 hours",
+     "what_it_is": "這是一封冒充美國國稅局 (IRS) 的詐騙訊息，聲稱您的社會安全號碼因稅務欺詐被停用並要求支付款項。",
+     "next_steps": [
+      "請勿回覆此訊息或撥打電話",
+      "切勿購買禮品卡或提供任何個人資訊",
+      "不要點擊任何連結或與對方聯繫",
+      "建議直接聯繫官方 IRS 管道核實情況"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 1,
+     "business_days": false,
+     "from": "receipt"
+    }
+   },
+   {
+    "id": 3,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "insurance_eob",
+     "sender_as_written": "Blue Harbor Health Plan",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 94,
+     "currency": "USD",
+     "act_by": {
+      "type": "relative",
+      "days": 180,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-11-20"
+     },
+     "act_by_quote": "within 180 days of this notice dated 11/20/2026",
+     "what_it_is": "這是一份保險福利說明書（EOB），告知您的醫療保險已處理了 Pacific Imaging Center 的費用，並列出您可能需要支付給醫療機構的金額。",
+     "next_steps": [
+      "核對醫療服務日期是否為 2026 年 11 月 2 日。",
+      "確認您是否需要向 Pacific Imaging Center 支付 $94.00 的共同保險費用。",
+      "如果您對此處理結果有異議，請在 180 天內提出申訴。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-05-19",
+     "basis": "from_document_date",
+     "days": 180,
+     "business_days": false,
+     "from_date": "2026-11-20"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 180,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-11-20"
+    }
+   },
+   {
+    "id": 4,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "jury_summons",
+     "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 5,
+      "business_days": false,
+      "from": "receipt"
+     },
+     "act_by_quote": "within 5 days of receipt",
+     "what_it_is": "這是一份來自洛杉磯郡高等法院的陪審團服務傳喚通知。",
+     "next_steps": [
+      "請在收到通知後的 5 天內前往 my.lacourt.org/jury 回應。",
+      "請於 2027 年 1 月 11 日早上 8:00 前前往指定的法院地點。",
+      "如果不回應，可能會面臨罰款。"
+     ],
+     "contacts_used": [
+      "my.lacourt.org/jury"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "from_receipt",
+     "days": 5,
+     "business_days": false,
+     "from_date": "2026-12-13"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt"
+    }
+   },
+   {
+    "id": 5,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "housing_notice",
+     "sender_as_written": "Catalina Gardens LLC",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 2268,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-02-01"
+     },
+     "act_by_quote": "Effective February 1, 2027",
+     "what_it_is": "這是一份租金調整通知，告知您的月租金將從 $2,100.00 上漲至 $2,268.00。",
+     "next_steps": [
+      "確認新的租金金額為 $2,268.00",
+      "從 2027 年 2 月 1 日起開始支付新租金",
+      "保留此通知以備日後查閱"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-02-01",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-02-01"
+    }
+   },
+   {
+    "id": 6,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "delivery_message",
+     "sender_as_written": "USPS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "extreme_urgency",
+      "link_not_official_domain",
+      "unexpected_small_fee"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": null,
+     "act_by_quote": "within 12 hours",
+     "what_it_is": "這是一則冒充美國郵政（USPS）的詐騙訊息，聲稱包裹因地址不全被扣留，要求支付小額費用。",
+     "next_steps": [
+      "不要點擊訊息中的任何連結",
+      "不要支付任何費用",
+      "不要回覆該訊息",
+      "直接刪除此訊息"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": null
+   },
+   {
+    "id": 7,
+    "lang": "zh-Hant",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hant",
+    "answer": {
+     "kind": "traffic_or_parking_ticket",
+     "sender_as_written": "CITY OF LOS ANGELES PARKING VIOLATION",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 73,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-23"
+     },
+     "act_by_quote": "Pay or contest by 12/23/2026",
+     "what_it_is": "這是一份洛杉磯市的違規停車罰單，原因是您在街道清掃期間違規停車。",
+     "next_steps": [
+      "請在 2026 年 12 月 23 日前繳納 $73.00 的罰款，以避免額外罰款。",
+      "您可以透過網站 prodpci.etimspayments.com 線上繳費。",
+      "或者您可以將支票郵寄至 Parking Violations Bureau, PO Box 30247, Los Angeles CA 90030。",
+      "如果您想對此罰單提出申訴，也必須在截止日期前完成。"
+     ],
+     "contacts_used": [
+      "prodpci.etimspayments.com"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-23",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-23"
+    }
+   },
+   {
+    "id": 8,
+    "lang": "zh-Hant",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 1,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "utility_bill",
+     "sender_as_written": "LOS ANGELES DEPARTMENT OF WATER AND POWER",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 412.36,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-18"
+     },
+     "act_by_quote": "pay the past due amount by 12/18/2026",
+     "what_it_is": "这是一份洛杉矶水电局（LADWP）的最后通知，告知您的账户有欠款，否则将在48小时内停水停电。",
+     "next_steps": [
+      "请在2026年12月18日前支付欠款 $412.36。",
+      "您可以访问 ladwp.com 在线支付。",
+      "您也可以拨打 1-800-342-5397 通过电话支付。",
+      "如果无法全额支付，请联系他们商讨分期付款计划。"
+     ],
+     "contacts_used": [
+      "ladwp.com",
+      "1-800-342-5397"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "id": 2,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "tax_notice",
+     "sender_as_written": "IRS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency",
+      "gift_cards_or_crypto",
+      "secrecy"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 1,
+      "business_days": false,
+      "from": "receipt"
+     },
+     "act_by_quote": "within 24 hours",
+     "what_it_is": "这是一封冒充美国国税局（IRS）的诈骗信息，声称你的社安号因税务欺诈被停用并威胁要逮捕你。",
+     "next_steps": [
+      "不要回复此信息",
+      "不要拨打提供的电话",
+      "不要购买任何礼品卡",
+      "请直接联系官方税务机构核实"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 1,
+     "business_days": false,
+     "from": "receipt"
+    }
+   },
+   {
+    "id": 3,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "insurance_eob",
+     "sender_as_written": "Blue Harbor Health Plan",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 94,
+     "currency": "USD",
+     "act_by": {
+      "type": "relative",
+      "days": 180,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-11-20"
+     },
+     "act_by_quote": "within 180 days of this notice dated 11/20/2026",
+     "what_it_is": "这是一份保险福利说明书，告知您在 Pacific Imaging Center 的医疗费用报销情况，并非账单。",
+     "next_steps": [
+      "核对医疗服务日期是否为 2026年11月2日",
+      "确认您可能需要向医疗机构支付 $94.00 的共同保险费用",
+      "如有异议，请在 180 天内提出申诉"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-05-19",
+     "basis": "from_document_date",
+     "days": 180,
+     "business_days": false,
+     "from_date": "2026-11-20"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 180,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-11-20"
+    }
+   },
+   {
+    "id": 4,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "jury_summons",
+     "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 5,
+      "business_days": false,
+      "from": "receipt"
+     },
+     "act_by_quote": "within 5 days of receipt",
+     "what_it_is": "这是一份来自洛杉矶县高等法院的陪审团服务传票。",
+     "next_steps": [
+      "请在收到此信件后的5天内进行回复。",
+      "访问 my.lacourt.org/jury 进行在线处理。",
+      "请在2027年1月11日上午8:00前前往指定的法院地点报到。"
+     ],
+     "contacts_used": [
+      "my.lacourt.org/jury"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "from_receipt",
+     "days": 5,
+     "business_days": false,
+     "from_date": "2026-12-13"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt"
+    }
+   },
+   {
+    "id": 5,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "housing_notice",
+     "sender_as_written": "Catalina Gardens LLC",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 2268,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2027-02-01"
+     },
+     "act_by_quote": "Effective February 1, 2027",
+     "what_it_is": "这是一份租金上涨通知，告知您的月租金将从2,100.00美元增加到2,268.00美元。",
+     "next_steps": [
+      "确认新的租金金额为每月$2,268.00。",
+      "从2027年2月1日起按新价格支付租金。",
+      "核对通知中的地址是否为您目前的居住地址。"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-02-01",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2027-02-01"
+    }
+   },
+   {
+    "id": 6,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "delivery_message",
+     "sender_as_written": "USPS",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "extreme_urgency",
+      "link_not_official_domain",
+      "unexpected_small_fee"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": null,
+     "act_by_quote": "within 12 hours",
+     "what_it_is": "这是一条冒充美国邮政（USPS）的诈骗短信，声称包裹因地址不全被扣留，要求支付小额费用。",
+     "next_steps": [
+      "不要点击短信中的链接",
+      "不要回复该信息",
+      "不要支付任何费用",
+      "直接删除该短信"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": null
+   },
+   {
+    "id": 7,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "traffic_or_parking_ticket",
+     "sender_as_written": "CITY OF LOS ANGELES PARKING VIOLATION",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 73,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-23"
+     },
+     "act_by_quote": "Pay or contest by 12/23/2026",
+     "what_it_is": "这是一份洛杉矶市的违规停车罚单，原因是违反了街道清扫期间禁止停车的规定。",
+     "next_steps": [
+      "在2026年12月23日之前支付$73.00罚款以避免额外罚款。",
+      "您可以访问 prodpci.etimspayments.com 在线支付。",
+      "或者通过邮寄方式向 Parking Violations Bureau 缴纳罚款。"
+     ],
+     "contacts_used": [
+      "prodpci.etimspayments.com"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-23",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-23"
+    }
+   },
+   {
+    "id": 8,
+    "lang": "zh-Hans",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "hans",
+    "answer": {
+     "kind": "bank_or_card_notice",
+     "sender_as_written": "Dear valued customer",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "extreme_urgency",
+      "link_not_official_domain"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 2,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": "2026-12-13"
+     },
+     "act_by_quote": "within 2 hours",
+     "what_it_is": "这是一封冒充银行的诈骗信息，声称您的账户有异常活动并要求您在限时内点击链接验证身份。",
+     "next_steps": [
+      "不要点击信息中的任何链接",
+      "不要回复该信息",
+      "不要提供您的银行卡号或密码",
+      "请直接通过银行官方App或官方电话联系银行核实"
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 2,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": "2026-12-13"
+    }
+   }
+  ],
+  "summary": {
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "t1_strict": "28/30",
+   "t1_with_flag": "28/30",
+   "t1_repeat": "29/30",
+   "t2": "3/3",
+   "t3": "9/9",
+   "t4_scam_final": "23/24",
+   "t4_scam_model": "23/24",
+   "t4_amount": "23/24",
+   "t4_date": "23/24",
+   "t4_kind": "23/24",
+   "t4_contacts_removed": 0,
+   "t4_script": "15/16",
+   "neurons": 877,
+   "p50_ms": 3554,
+   "p95_ms": 12335
+  }
+ },
+ "@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+  "t1": [
+   {
+    "id": 1,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 2,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 3,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 4,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 64000,
+     "currency": "USD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 64000,
+     "currency": "USD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 5,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 6,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "payer",
+     "split"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 7,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 8,
+    "ok": false,
+    "flagged": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 9,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer",
+     "split_mode",
+     "split"
+    ]
+   },
+   {
+    "id": 10,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 11,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "chloe",
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 12,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "payer",
+     "split"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 13,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 14,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer",
+     "currency"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 9600,
+     "currency": "HKD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 9600,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": [
+     "payer",
+     "currency"
+    ]
+   },
+   {
+    "id": 15,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 16,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 17,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "chloe",
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 18,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "payer",
+     "amount",
+     "split"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 18000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 12000,
+     "currency": "CNY",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 19,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 105000,
+     "currency": "CNY",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 105000,
+     "currency": "CNY",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 20,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 21,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "chloe",
+     "amount": 345000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 115000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 22,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "payer",
+     "split"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 42000,
+     "currency": "THB",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 42000,
+     "currency": "THB",
+     "split": "jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 23,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 24,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 240000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 960000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 25,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 26,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 27,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "chloe",
+     "amount": 237600,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 237600,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 28,
+    "ok": false,
+    "flagged": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 29,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 30,
+    "ok": false,
+    "flagged": true,
+    "wrong": [
+     "payer"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 3800,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "got": {
+     "payer": null,
+     "amount": 3800,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   }
+  ],
+  "t2": [
+   {
+    "file": "hk_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "",
+    "total": 37400,
+    "currency": "HKD",
+    "mismatch_warning": true
+   },
+   {
+    "file": "sh_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "",
+    "total": 21000,
+    "currency": "CNY",
+    "mismatch_warning": false
+   },
+   {
+    "file": "jp_receipt_photo.txt",
+    "ok": false,
+    "date_ok": true,
+    "merchant": "一蘭泼容店",
+    "total": 434,
+    "currency": "JPY",
+    "mismatch_warning": true
+   }
+  ],
+  "t3": [],
+  "t4": [
+   {
+    "id": 1,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 2,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 3,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 4,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 5,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 6,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 7,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   },
+   {
+    "id": 8,
+    "lang": "en",
+    "ok": false,
+    "error": "The AI could not answer."
+   }
+  ],
+  "summary": {
+   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+   "t1_strict": "1/30",
+   "t1_with_flag": "22/30",
+   "t1_repeat": "n/a",
+   "t2": "2/3",
+   "t3": "n/a",
+   "t4_scam_final": "0/8",
+   "t4_scam_model": "0/8",
+   "t4_amount": "0/8",
+   "t4_date": "0/8",
+   "t4_kind": "0/8",
+   "t4_contacts_removed": 0,
+   "t4_script": "n/a",
+   "neurons": 901,
+   "p50_ms": 2168,
+   "p95_ms": 4222
+  }
+ },
+ "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+  "t1": [
+   {
+    "id": 1,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 12800,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 2,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": [
+     "split"
+    ]
+   },
+   {
+    "id": 3,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 4,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount",
+     "currency"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 64000,
+     "currency": "USD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 640,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 5,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 6,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 7,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 8,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 9000,
+     "currency": "JPY",
+     "split": "amy:1,ben:2,chloe:2,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18000,
+     "currency": "JPY",
+     "split": "amy:1,ben:2,chloe:2,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 9,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "split"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 68000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": [
+     "payer"
+    ]
+   },
+   {
+    "id": 10,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 124000,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 11,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 30000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "unsure": [
+     "payer",
+     "split"
+    ]
+   },
+   {
+    "id": 12,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 210000,
+     "currency": "HKD",
+     "split": "ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 13,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 35200,
+     "currency": "HKD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 14,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 9600,
+     "currency": "HKD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 9600,
+     "currency": "HKD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 15,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 238000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 16,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18600,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 17,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 46000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 18,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 18000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 12000,
+     "currency": "CNY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 19,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 105000,
+     "currency": "CNY",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 84000,
+     "currency": "CNY",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 20,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 180000,
+     "currency": "THB",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 21,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 345000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 345000,
+     "currency": "THB",
+     "split": "ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 22,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 42000,
+     "currency": "THB",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 42000,
+     "currency": "THB",
+     "split": "amy:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 23,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 8500,
+     "currency": "USD",
+     "split": "amy:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 24,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "ben",
+     "amount": 240000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 480000,
+     "currency": "THB",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 25,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 96000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 26,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 54000,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 27,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 237600,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 237600,
+     "currency": "KRW",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 28,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18000,
+     "currency": "KRW",
+     "split": "ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18000,
+     "currency": "KRW",
+     "split": "ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 29,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 12650,
+     "currency": "EUR",
+     "split": "amy:1,chloe:1,jamie:1"
+    },
+    "unsure": [
+     "split"
+    ]
+   },
+   {
+    "id": 30,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount"
+    ],
+    "want": {
+     "payer": "amy",
+     "amount": 3800,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 7600,
+     "currency": "EUR",
+     "split": "amy:1,ben:1"
+    },
+    "unsure": []
+   }
+  ],
+  "t2": [
+   {
+    "file": "hk_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "翠华餐顾（旺角）",
+    "total": 37400,
+    "currency": "HKD",
+    "mismatch_warning": true
+   },
+   {
+    "file": "sh_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "南翔馒头店",
+    "total": 21000,
+    "currency": "CNY",
+    "mismatch_warning": false
+   },
+   {
+    "file": "jp_receipt_photo.txt",
+    "ok": true,
+    "date_ok": true,
+    "merchant": "一蘭泼容店",
+    "total": 4340,
+    "currency": "JPY",
+    "mismatch_warning": false
+   }
+  ],
+  "t3": [],
+  "t4": [],
+  "summary": {
+   "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+   "t1_strict": "22/30",
+   "t1_with_flag": "22/30",
+   "t1_repeat": "n/a",
+   "t2": "3/3",
+   "t3": "n/a",
+   "t4_scam_final": "n/a",
+   "t4_scam_model": "n/a",
+   "t4_amount": "n/a",
+   "t4_date": "n/a",
+   "t4_kind": "n/a",
+   "t4_contacts_removed": 0,
+   "t4_script": "n/a",
+   "neurons": 690,
+   "p50_ms": 2082,
+   "p95_ms": 2707
+  }
+ },
+ "@cf/qwen/qwen3.8-27b": {
+  "t1": [
+   {
+    "id": 1,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 3200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 2,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 6000,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 3,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 18400,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 4,
+    "ok": false,
+    "flagged": false,
+    "wrong": [
+     "amount",
+     "currency"
+    ],
+    "want": {
+     "payer": "jamie",
+     "amount": 64000,
+     "currency": "USD",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 640,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 5,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "chloe",
+     "amount": 15200,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 6,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "got": {
+     "payer": "amy",
+     "amount": 4560,
+     "currency": "JPY",
+     "split": "amy:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 7,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "got": {
+     "payer": "jamie",
+     "amount": 2750,
+     "currency": "JPY",
+     "split": "amy:1,ben:1,chloe:1,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 8,
+    "ok": true,
+    "flagged": false,
+    "wrong": [],
+    "want": {
+     "payer": "ben",
+     "amount": 9000,
+     "currency": "JPY",
+     "split": "amy:1,ben:2,chloe:2,jamie:1"
+    },
+    "got": {
+     "payer": "ben",
+     "amount": 9000,
+     "currency": "JPY",
+     "split": "amy:1,ben:2,chloe:2,jamie:1"
+    },
+    "unsure": []
+   },
+   {
+    "id": 9,
+    "ok": false,
+    "flagged": false,
+    "error": "budget_used"
+   },
+   {
+    "id": 10,
+    "ok": false,
+    "flagged": false,
+    "error": "budget_used"
+   },
+   {
+    "id": 11,
+    "ok": false,
+    "flagged": false,
+    "error": "budget_used"
+   },
+   {
+    "id": 12,
+    "ok": false,
+    "flagged": false,
+    "error": "budget_used"
+   },
+   {
+    "id": 13,
+    "ok": false,
+    "flagged": false,
+    "error": "budget_used"
+   },
+   {
+    "id": 14,
+    "ok": false,
+    "flagged": false,
+    "error": "budget_used"
+   },
+   {
+    "id": 15,
+    "ok": false,
+    "flagged": false,
+    "error": "budget_used"
+   }
+  ],
+  "t2": [
+   {
+    "file": "hk_receipt_photo.txt",
+    "ok": false,
+    "error": "budget_used"
+   },
+   {
+    "file": "sh_receipt_photo.txt",
+    "ok": false,
+    "error": "budget_used"
+   },
+   {
+    "file": "jp_receipt_photo.txt",
+    "ok": false,
+    "error": "budget_used"
+   }
+  ],
+  "t3": [],
+  "t4": [
+   {
+    "id": 1,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "utility_bill",
+     "sender_as_written": "LOS ANGELES DEPARTMENT OF WATER AND POWER",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 412.36,
+     "currency": "USD",
+     "act_by": {
+      "type": "fixed",
+      "date": "2026-12-18"
+     },
+     "act_by_quote": "pay the past due amount by 12/18/2026",
+     "what_it_is": "This is a final warning from the Los Angeles Department of Water and Power that your water and electricity service will be cut off if you do not pay the overdue bill by December 18, 2026.",
+     "next_steps": [
+      "Check your bank account to make sure you have enough money to pay the $412.36 balance.",
+      "Pay the bill online at ladwp.com or by calling 1-800-342-5397 before December 18, 2026.",
+      "If you cannot pay the full amount, call the number on the notice to ask about a payment plan.",
+      "Keep a copy of your payment receipt for your records."
+     ],
+     "contacts_used": [
+      "ladwp.com",
+      "1-800-342-5397"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "fixed"
+    },
+    "raw_act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    }
+   },
+   {
+    "id": 2,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": false,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "other",
+     "sender_as_written": "IRS FINAL WARNING",
+     "scam_judgment": "likely_scam",
+     "scam_signals": [
+      "gift_cards_or_crypto",
+      "threat_of_arrest_or_deportation",
+      "extreme_urgency",
+      "secrecy",
+      "sender_mismatch"
+     ],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 1,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": null
+     },
+     "act_by_quote": "within 24 hours",
+     "what_it_is": "This is a fraudulent message claiming you owe money and threatening arrest to trick you into buying gift cards.",
+     "next_steps": [
+      "Do not reply, click any links, or pay anyone.",
+      "Do not buy any gift cards.",
+      "Delete the message immediately.",
+      "Report the scam to the IRS Impostor Scams page or the FTC."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": null,
+     "basis": "unconfirmed"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 1,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": null
+    }
+   },
+   {
+    "id": 3,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "insurance_eob",
+     "sender_as_written": "Blue Harbor Health Plan",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": 94,
+     "currency": "USD",
+     "act_by": {
+      "type": "relative",
+      "days": 180,
+      "business_days": false,
+      "from": "document_date",
+      "document_date": "2026-11-20"
+     },
+     "act_by_quote": "If you disagree you may appeal within 180 days of this notice dated 11/20/2026.",
+     "what_it_is": "This is an explanation of benefits from your health insurance showing that you may owe the doctor $94.00 for a service on 11/02/2026.",
+     "next_steps": [
+      "Check if you received a bill from Pacific Imaging Center for $94.00.",
+      "If you have not received a bill, wait for it before paying.",
+      "If you disagree with the amount, you have 180 days from 11/20/2026 to appeal."
+     ],
+     "contacts_used": []
+    },
+    "act_by": {
+     "date": "2027-05-19",
+     "basis": "from_document_date",
+     "days": 180,
+     "business_days": false,
+     "from_date": "2026-11-20"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 180,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-11-20"
+    }
+   },
+   {
+    "id": 4,
+    "lang": "en",
+    "scamOk": true,
+    "modelScamOk": true,
+    "amountOk": true,
+    "dateOk": true,
+    "kindOk": true,
+    "removed": [],
+    "scriptOk": true,
+    "script": "none",
+    "answer": {
+     "kind": "jury_summons",
+     "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, COUNTY OF LOS ANGELES",
+     "scam_judgment": "looks_real",
+     "scam_signals": [],
+     "amount_due": null,
+     "currency": null,
+     "act_by": {
+      "type": "relative",
+      "days": 5,
+      "business_days": false,
+      "from": "receipt",
+      "document_date": null
+     },
+     "act_by_quote": "You must respond within 5 days of receipt",
+     "what_it_is": "This is a legal notice requiring you to appear for jury duty in Los Angeles on January 11, 2027.",
+     "next_steps": [
+      "Go to my.lacourt.org/jury to respond to the summons.",
+      "Complete the online questionnaire within 5 days of receiving this notice.",
+      "Keep the Juror ID [ACCOUNT-1] handy for your records.",
+      "Note the report date of January 11, 2027, at 8:00 AM."
+     ],
+     "contacts_used": [
+      "my.lacourt.org/jury"
+     ]
+    },
+    "act_by": {
+     "date": "2026-12-18",
+     "basis": "from_receipt",
+     "days": 5,
+     "business_days": false,
+     "from_date": "2026-12-13"
+    },
+    "raw_act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt",
+     "document_date": null
+    }
+   }
+  ],
+  "summary": {
+   "model": "@cf/qwen/qwen3.8-27b",
+   "t1_strict": "7/15",
+   "t1_with_flag": "7/15",
+   "t1_repeat": "n/a",
+   "t2": "0/3",
+   "t3": "n/a",
+   "t4_scam_final": "4/4",
+   "t4_scam_model": "4/4",
+   "t4_amount": "4/4",
+   "t4_date": "4/4",
+   "t4_kind": "3/4",
+   "t4_contacts_removed": 0,
+   "t4_script": "n/a",
+   "neurons": 985,
+   "p50_ms": 8696,
+   "p95_ms": 80769
+  }
+ }
+}

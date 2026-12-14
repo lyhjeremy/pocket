@@ -11,6 +11,7 @@ export interface Env {
   IP_SALT_SEED?: string;
   AI_MODE: 'live' | 'mock' | 'down';
   DEV_ROUTES: string;
+  TEST_NO_LIMITS?: string;
   BUILD_ID?: string;
 }
 

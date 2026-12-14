@@ -1,0 +1,3 @@
+PP-OCRv3 Chinese detection and recognition models from PaddleOCR (https://github.com/PaddlePaddle/PaddleOCR),
+as converted to ONNX and packaged by RapidOCR (https://github.com/RapidAI/RapidOCR). Licensed under the Apache License 2.0.
+keys.txt is the character list stored in the recognition model's metadata.

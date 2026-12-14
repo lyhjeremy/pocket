@@ -1,0 +1,15 @@
+name: health
+on:
+  schedule:
+    - cron: '30 9 * * *'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: API health
+        run: |
+          body=$(curl -s --max-time 30 https://pocket-api.lyh-copilot.workers.dev/api/health)
+          echo "$body"
+          echo "$body" | grep -q '"ok":true'

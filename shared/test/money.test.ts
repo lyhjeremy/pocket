@@ -101,3 +101,33 @@ describe('decimal parsing', () => {
     expect(minorToDecimal(3200, 'JPY')).toBe('3200');
   });
 });
+
+import { dollarMismatch } from '../src/draft';
+describe('dollar sign check', () => {
+  it('flags a $ amount read as yen', () => {
+    expect(dollarMismatch('I paid $640 for the hotel', 'JPY')).toBe(true);
+    expect(dollarMismatch('I paid $640 for the hotel', 'USD')).toBe(false);
+    expect(dollarMismatch('I paid 640 for the hotel', 'JPY')).toBe(false);
+  });
+});
+
+import { draftFromT1 } from '../src/draft';
+describe('split values that are amounts', () => {
+  const members = [{ id: 'a', name: 'Amy', aliases: [] }, { id: 'b', name: 'Ben', aliases: [] }];
+  const base = { payer: 'Ben', amount: 2400, currency: 'JPY', date: null, description: 'sushi', unsure: [] };
+  it('equal amounts become an equal split', () => {
+    const d = draftFromT1({ ...base, split_mode: 'equal', split: { Amy: 1200, Ben: 1200 } } as never, members, 'a', '2026-12-14');
+    expect(d.split_mode).toBe('equal');
+    expect(d.split.every((s) => s.weight === 1)).toBe(true);
+  });
+  it('uneven amounts that add up to the total become exact amounts', () => {
+    const d = draftFromT1({ ...base, split_mode: 'shares', split: { Amy: 1600, Ben: 800 } } as never, members, 'a', '2026-12-14');
+    expect(d.split_mode).toBe('exact');
+    expect(d.split).toEqual([{ member_id: 'a', amount_minor: 1600 }, { member_id: 'b', amount_minor: 800 }]);
+  });
+  it('real share weights stay weights', () => {
+    const d = draftFromT1({ ...base, split_mode: 'shares', split: { Amy: 2, Ben: 1 } } as never, members, 'a', '2026-12-14');
+    expect(d.split_mode).toBe('shares');
+    expect(d.split).toEqual([{ member_id: 'a', weight: 2 }, { member_id: 'b', weight: 1 }]);
+  });
+});

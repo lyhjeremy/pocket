@@ -102,7 +102,7 @@ async function route(req: Request, env: Env, url: URL): Promise<Response> {
       ai = !!row && Date.now() - Date.parse(row.value) < 36 * 3600 * 1000;
       if (!ai && env.AI_MODE === 'live') {
         try {
-          await env.AI.run('@cf/meta/llama-3.1-8b-instruct-fp8-fast' as never, { messages: [{ role: 'user', content: 'Reply with OK.' }], max_tokens: 3 } as never);
+          await env.AI.run(env.MODEL_PARSE as never, { messages: [{ role: 'user', content: 'Reply with OK.' }], max_tokens: 3, chat_template_kwargs: { enable_thinking: false } } as never);
           ai = true;
           await env.DB.prepare("INSERT OR REPLACE INTO meta (key, value) VALUES ('ai_ok', ?)").bind(new Date().toISOString()).run();
         } catch {
@@ -156,7 +156,7 @@ async function route(req: Request, env: Env, url: URL): Promise<Response> {
     await aiLimits(env, req, 'T1', tripId);
     const res = await runTask(env, { task: 'T1', system: T1_SYSTEM, user: t1User(ctx, b.sentence), schema: t1OutputSchema, mock: () => mockT1(b.sentence, ctx.me, ctx.members.map((x) => x.name), ctx.default_currency) });
     await bump(env, 'parses');
-    return json({ draft: draftFromT1(res.data, members, b.me, b.today), provider: res.provider, model: res.model, prompt: PROMPT_VERSION.T1 });
+    return json({ draft: draftFromT1(res.data, members, b.me, b.today, b.sentence), provider: res.provider, model: res.model, prompt: PROMPT_VERSION.T1 });
   }
 
   if (p === '/api/ai/parse-receipt' && m === 'POST') {

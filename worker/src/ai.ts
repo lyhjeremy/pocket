@@ -6,15 +6,16 @@ import { todayUtc } from './util';
 export type Task = 'T1' | 'T2' | 'T3' | 'T4';
 export const TASK_GROUP: Record<Task, 'parse' | 'name' | 'explain'> = { T1: 'parse', T2: 'parse', T3: 'name', T4: 'explain' };
 export const DAILY_CAP: Record<'parse' | 'name' | 'explain', number> = { parse: 4500, explain: 3500, name: 1500 };
-export const MAX_TOKENS: Record<Task, number> = { T1: 300, T2: 600, T3: 2500, T4: 900 };
+export const MAX_TOKENS: Record<Task, number> = { T1: 300, T2: 600, T3: 2500, T4: 1200 };
 
-// Neurons per million tokens, input and output (Cloudflare pricing page, 2026-12-11).
+// Neurons per million tokens, input and output, from the live catalog on 2026-12-14 ($ per M tokens / $0.011 per 1,000 neurons).
 export const PRICES: Record<string, [number, number]> = {
-  '@cf/qwen/qwen3-30b-a3b-fp8': [4625, 30475],
-  '@cf/zai-org/glm-4.7-flash': [5500, 36400],
+  '@cf/zai-org/glm-4.7-flash': [5500, 36364],
   '@cf/google/gemma-4-26b-a4b-it': [9091, 27273],
-  '@cf/meta/llama-3.1-8b-instruct-fp8-fast': [4119, 34868],
-  '@cf/meta/llama-3.3-70b-instruct-fp8-fast': [26668, 204805],
+  '@cf/qwen/qwen3.8-27b': [40909, 290909],
+  '@cf/meta/llama-3.3-70b-instruct-fp8-fast': [26636, 204818],
+  '@cf/mistralai/mistral-small-3.1-24b-instruct': [31909, 50455],
+  '@cf/openai/gpt-oss-20b': [18182, 27273],
 };
 
 export function neurons(model: string, inTok: number, outTok: number): number {
@@ -60,7 +61,7 @@ async function record(env: Env, task: Task, n: number, kind: 'call' | 'fallback'
 }
 
 function usesJsonMode(model: string): boolean {
-  return /llama-3\.[13]/.test(model);
+  return /llama-3\.3|glm-4\.7/.test(model);
 }
 
 /** One raw call to Workers AI. Returns the text reply and token counts. */
@@ -75,7 +76,8 @@ export async function runCloudflare(env: Env, model: string, system: string, use
     temperature: 0,
   };
   if (usesJsonMode(model)) input.response_format = { type: 'json_object' };
-  if (isQwen3) input.chat_template_kwargs = { enable_thinking: false };
+  // Hybrid thinking models: thinking off, so no reasoning tokens are billed.
+  if (isQwen3 || /glm-4|gemma-4/.test(model)) input.chat_template_kwargs = { enable_thinking: false };
   const out = (await env.AI.run(model as Parameters<Ai['run']>[0], input as never)) as Record<string, unknown>;
   let text = '';
   if (typeof out.response === 'string') text = out.response;

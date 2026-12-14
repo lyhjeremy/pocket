@@ -7,7 +7,8 @@ export default defineConfig(async () => {
     plugins: [
       cloudflareTest({
         wrangler: { configPath: './wrangler.test.toml' },
-        miniflare: { bindings: { TEST_MIGRATIONS: migrations } },
+        // Pinned here so a developer's .dev.vars (live AI, local origins) never leaks into tests.
+        miniflare: { bindings: { TEST_MIGRATIONS: migrations, AI_MODE: 'mock', DEV_ROUTES: '0', ALLOWED_ORIGINS: 'https://lyhjeremy.com,http://localhost:5173', IP_SALT_SEED: 'test' } },
       }),
     ],
     test: { include: ['test/**/*.test.ts'], setupFiles: ['./test/setup.ts'] },

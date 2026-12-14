@@ -95,3 +95,20 @@ describe('CSV shapes', () => {
     expect(mergeRows([a, a]).length).toBe(1);
   });
 });
+
+describe('manual column mapping', () => {
+  it('reads a file with an unknown header once the person maps the columns', () => {
+    const csv = 'Fecha;Concepto;Importe\n03/01/2026;NETFLIX.COM;-15,49\n04/01/2026;NETFLIX.COM;-15,49\n';
+    const first = parseCsv(csv);
+    expect(first.needsMapping).toBe(true);
+    const r = parseCsv(csv, { mapping: { date: 0, description: 1, amount: 2, dateOrder: 'MDY', chargesNegative: true } });
+    expect(r.needsMapping).toBe(false);
+    expect(r.rows).toHaveLength(2);
+    expect(r.rows[0]).toMatchObject({ date: '2026-03-01', description: 'NETFLIX.COM', amount_minor: -1549 });
+    expect(r.unread).toHaveLength(0);
+  });
+  it('reads a file with no header at all', () => {
+    const r = parseCsv('03/01/2026,SPOTIFY,-11.99\n04/01/2026,SPOTIFY,-11.99\n', { mapping: { date: 0, description: 1, amount: 2, dateOrder: 'MDY', chargesNegative: true } });
+    expect(r.rows).toHaveLength(2);
+  });
+});

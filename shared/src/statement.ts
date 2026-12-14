@@ -176,6 +176,12 @@ export function parseCsv(text: string, opts: CsvOptions = {}): ParseResult {
       break;
     }
   }
+  // A mapping chosen by the person also works for a file whose header Pocket does not recognize, or that has none.
+  const manual = opts.mapping?.date !== undefined && opts.mapping?.description !== undefined;
+  if (headerIdx < 0 && manual && table.length) {
+    const first = table[0][opts.mapping!.date!] ?? '';
+    headerIdx = parseDate(first, opts.mapping!.dateOrder ?? 'MDY') ? -1 : 0;
+  }
   const header = headerIdx >= 0 ? table[headerIdx] : [];
   const body = table.slice(headerIdx + 1);
   const preview = body.slice(0, 5);
@@ -189,7 +195,7 @@ export function parseCsv(text: string, opts: CsvOptions = {}): ParseResult {
     ...opts.mapping,
   };
   const hasAmount = (m.amount ?? -1) >= 0 || (m.debit ?? -1) >= 0;
-  if (headerIdx < 0 || (m.date ?? -1) < 0 || (m.description ?? -1) < 0 || !hasAmount) {
+  if ((headerIdx < 0 && !manual) || (m.date ?? -1) < 0 || (m.description ?? -1) < 0 || !hasAmount) {
     return { rows: [], unread: [], header, mapping: null, needsMapping: true, reason: 'columns', preview: table.slice(0, 5) };
   }
   const dateVals = body.map((r) => r[m.date!] ?? '');

@@ -231,3 +231,12 @@ describe('daily job', () => {
     expect((await api(`/api/trips/${t.id}`, { key: t.edit_key })).status).toBe(200);
   });
 });
+
+describe('test-only limit switch', () => {
+  it('is ignored when the AI is live', async () => {
+    const { limitsOffForTest } = await import('../src/util');
+    expect(limitsOffForTest({ AI_MODE: 'live', TEST_NO_LIMITS: '1' } as never)).toBe(false);
+    expect(limitsOffForTest({ AI_MODE: 'mock', TEST_NO_LIMITS: '1' } as never)).toBe(true);
+    expect(limitsOffForTest({ AI_MODE: 'mock' } as never)).toBe(false);
+  });
+});
