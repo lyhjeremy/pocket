@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import fc from 'fast-check';
-import { convertMinor, roundDiv, allocate, computeShares, parseRate, decimalToMinor, minorToDecimal, rateToString } from '../src';
+import { convertMinor, roundDiv, allocate, computeShares, parseRate, decimalToMinor, minorToDecimal, rateToString, exponent } from '../src';
 
 describe('roundDiv', () => {
   it('rounds half to even', () => {
@@ -82,11 +82,21 @@ describe('computeShares', () => {
             split = parts.map((p) => ({ member_id: p.member_id, amount_minor: p.settle_minor }));
             void W;
           } else split = ws.map((w, i) => ({ member_id: members[i], weight: w }));
-          const r = computeShares({ amount_minor: amt, currency: from, settle_currency: to, rate: from === to ? '1' : rateToString(rate), split_mode: mode as 'equal', split, member_order: members });
+          const input = { amount_minor: amt, currency: from, settle_currency: to, rate: from === to ? '1' : rateToString(rate), split_mode: mode as 'equal', split, member_order: members };
+          // Results past 2^53 cannot be exact numbers, so conversion must refuse them rather than round.
+          const big = from !== to && amt * rate * 10 ** (exponent(to) - exponent(from)) > Number.MAX_SAFE_INTEGER * 0.999;
+          if (big) {
+            expect(() => computeShares(input)).toThrow(/too large/);
+            return;
+          }
+          const r = computeShares(input);
           expect(r.shares_minor.reduce((s, x) => s + x.settle_minor, 0)).toBe(r.settle_minor);
         }),
       { numRuns: 500 },
     );
+  });
+  it('refuses a conversion past the safe integer range', () => {
+    expect(() => convertMinor(1e10, 'JPY', 'KWD', '2000')).toThrow(/too large/);
   });
 });
 

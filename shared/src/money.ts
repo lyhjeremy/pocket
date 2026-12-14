@@ -47,7 +47,9 @@ export function convertMinor(amountMinor: number, from: string, to: string, rate
   let den = RATE_SCALE;
   if (diff >= 0) num *= 10n ** BigInt(diff);
   else den *= 10n ** BigInt(-diff);
-  return Number(roundDiv(num, den));
+  const out = roundDiv(num, den);
+  if (out > BigInt(Number.MAX_SAFE_INTEGER)) throw new Error('Converted amount is too large');
+  return Number(out);
 }
 
 export interface Weighted {
