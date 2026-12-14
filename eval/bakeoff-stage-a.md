@@ -34,7 +34,7 @@ T1 strict means payer, amount, currency and split all match the answer key. The 
 
 Gemma 4 26B A4B takes all three slots (`MODEL_PARSE`, `MODEL_NAME`, `MODEL_EXPLAIN` in `worker/wrangler.toml`).
 
-- It is the only model above the 90% bar on T1 (28 of 30, 93%).
+- It is the only model above the stage A bar of 90% on T1 (28 of 30, 93%). The launch bar is 95%, counting an item as right when the doubtful field is marked unsure; with the dollar check below, sentence 4 is now marked, which would make 29 of 30 on these seeds. Stage B measures this on the frozen set.
 - On T4 it missed one answer of 24: document 8 in Traditional Chinese failed validation twice. The T4 output cap went from 900 to 1,200 tokens, since Chinese answers use more tokens.
 - GLM was the runner-up. It misread exclusions ("everyone except Ben") three times and got per-person multiplication wrong three times. It is cheaper per call, so it is the first model to try if Gemma's cost turns out higher than planned.
 - Llama 3.3 failed on format: it left the payer blank when the sentence said "I", and its T4 answers failed validation. Fixing that would mean a separate prompt for one model that costs about three times as much as Gemma, so it was dropped.
