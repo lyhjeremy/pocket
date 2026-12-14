@@ -1,11 +1,16 @@
 import { useMemo, useRef, useState } from 'react';
-import { maskText, unmask, toMinor, LIMITS, type Lang } from '@pocket/shared';
+import { maskText, unmask, toMinor, LIMITS, scamRuleHits, looksLikeTextMessage, isCurrency, type Lang, type OfficialOrg } from '@pocket/shared';
+import orgsJson from '../../../data/official-orgs.json';
 import { useI18n, LANGS } from '../i18n';
-import { call, type ExplainResponse } from '../lib/api';
+import { call, ApiError, type ExplainResponse } from '../lib/api';
 import { money, dateLong, todayLocal } from '../lib/format';
 import { readImage, readCanvas, wasmSupported } from '../lib/ocr';
 import { pdfText, pdfCanvases } from '../lib/pdf';
-import { PageHead, Notice, Busy, errorText } from '../ui/bits';
+import { PageHead, Notice, Busy, errorText, Toast } from '../ui/bits';
+
+const ORGS = orgsJson as OfficialOrg[];
+// Currency names as letters write them, mapped to ISO codes.
+const CURRENCY_ALIASES: Record<string, string> = { RMB: 'CNY', 'US$': 'USD', $: 'USD', 'HK$': 'HKD', 'NT$': 'TWD', NTD: 'TWD', '¥': 'JPY', '€': 'EUR', '£': 'GBP' };
 
 // Samples are made up for this app: no real sender, account or link.
 const SAMPLES: { label: 'paper.sample_bill' | 'paper.sample_toll'; text: string }[] = [
@@ -40,7 +45,9 @@ export default function Paper() {
   const pdfRef = useRef<HTMLInputElement>(null);
 
   const masked = useMemo(() => maskText(text), [text]);
-  const tooLong = text.length > LIMITS.docText;
+  // People get 6,000 characters; the masked text sent may be longer, up to the server's own limit.
+  const tooLong = text.length > LIMITS.docText || masked.text.length > LIMITS.docTextMasked;
+  const [offlineHits, setOfflineHits] = useState<string[] | null>(null);
 
   const fromPhotos = async (files: FileList | null) => {
     if (!files?.length) return;
@@ -88,7 +95,8 @@ export default function Paper() {
         setStage('check');
       }
     } catch (e) {
-      setErr(errorText(e, t));
+      const name = (e as { name?: string })?.name ?? '';
+      setErr(/password/i.test(name) || /password/i.test((e as Error)?.message ?? '') ? t('paper.pdf_locked') : errorText(e, t));
     } finally {
       setBusy(null);
       setProgress(null);
@@ -96,15 +104,22 @@ export default function Paper() {
     }
   };
 
-  const explain = async () => {
+  const explain = async (asLang: Lang = answerLang) => {
     setErr(null);
+    setOfflineHits(null);
     setBusy('explain');
     try {
-      const r = await call<ExplainResponse>('/api/ai/explain', { method: 'POST', body: { text: masked.text, receipt_date: received, lang: answerLang } });
+      const r = await call<ExplainResponse>('/api/ai/explain', { method: 'POST', body: { text: masked.text, receipt_date: received, lang: asLang } });
+      setAnswerLang(asLang);
       setAnswer(r);
       setStage('answer');
     } catch (e) {
       setErr(errorText(e, t));
+      // Without the AI, the code rules still run here on the device, so a scam is still called out.
+      if (e instanceof ApiError && e.status !== 400) {
+        const hits = scamRuleHits(text, ORGS, looksLikeTextMessage(text));
+        if (hits.length) setOfflineHits([...new Set(hits.map((h) => h.signal))]);
+      }
     } finally {
       setBusy(null);
     }
@@ -115,9 +130,11 @@ export default function Paper() {
     setText('');
     setAnswer(null);
     setErr(null);
+    setOfflineHits(null);
   };
 
-  if (stage === 'answer' && answer) return <Answer r={answer} map={masked.map} original={text} onReset={reset} />;
+  if (stage === 'answer' && answer)
+    return <Answer r={answer} map={masked.map} original={text} onReset={reset} answerLang={answerLang} onLang={(l) => explain(l)} busy={busy === 'explain'} err={err} />;
 
   if (stage === 'check') {
     const kinds = [...new Set(masked.map.map((m) => t(`mask.${m.kind}` as 'mask.CARD')))].join(', ');
@@ -144,7 +161,14 @@ export default function Paper() {
             </div>
           </div>
           {err && <Notice kind="danger" role="alert">{err}</Notice>}
-          <Busy busy={busy === 'explain'} className="btn btn--primary btn--block" onClick={explain} disabled={!text.trim() || tooLong || !received}>
+          {offlineHits && (
+            <section className="verdict" role="alert">
+              <h2>{t('paper.scam')}</h2>
+              <p>{t('paper.scam_offline')}</p>
+              <ul className="list">{offlineHits.map((s) => <li key={s} style={{ padding: '4px 0' }}>{t(`signal.${s}` as 'signal.secrecy')}</li>)}</ul>
+            </section>
+          )}
+          <Busy busy={busy === 'explain'} className="btn btn--primary btn--block" onClick={() => explain()} disabled={!text.trim() || tooLong || !received}>
             {busy === 'explain' ? t('paper.explaining') : t('paper.explain')}
           </Busy>
           <button className="linkbtn" onClick={reset}>{t('common.back')}</button>
@@ -190,9 +214,17 @@ export default function Paper() {
   );
 }
 
-function Answer({ r, map, original, onReset }: { r: ExplainResponse; map: ReturnType<typeof maskText>['map']; original: string; onReset: () => void }) {
+function Answer({ r, map, original, onReset, answerLang, onLang, busy, err }: {
+  r: ExplainResponse; map: ReturnType<typeof maskText>['map']; original: string; onReset: () => void;
+  answerLang: Lang; onLang: (l: Lang) => void; busy: boolean; err: string | null;
+}) {
   const { t, lang } = useI18n();
+  const [toast, setToast] = useState<string | null>(null);
   const a = r.answer;
+  const cur = a.currency ? (CURRENCY_ALIASES[a.currency.toUpperCase()] ?? a.currency.toUpperCase()) : 'USD';
+  const minor = a.amount_due === null || !isCurrency(cur) ? null : toMinor(a.amount_due, cur);
+  // An unknown currency shows the number as written rather than a wrong conversion.
+  const amountText = a.amount_due === null ? '' : minor !== null ? money(minor, cur, lang) : `${a.currency ?? ''} ${a.amount_due.toLocaleString(lang)}`.trim();
   const show = (s: string) => unmask(s, map);
   const basis = r.act_by;
   let basisText = '';
@@ -206,6 +238,15 @@ function Answer({ r, map, original, onReset }: { r: ExplainResponse; map: Return
         {a.sender_as_written && <p>{t('paper.from', { sender: show(a.sender_as_written) })}</p>}
       </PageHead>
       <div className="stack-lg">
+        <div className="row answer-tools">
+          <label htmlFor="al" className="label">{t('paper.answer_lang')}</label>
+          <select id="al" className="select" style={{ width: 'auto' }} value={answerLang} disabled={busy} onChange={(e) => onLang(e.target.value as Lang)}>
+            {LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}
+          </select>
+          {busy && <span className="help" aria-live="polite">{t('paper.explaining')}</span>}
+          <button className="btn btn--small" style={{ marginLeft: 'auto' }} onClick={copy}>{t('paper.copy')}</button>
+        </div>
+        {err && <Notice kind="danger" role="alert">{err}</Notice>}
         {r.judgment === 'likely_scam' && (
           <section className="verdict" role="alert">
             <h2>{t('paper.scam')}</h2>
@@ -222,16 +263,16 @@ function Answer({ r, map, original, onReset }: { r: ExplainResponse; map: Return
         )}
         <section className="sheet stack">
           <h2>{t('paper.what')}</h2>
-          <p>{show(a.what_it_is)}</p>
+          <p>{a.what_it_is ? show(a.what_it_is) : t('paper.what_removed')}</p>
           <div className="facts">
             <div className="fact">
               <span className="label">{t('paper.amount')}</span>
-              {a.amount_due === null ? (
-                <span>{t('paper.amount_none')}</span>
-              ) : r.amount_confirmed ? (
-                <span className="figure-big">{money(toMinor(a.amount_due, a.currency ?? 'USD') ?? 0, a.currency ?? 'USD', lang)}</span>
-              ) : (
+              {!r.amount_confirmed ? (
                 <span className="err">{t('paper.amount_unconfirmed')}</span>
+              ) : a.amount_due === null ? (
+                <span>{t('paper.amount_none')}</span>
+              ) : (
+                <span className="figure-big">{amountText}</span>
               )}
             </div>
             <div className="fact">
@@ -277,6 +318,18 @@ function Answer({ r, map, original, onReset }: { r: ExplainResponse; map: Return
         <p className="help">{t('paper.disclaimer')}</p>
         <button className="btn" onClick={onReset}>{t('paper.start_over')}</button>
       </div>
+      <Toast text={toast} onDone={() => setToast(null)} />
     </>
   );
+
+  async function copy() {
+    const when = r.judgment !== 'likely_scam' && basis.date ? `${t('paper.act_by')}: ${dateLong(basis.date, lang)}` : '';
+    const lines = [t(`kind.${a.kind}` as 'kind.other'), a.what_it_is ? show(a.what_it_is) : '', amountText && r.amount_confirmed ? `${t('paper.amount')}: ${amountText}` : '', when, ...a.next_steps.map((s, i) => `${i + 1}. ${show(s)}`)].filter(Boolean);
+    try {
+      await navigator.clipboard.writeText(lines.join('\n'));
+      setToast(t('common.copied'));
+    } catch {
+      setToast(t('common.copy_failed'));
+    }
+  }
 }

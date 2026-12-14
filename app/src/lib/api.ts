@@ -21,11 +21,23 @@ export async function call<T>(path: string, opts: { method?: string; body?: unkn
   try {
     res = await fetch(API + path, { method: opts.method ?? 'GET', headers, body: opts.body === undefined ? undefined : JSON.stringify(opts.body), signal: opts.signal });
   } catch (e) {
+    if ((e as Error).name === 'TimeoutError') throw new ApiError(0, 'timeout', 'timeout');
     if ((e as Error).name === 'AbortError') throw e;
     throw new ApiError(0, 'offline', 'offline');
   }
-  const text = await res.text();
-  const body = text ? JSON.parse(text) : null;
+  let text = '';
+  try {
+    text = await res.text();
+  } catch (e) {
+    if ((e as Error).name === 'TimeoutError') throw new ApiError(0, 'timeout', 'timeout');
+    throw new ApiError(0, 'offline', 'offline');
+  }
+  let body: { error?: string; message?: string } | null = null;
+  try {
+    body = text ? JSON.parse(text) : null;
+  } catch {
+    throw new ApiError(res.status || 502, 'bad_response', '');
+  }
   if (!res.ok) throw new ApiError(res.status, body?.error ?? 'error', body?.message ?? '');
   return body as T;
 }

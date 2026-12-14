@@ -1,0 +1,300 @@
+{"key": "CHIPOTLE 2291", "name": "Chipotle", "category": "restaurants", "aliases": ["Chipotle Mexican Grill"]}
+{"key": "MCDONALD'S F31205", "name": "McDonald's", "category": "restaurants"}
+{"key": "IN N OUT BURGER 112", "name": "In-N-Out Burger", "category": "restaurants", "aliases": ["In N Out"]}
+{"key": "PANDA EXPRESS #1879", "name": "Panda Express", "category": "restaurants"}
+{"key": "CHICK-FIL-A #03417", "name": "Chick-fil-A", "category": "restaurants"}
+{"key": "TACO BELL #031552", "name": "Taco Bell", "category": "restaurants"}
+{"key": "DOMINO'S 7713", "name": "Domino's", "category": "restaurants", "aliases": ["Domino's Pizza"]}
+{"key": "SHAKE SHACK #1210", "name": "Shake Shack", "category": "restaurants"}
+{"key": "FIVE GUYS 1342 QSR", "name": "Five Guys", "category": "restaurants"}
+{"key": "JACK IN THE BOX 3318", "name": "Jack in the Box", "category": "restaurants"}
+{"key": "THE CHEESECAKE FACTORY 0123", "name": "The Cheesecake Factory", "category": "restaurants", "aliases": ["Cheesecake Factory"]}
+{"key": "PF CHANGS #9102", "name": "P.F. Chang's", "category": "restaurants", "aliases": ["PF Chang's"]}
+{"key": "DIN TAI FUNG ARCADIA", "name": "Din Tai Fung", "category": "restaurants"}
+{"key": "SWEETGREEN SANTA MONICA", "name": "Sweetgreen", "category": "restaurants"}
+{"key": "CAVA 0217", "name": "CAVA", "category": "restaurants"}
+{"key": "RAISING CANES 0587", "name": "Raising Cane's", "category": "restaurants"}
+{"key": "WINGSTOP 1144", "name": "Wingstop", "category": "restaurants"}
+{"key": "POPEYES 11893", "name": "Popeyes", "category": "restaurants"}
+{"key": "EL POLLO LOCO #3389", "name": "El Pollo Loco", "category": "restaurants"}
+{"key": "JOLLIBEE WEST COVINA", "name": "Jollibee", "category": "restaurants"}
+{"key": "85C BAKERY CAFE IRVINE", "name": "85°C Bakery Cafe", "category": "restaurants", "aliases": ["85C Bakery", "85 Degrees"]}
+{"key": "HAIDILAO HOT POT ARCADIA", "name": "Haidilao Hot Pot", "category": "restaurants", "aliases": ["Haidilao"]}
+{"key": "KURA SUSHI USA 1022", "name": "Kura Sushi", "category": "restaurants"}
+{"key": "BJS RESTAURANTS 0532", "name": "BJ's Restaurant & Brewhouse", "category": "restaurants", "aliases": ["BJ's Restaurant"]}
+{"key": "PANERA BREAD #601143", "name": "Panera Bread", "category": "restaurants", "aliases": ["Panera"]}
+{"key": "NOODLES & CO 0277", "name": "Noodles & Company", "category": "restaurants", "aliases": ["Noodles and Company"]}
+{"key": "PORTOS BAKERY BURBANK", "name": "Porto's Bakery", "category": "restaurants", "aliases": ["Porto's"]}
+{"key": "TST* JOE'S PIZZA 123", "name": "Joe's Pizza", "category": "restaurants"}
+{"key": "SQ *BLUE BOTTLE COF", "name": "Blue Bottle Coffee", "category": "restaurants", "aliases": ["Blue Bottle"]}
+{"key": "STARBUCKS STORE 05521", "name": "Starbucks", "category": "restaurants"}
+{"key": "PEETS COFFEE #1520", "name": "Peet's Coffee", "category": "restaurants", "aliases": ["Peet's"]}
+{"key": "DUTCH BROS #0811", "name": "Dutch Bros Coffee", "category": "restaurants", "aliases": ["Dutch Bros"]}
+{"key": "DUNKIN #348112", "name": "Dunkin'", "category": "restaurants", "aliases": ["Dunkin Donuts"]}
+{"key": "PHILZ COFFEE 019", "name": "Philz Coffee", "category": "restaurants", "aliases": ["Philz"]}
+{"key": "BOBA GUYS 0118", "name": "Boba Guys", "category": "restaurants"}
+{"key": "TST* SUNRIGHT TEA STUDIO", "name": "Sunright Tea Studio", "category": "restaurants"}
+{"key": "SQ *TASTEA 0412", "name": "Tastea", "category": "restaurants"}
+{"key": "KUNG FU TEA #1219", "name": "Kung Fu Tea", "category": "restaurants"}
+{"key": "TST* GOLDEN DRAGON KITCHEN", "name": "Golden Dragon Kitchen", "category": "restaurants"}
+{"key": "SQ *LITTLE OAK COFFEE", "name": "Little Oak Coffee", "category": "restaurants"}
+{"key": "TST* MAMA LUCIA TRATTORIA", "name": "Mama Lucia Trattoria", "category": "restaurants"}
+{"key": "SQ *PAPER LANTERN TEA", "name": "Paper Lantern Tea", "category": "restaurants"}
+{"key": "TACOS EL GUERO 2", "name": "Tacos El Guero", "category": "restaurants"}
+{"key": "SEOUL GARDEN BBQ LA", "name": "Seoul Garden BBQ", "category": "restaurants"}
+{"key": "TST* SAKURA RAMEN HOUSE", "name": "Sakura Ramen House", "category": "restaurants"}
+{"key": "SQ *HILLTOP BAKERY", "name": "Hilltop Bakery", "category": "restaurants"}
+{"key": "TST* LUCKY DUMPLING - DTLA", "name": "Lucky Dumpling", "category": "restaurants"}
+{"key": "BANGKOK BASIL THAI CUISIN", "name": "Bangkok Basil Thai Cuisine", "category": "restaurants", "aliases": ["Bangkok Basil"]}
+{"key": "TST* HARBOR FISH GRILL", "name": "Harbor Fish Grill", "category": "restaurants"}
+{"key": "SQ *FERN AND FIG CAFE", "name": "Fern and Fig Cafe", "category": "restaurants", "aliases": ["Fern & Fig"]}
+{"key": "TST* NOODLE ALLEY - PASADENA", "name": "Noodle Alley", "category": "restaurants"}
+{"key": "PHO SAIGON NOODLE #2", "name": "Pho Saigon Noodle", "category": "restaurants"}
+{"key": "SQ *MORNING DOVE CAFE", "name": "Morning Dove Cafe", "category": "restaurants"}
+{"key": "TST* THE CORNER BISTRO 0042", "name": "The Corner Bistro", "category": "restaurants", "aliases": ["Corner Bistro"]}
+{"key": "SQ *JADE PALACE DIM SUM", "name": "Jade Palace Dim Sum", "category": "restaurants", "aliases": ["Jade Palace"]}
+{"key": "TST* SUNSET BURGER CO", "name": "Sunset Burger Co.", "category": "restaurants", "aliases": ["Sunset Burger"]}
+{"key": "SQ *ABUELA ROSA TAMALES", "name": "Abuela Rosa Tamales", "category": "restaurants"}
+{"key": "TST* WESTLAKE NOODLE BAR", "name": "Westlake Noodle Bar", "category": "restaurants"}
+{"key": "DOORDASH*GOLDENDRAGON", "name": "DoorDash (Golden Dragon)", "category": "food", "aliases": ["DoorDash"]}
+{"key": "DD *DOORDASH SAKURARAM", "name": "DoorDash (Sakura Ramen)", "category": "food", "aliases": ["DoorDash"]}
+{"key": "UBER *EATS PENDING", "name": "Uber Eats", "category": "food"}
+{"key": "UBER EATS HELP.UBER.COM", "name": "Uber Eats", "category": "food"}
+{"key": "GRUBHUB*LUCKYDUMPLING", "name": "Grubhub (Lucky Dumpling)", "category": "food", "aliases": ["Grubhub"]}
+{"key": "CAVIAR*CORNERBISTRO", "name": "Caviar (Corner Bistro)", "category": "food", "aliases": ["Caviar"]}
+{"key": "SEAMLSS*TWIN PALMS", "name": "Seamless (Twin Palms)", "category": "food", "aliases": ["Seamless"]}
+{"key": "INSTACART*HMART", "name": "Instacart (H Mart)", "category": "groceries", "aliases": ["Instacart"]}
+{"key": "GOPUFF 2Q8RK", "name": "Gopuff", "category": "food"}
+{"key": "WEEE! INC", "name": "Weee!", "category": "groceries", "aliases": ["Weee"]}
+{"key": "FRESHDIRECT", "name": "FreshDirect", "category": "groceries"}
+{"key": "TRADER JOE S #552", "name": "Trader Joe's", "category": "groceries"}
+{"key": "H MART LOS ANGELES", "name": "H Mart", "category": "groceries"}
+{"key": "99 RANCH MARKET #1207", "name": "99 Ranch Market", "category": "groceries", "aliases": ["99 Ranch"]}
+{"key": "SAFEWAY #1453", "name": "Safeway", "category": "groceries"}
+{"key": "WHOLEFDS LAX 10293", "name": "Whole Foods Market", "category": "groceries", "aliases": ["Whole Foods"]}
+{"key": "RALPHS #0137", "name": "Ralphs", "category": "groceries"}
+{"key": "VONS #2245", "name": "Vons", "category": "groceries"}
+{"key": "ALDI 72031", "name": "Aldi", "category": "groceries"}
+{"key": "SPROUTS FARMERS MKT #241", "name": "Sprouts Farmers Market", "category": "groceries", "aliases": ["Sprouts"]}
+{"key": "SMART AND FINAL 421", "name": "Smart & Final", "category": "groceries", "aliases": ["Smart and Final"]}
+{"key": "NIJIYA MARKET TORRANCE", "name": "Nijiya Market", "category": "groceries"}
+{"key": "MITSUWA MARKETPLACE TORR", "name": "Mitsuwa Marketplace", "category": "groceries", "aliases": ["Mitsuwa"]}
+{"key": "ZION MARKET IRVINE", "name": "Zion Market", "category": "groceries"}
+{"key": "SEAFOOD CITY #12", "name": "Seafood City", "category": "groceries"}
+{"key": "GREENLEAF ASIAN GROCERY", "name": "Greenleaf Asian Grocery", "category": "groceries"}
+{"key": "SQ *SUNNY ACRES FARM STAND", "name": "Sunny Acres Farm Stand", "category": "groceries"}
+{"key": "HOLLYWOOD FARMERS MKT", "name": "Hollywood Farmers' Market", "category": "groceries"}
+{"key": "TARGET 00021945", "name": "Target", "category": "retail"}
+{"key": "WAL-MART #2231", "name": "Walmart", "category": "retail"}
+{"key": "COSTCO WHSE #0479", "name": "Costco", "category": "retail"}
+{"key": "COSTCO GAS #0479", "name": "Costco Gas", "category": "transport", "aliases": ["Costco"]}
+{"key": "AMZN MKTP US*2K4LM8QZ1", "name": "Amazon", "category": "shopping", "aliases": ["Amazon Marketplace"]}
+{"key": "AMAZON.COM*7R2LP0KX3", "name": "Amazon", "category": "shopping"}
+{"key": "CVS/PHARMACY #09812", "name": "CVS Pharmacy", "category": "retail", "aliases": ["CVS"]}
+{"key": "WALGREENS #11382", "name": "Walgreens", "category": "retail"}
+{"key": "HOME DEPOT #6615", "name": "The Home Depot", "category": "home", "aliases": ["Home Depot"]}
+{"key": "LOWES #01822", "name": "Lowe's", "category": "home"}
+{"key": "IKEA BURBANK", "name": "IKEA", "category": "home"}
+{"key": "BEST BUY 00001826", "name": "Best Buy", "category": "retail"}
+{"key": "TJ MAXX #0822", "name": "T.J. Maxx", "category": "retail", "aliases": ["TJ Maxx"]}
+{"key": "ROSS STORES #1355", "name": "Ross Dress for Less", "category": "retail", "aliases": ["Ross"]}
+{"key": "UNIQLO USA 0402", "name": "Uniqlo", "category": "retail"}
+{"key": "REI #77 ARCADIA", "name": "REI", "category": "retail"}
+{"key": "DAISO #0145", "name": "Daiso", "category": "retail"}
+{"key": "MUJI USA LA", "name": "Muji", "category": "retail"}
+{"key": "SEPHORA 0517", "name": "Sephora", "category": "retail"}
+{"key": "ULTA #0228", "name": "Ulta Beauty", "category": "retail", "aliases": ["Ulta"]}
+{"key": "PETCO 1277", "name": "Petco", "category": "retail"}
+{"key": "BARNES & NOBLE #2771", "name": "Barnes & Noble", "category": "books"}
+{"key": "KINOKUNIYA LOS ANGELES", "name": "Kinokuniya", "category": "books"}
+{"key": "THE LAST BOOKSTORE", "name": "The Last Bookstore", "category": "books"}
+{"key": "SQ *PAGE TURNER BOOKS", "name": "Page Turner Books", "category": "books"}
+{"key": "ETSY.COM - CLAYANDKILN", "name": "Etsy (ClayAndKiln)", "category": "shopping", "aliases": ["Etsy"]}
+{"key": "PAYPAL *EBAY 7HQ2", "name": "eBay", "category": "shopping"}
+{"key": "TEMU.COM", "name": "Temu", "category": "shopping"}
+{"key": "WAYFAIR*4231877", "name": "Wayfair", "category": "home"}
+{"key": "CHEWY.COM", "name": "Chewy", "category": "shopping"}
+{"key": "ALIEXPRESS.COM", "name": "AliExpress", "category": "shopping"}
+{"key": "SP * CANDLEWICK CO", "name": "Candlewick Co.", "category": "shopping", "aliases": ["Candlewick"]}
+{"key": "SP * MOSSY OAK PLANTS", "name": "Mossy Oak Plants", "category": "shopping"}
+{"key": "SQ *BRIGHTSIDE FLORIST", "name": "Brightside Florist", "category": "shopping"}
+{"key": "APPLE STORE R102", "name": "Apple Store", "category": "retail", "aliases": ["Apple"]}
+{"key": "SHELL OIL 57443298", "name": "Shell", "category": "transport"}
+{"key": "CHEVRON 0201882", "name": "Chevron", "category": "transport"}
+{"key": "ARCO #42817 AMPM", "name": "ARCO", "category": "transport", "aliases": ["ARCO ampm"]}
+{"key": "76 - SUNSET BLVD", "name": "76", "category": "transport", "aliases": ["76 Gas"]}
+{"key": "UBER *TRIP HELP.UBER.COM CA", "name": "Uber", "category": "transport"}
+{"key": "LYFT *RIDE SUN 3PM", "name": "Lyft", "category": "transport"}
+{"key": "METRO TAP CARD RELOAD", "name": "LA Metro TAP", "category": "transport", "aliases": ["Metro TAP"]}
+{"key": "MTA*NYCT PAYGO", "name": "MTA (New York subway)", "category": "transport", "aliases": ["MTA", "OMNY"]}
+{"key": "AMTRAK .COM 2910341", "name": "Amtrak", "category": "transport"}
+{"key": "SOUTHWES 5262178049321", "name": "Southwest Airlines", "category": "transport", "aliases": ["Southwest"]}
+{"key": "UNITED 0162345678901", "name": "United Airlines", "category": "transport", "aliases": ["United"]}
+{"key": "DELTA AIR 0062178093345", "name": "Delta Air Lines", "category": "transport", "aliases": ["Delta"]}
+{"key": "EVA AIRWAYS 6952331028", "name": "EVA Air", "category": "transport"}
+{"key": "CATHAY PACIFIC 1601234", "name": "Cathay Pacific", "category": "transport"}
+{"key": "LAZ PARKING 690112", "name": "LAZ Parking", "category": "transport"}
+{"key": "PARKMOBILE 3", "name": "ParkMobile", "category": "transport"}
+{"key": "SPOTHERO 8423", "name": "SpotHero", "category": "transport"}
+{"key": "CITY OF ALDER BAY PARKING", "name": "City of Alder Bay parking", "category": "transport"}
+{"key": "LIME*RIDE 4KD2", "name": "Lime", "category": "transport"}
+{"key": "TESLA SUPERCHARGER US", "name": "Tesla Supercharger", "category": "transport", "aliases": ["Tesla"]}
+{"key": "CHARGEPOINT INC", "name": "ChargePoint", "category": "transport"}
+{"key": "SQ *QUICKSHINE CAR WASH", "name": "QuickShine Car Wash", "category": "transport"}
+{"key": "DMV CA ONLINE", "name": "California DMV", "category": "transport", "aliases": ["DMV"]}
+{"key": "PG&E WEBRECURRING", "name": "PG&E", "category": "utilities", "aliases": ["Pacific Gas and Electric"]}
+{"key": "CON ED OF NY INTELLIGENT", "name": "Con Edison", "category": "utilities", "aliases": ["ConEd"]}
+{"key": "SDGE WEB PAYMENT", "name": "SDG&E", "category": "utilities", "aliases": ["San Diego Gas & Electric"]}
+{"key": "PASADENA WATER AND POWER", "name": "Pasadena Water and Power", "category": "utilities"}
+{"key": "MAPLE VALLEY WATER DIST", "name": "Maple Valley Water District", "category": "utilities"}
+{"key": "ALDER BAY REFUSE SVC", "name": "Alder Bay Refuse Service", "category": "utilities"}
+{"key": "CITY OF ALDER BAY UTIL", "name": "City of Alder Bay Utilities", "category": "utilities"}
+{"key": "CRICKET WIRELESS 8231", "name": "Cricket Wireless", "category": "phone", "aliases": ["Cricket"]}
+{"key": "VISIBLE SERVICE", "name": "Visible", "category": "phone"}
+{"key": "BOOST MOBILE", "name": "Boost Mobile", "category": "phone"}
+{"key": "METRO BY T MOBL", "name": "Metro by T-Mobile", "category": "phone", "aliases": ["Metro by T-Mobile"]}
+{"key": "FRONTIER COMM", "name": "Frontier", "category": "internet", "aliases": ["Frontier Communications"]}
+{"key": "COX COMM SVCS", "name": "Cox", "category": "internet", "aliases": ["Cox Communications"]}
+{"key": "STARLINK INTERNET", "name": "Starlink", "category": "internet"}
+{"key": "GOOGLE FIBER", "name": "Google Fiber", "category": "internet"}
+{"key": "ALLSTATE INS 4482", "name": "Allstate", "category": "insurance"}
+{"key": "FARMERS INSURANCE", "name": "Farmers Insurance", "category": "insurance", "aliases": ["Farmers"]}
+{"key": "LIBERTY MUTUAL INS", "name": "Liberty Mutual", "category": "insurance"}
+{"key": "KAISER PERMANENTE ONLINE", "name": "Kaiser Permanente", "category": "insurance", "aliases": ["Kaiser"]}
+{"key": "USAA P&C INT AUTOPAY", "name": "USAA", "category": "insurance"}
+{"key": "HARBORLINE MUTUAL INS", "name": "Harborline Mutual", "category": "insurance"}
+{"key": "FIGMA MONTHLY RENEWAL", "name": "Figma", "category": "software"}
+{"key": "SLACK T0451NMX", "name": "Slack", "category": "software"}
+{"key": "ATLASSIAN 4471", "name": "Atlassian", "category": "software"}
+{"key": "SQSP* INV98123417", "name": "Squarespace", "category": "software"}
+{"key": "GODADDY.COM", "name": "GoDaddy", "category": "software"}
+{"key": "CLOUDFLARE", "name": "Cloudflare", "category": "software"}
+{"key": "DIGITALOCEAN.COM", "name": "DigitalOcean", "category": "software"}
+{"key": "AWS EMEA", "name": "Amazon Web Services", "category": "software", "aliases": ["AWS"]}
+{"key": "JETBRAINS AMERICAS", "name": "JetBrains", "category": "software"}
+{"key": "EVERNOTE", "name": "Evernote", "category": "software"}
+{"key": "DOCUSIGN INC", "name": "DocuSign", "category": "software"}
+{"key": "TURBOTAX ONLINE", "name": "TurboTax", "category": "software", "aliases": ["Intuit TurboTax"]}
+{"key": "INTUIT *QUICKBOOKS", "name": "QuickBooks", "category": "software", "aliases": ["Intuit QuickBooks"]}
+{"key": "BACKBLAZE INC", "name": "Backblaze", "category": "storage"}
+{"key": "BOX.COM", "name": "Box", "category": "storage"}
+{"key": "WWW.FOTOVAULT.COM", "name": "FotoVault", "category": "storage"}
+{"key": "MIDJOURNEY INC.", "name": "Midjourney", "category": "software"}
+{"key": "SURFSHARK", "name": "Surfshark", "category": "software"}
+{"key": "PROTON AG", "name": "Proton", "category": "software", "aliases": ["Proton Mail", "Proton VPN"]}
+{"key": "BITWARDEN", "name": "Bitwarden", "category": "software"}
+{"key": "LIFE360", "name": "Life360", "category": "software"}
+{"key": "TINDER", "name": "Tinder", "category": "other"}
+{"key": "SCRIBD", "name": "Scribd", "category": "books", "aliases": ["Everand"]}
+{"key": "BLINKIST", "name": "Blinkist", "category": "books"}
+{"key": "LIBRO.FM", "name": "Libro.fm", "category": "books"}
+{"key": "SUBSTACK", "name": "Substack", "category": "news"}
+{"key": "THE ATLANTIC", "name": "The Atlantic", "category": "news"}
+{"key": "NEW YORKER SUBSCRIPTION", "name": "The New Yorker", "category": "news"}
+{"key": "BLOOMBERG", "name": "Bloomberg", "category": "news"}
+{"key": "THE INFORMATION", "name": "The Information", "category": "news"}
+{"key": "APPLE NEWS", "name": "Apple News+", "category": "news", "aliases": ["Apple"]}
+{"key": "SOUNDCLOUD", "name": "SoundCloud", "category": "music"}
+{"key": "DEEZER", "name": "Deezer", "category": "music"}
+{"key": "STEAMGAMES.COM 4259522985", "name": "Steam", "category": "gaming"}
+{"key": "PAYPAL *STEAMGAMES", "name": "Steam", "category": "gaming"}
+{"key": "EPIC GAMES", "name": "Epic Games", "category": "gaming"}
+{"key": "ROBLOX CORPORATION", "name": "Roblox", "category": "gaming"}
+{"key": "BLIZZARD ENT", "name": "Blizzard", "category": "gaming", "aliases": ["Battle.net"]}
+{"key": "TWITCH INTERACTIVE", "name": "Twitch", "category": "video"}
+{"key": "MUBI", "name": "MUBI", "category": "video"}
+{"key": "CRITERION CHANNEL", "name": "The Criterion Channel", "category": "video", "aliases": ["Criterion"]}
+{"key": "KANOPY", "name": "Kanopy", "category": "video"}
+{"key": "ZWIFT INC", "name": "Zwift", "category": "fitness"}
+{"key": "OURA RING", "name": "Oura", "category": "wellness"}
+{"key": "WHOOP INC", "name": "WHOOP", "category": "fitness"}
+{"key": "BETTERHELP", "name": "BetterHelp", "category": "wellness"}
+{"key": "TALKSPACE", "name": "Talkspace", "category": "wellness"}
+{"key": "GOODRX GOLD", "name": "GoodRx Gold", "category": "wellness", "aliases": ["GoodRx"]}
+{"key": "HIMS & HERS", "name": "Hims & Hers", "category": "wellness", "aliases": ["Hims"]}
+{"key": "ORANGETHEORY FITNESS", "name": "Orangetheory Fitness", "category": "fitness", "aliases": ["Orangetheory"]}
+{"key": "EQUINOX 0413", "name": "Equinox", "category": "fitness"}
+{"key": "CRUNCH FITNESS 2210", "name": "Crunch Fitness", "category": "fitness", "aliases": ["Crunch"]}
+{"key": "YMCA OF ALDER BAY", "name": "YMCA", "category": "fitness"}
+{"key": "SQ *SUNSET PIANO STUDIO", "name": "Sunset Piano Studio", "category": "education"}
+{"key": "WESTSIDE MARTIAL ARTS", "name": "Westside Martial Arts", "category": "fitness"}
+{"key": "SQ *SUNRISE YOGA COLLECTIVE", "name": "Sunrise Yoga Collective", "category": "fitness"}
+{"key": "MASTERCLASS", "name": "MasterClass", "category": "education"}
+{"key": "COURSERA", "name": "Coursera", "category": "education"}
+{"key": "UDEMY", "name": "Udemy", "category": "education"}
+{"key": "KHANACADEMY.ORG", "name": "Khan Academy", "category": "other", "aliases": ["Khan Academy donation"]}
+{"key": "ROSETTA STONE", "name": "Rosetta Stone", "category": "education"}
+{"key": "BABBEL", "name": "Babbel", "category": "education"}
+{"key": "BRILLIANT.ORG", "name": "Brilliant", "category": "education"}
+{"key": "ABCMOUSE.COM", "name": "ABCmouse", "category": "education"}
+{"key": "KUMON ALDER BAY", "name": "Kumon", "category": "education"}
+{"key": "BARKBOX*", "name": "BarkBox", "category": "shopping"}
+{"key": "FABFITFUN", "name": "FabFitFun", "category": "shopping"}
+{"key": "STITCH FIX", "name": "Stitch Fix", "category": "shopping"}
+{"key": "DOLLAR SHAVE CLUB", "name": "Dollar Shave Club", "category": "shopping"}
+{"key": "BUTCHERBOX", "name": "ButcherBox", "category": "food"}
+{"key": "FACTOR 75", "name": "Factor", "category": "food", "aliases": ["Factor_"]}
+{"key": "BLUE APRON", "name": "Blue Apron", "category": "food"}
+{"key": "THRIVE MARKET", "name": "Thrive Market", "category": "groceries"}
+{"key": "MISFITS MARKET", "name": "Misfits Market", "category": "groceries"}
+{"key": "PAYPAL *FRESHCRATE MEALS", "name": "FreshCrate Meals", "category": "food"}
+{"key": "ADT SECURITY", "name": "ADT", "category": "home"}
+{"key": "SIMPLISAFE", "name": "SimpliSafe", "category": "home"}
+{"key": "ARLO TECHNOLOGIES", "name": "Arlo", "category": "home"}
+{"key": "CLEANSWEEP HOME SVCS", "name": "CleanSweep Home Services", "category": "home"}
+{"key": "SQ *ALDER BAY PEST CONTROL", "name": "Alder Bay Pest Control", "category": "home"}
+{"key": "TASKRABBIT", "name": "TaskRabbit", "category": "home"}
+{"key": "ANGI", "name": "Angi", "category": "home", "aliases": ["Angie's List"]}
+{"key": "PUBLIC STORAGE 21882", "name": "Public Storage", "category": "home"}
+{"key": "EXTRA SPACE 4417", "name": "Extra Space Storage", "category": "home"}
+{"key": "ROVER.COM", "name": "Rover", "category": "other"}
+{"key": "BANFIELD PET HOSP", "name": "Banfield Pet Hospital", "category": "other", "aliases": ["Banfield"]}
+{"key": "TRUPANION", "name": "Trupanion", "category": "insurance"}
+{"key": "LEGALZOOM", "name": "LegalZoom", "category": "other"}
+{"key": "KIVA.ORG", "name": "Kiva", "category": "other"}
+{"key": "WIKIMEDIA FOUNDATION", "name": "Wikimedia Foundation", "category": "other", "aliases": ["Wikipedia donation"]}
+{"key": "RED CROSS DONATION", "name": "American Red Cross", "category": "other", "aliases": ["Red Cross"]}
+{"key": "SQ *HARBORVIEW MUSEUM", "name": "Harborview Museum", "category": "other"}
+{"key": "TICKETMASTER", "name": "Ticketmaster", "category": "other"}
+{"key": "AMC THEATRES 2210", "name": "AMC Theatres", "category": "other", "aliases": ["AMC"]}
+{"key": "REGAL CINEMAS 0412", "name": "Regal Cinemas", "category": "other", "aliases": ["Regal"]}
+{"key": "AIRBNB HMQ2K4", "name": "Airbnb", "category": "other"}
+{"key": "BOOKING.COM HOTEL", "name": "Booking.com", "category": "other"}
+{"key": "EXPEDIA 7212331", "name": "Expedia", "category": "other"}
+{"key": "MARRIOTT SAN DIEGO", "name": "Marriott", "category": "other"}
+{"key": "ALIPAY *TAOBAO", "name": "Taobao (via Alipay)", "category": "shopping", "aliases": ["Taobao", "Alipay"]}
+{"key": "WEIXIN*SHANGHAI MERCH", "name": "WeChat Pay merchant (Shanghai)", "category": "other", "aliases": ["WeChat Pay"]}
+{"key": "OCTOPUS CARDS LTD", "name": "Octopus card top-up", "category": "transport", "aliases": ["Octopus"]}
+{"key": "EASYCARD CORP TAIPEI", "name": "EasyCard top-up", "category": "transport", "aliases": ["EasyCard", "悠遊卡"]}
+{"key": "7-ELEVEN 38821", "name": "7-Eleven", "category": "retail"}
+{"key": "FAMILYMART TOKYO", "name": "FamilyMart", "category": "retail"}
+{"key": "LAWSON STORE TOKYO", "name": "Lawson", "category": "retail"}
+{"key": "SQ *JB LLC", "name": "JB LLC", "category": "other", "hard": true}
+{"key": "PAYPAL *GLOBALSERV", "name": "Globalserv", "category": "other", "hard": true}
+{"key": "CKO*PADDLE.NET* N8N", "name": "n8n (billed through Paddle)", "category": "software", "aliases": ["n8n", "Paddle"], "hard": true}
+{"key": "SP * KITTYCAT CO", "name": "Kittycat Co.", "category": "shopping", "hard": true}
+{"key": "POS 4471 KWIK STOP #2", "name": "Kwik Stop", "category": "retail", "hard": true}
+{"key": "TST* THE STANDARD 0042", "name": "The Standard", "category": "restaurants", "hard": true}
+{"key": "PP*MAPLEHOLDINGS", "name": "Maple Holdings", "category": "other", "hard": true}
+{"key": "IC* CORNERSTORE", "name": "Corner Store (via Instacart)", "category": "groceries", "aliases": ["Instacart"], "hard": true}
+{"key": "FS *SOFTWAREKIT", "name": "SoftwareKit (via FastSpring)", "category": "software", "aliases": ["FastSpring"], "hard": true}
+{"key": "2CO.COM*UTILSOFT", "name": "UtilSoft (via 2Checkout)", "category": "software", "aliases": ["2Checkout"], "hard": true}
+{"key": "DRI*AVAST", "name": "Avast (via Digital River)", "category": "software", "aliases": ["Avast"], "hard": true}
+{"key": "MSBILL.INFO", "name": "Microsoft purchase", "category": "software", "aliases": ["Microsoft"], "hard": true}
+{"key": "SQ *KD", "name": "KD", "category": "other", "hard": true}
+{"key": "TST* BAR 1201", "name": "Bar 1201", "category": "restaurants", "hard": true}
+{"key": "SQ *M&J ENTERPRISES", "name": "M&J Enterprises", "category": "other", "hard": true}
+{"key": "PAYPAL *ACCTVERIFY", "name": "PayPal account verification", "category": "other", "aliases": ["PayPal"], "hard": true}
+{"key": "GOOGLE *SVCSAPPS_ALDER", "name": "Google Workspace (alder domain)", "category": "software", "aliases": ["Google Workspace"], "hard": true}
+{"key": "AMZ*PRIMEVIDEO CHANNELS", "name": "Prime Video Channels", "category": "video", "aliases": ["Amazon Prime Video"], "hard": true}
+{"key": "NAYAX VENDING 4471", "name": "Vending machine (Nayax)", "category": "food", "aliases": ["Nayax"], "hard": true}
+{"key": "CANTEEN VENDING", "name": "Canteen vending machine", "category": "food", "aliases": ["Canteen"], "hard": true}
+{"key": "SQ *FARMERS MKT VENDOR 22", "name": "Farmers market vendor", "category": "groceries", "hard": true}
+{"key": "EB *SPRING GALA 2026", "name": "Eventbrite (Spring Gala 2026)", "category": "other", "aliases": ["Eventbrite"], "hard": true}
+{"key": "CLOVER* ROSA'S", "name": "Rosa's", "category": "restaurants", "hard": true}
+{"key": "TOAST* KITCHEN 22", "name": "Kitchen 22", "category": "restaurants", "hard": true}
+{"key": "SUMUP *MARKET STALL", "name": "Market stall (SumUp)", "category": "other", "hard": true}
+{"key": "BT*DUNKINWALLET", "name": "Dunkin' (prepaid wallet)", "category": "restaurants", "aliases": ["Dunkin'"], "hard": true}
+{"key": "PADDLE.NET* RAYCAST", "name": "Raycast (billed through Paddle)", "category": "software", "aliases": ["Raycast"], "hard": true}
+{"key": "ZTL*ALDERBAYCHURCH", "name": "Alder Bay Church (donation)", "category": "other", "hard": true}
+{"key": "SQ *ACME AUTO 7", "name": "Acme Auto", "category": "transport", "hard": true}

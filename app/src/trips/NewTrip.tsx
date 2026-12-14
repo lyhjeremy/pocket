@@ -6,20 +6,23 @@ import { rememberTrip } from '../lib/store';
 import { go } from '../lib/router';
 import { PageHead, Busy, Notice, errorText } from '../ui/bits';
 
+// Latin names match whole words only ("UK" is not the "uk" in "Fukuoka"); Chinese names match anywhere.
+const place = (latin: string, cjk: string) => new RegExp(`\\b(?:${latin})\\b${cjk ? `|${cjk}` : ''}`, 'i');
+
 const PLACE_CURRENCY: [RegExp, string][] = [
-  [/tokyo|osaka|kyoto|japan|日本|東京|东京|大阪|京都|sapporo|okinawa/i, 'JPY'],
-  [/hong kong|香港|kowloon|九龍|九龙/i, 'HKD'],
-  [/taipei|taiwan|台北|台灣|台湾|kaohsiung|高雄|台中/i, 'TWD'],
-  [/shanghai|beijing|china|上海|北京|中國|中国|shenzhen|深圳|guangzhou|廣州|广州|chengdu|成都/i, 'CNY'],
-  [/seoul|korea|首爾|首尔|busan|韓國|韩国/i, 'KRW'],
-  [/bangkok|thailand|曼谷|泰國|泰国|phuket|chiang mai/i, 'THB'],
-  [/singapore|新加坡/i, 'SGD'],
-  [/london|uk|england|scotland|倫敦|伦敦|英國|英国/i, 'GBP'],
-  [/paris|france|rome|italy|madrid|spain|berlin|germany|amsterdam|lisbon|vienna|巴黎|羅馬|罗马|歐洲|欧洲/i, 'EUR'],
-  [/vancouver|toronto|canada|溫哥華|温哥华|多倫多|多伦多/i, 'CAD'],
-  [/sydney|melbourne|australia|悉尼|雪梨|墨爾本|墨尔本/i, 'AUD'],
-  [/macau|macao|澳門|澳门/i, 'MOP'],
-  [/mexico|cancun|墨西哥/i, 'MXN'],
+  [place('tokyo|osaka|kyoto|japan|sapporo|okinawa|fukuoka|nagoya|hiroshima|nara|hokkaido|yokohama|kobe', '日本|東京|东京|大阪|京都|福岡|福冈|北海道|沖繩|冲绳|名古屋'), 'JPY'],
+  [place('hong kong|kowloon', '香港|九龍|九龙'), 'HKD'],
+  [place('taipei|taiwan|kaohsiung|taichung|tainan', '台北|台灣|台湾|高雄|台中|台南'), 'TWD'],
+  [place('shanghai|beijing|china|shenzhen|guangzhou|chengdu|hangzhou', '上海|北京|中國|中国|深圳|廣州|广州|成都|杭州'), 'CNY'],
+  [place('seoul|korea|busan|jeju', '首爾|首尔|釜山|韓國|韩国|濟州|济州'), 'KRW'],
+  [place('bangkok|thailand|phuket|chiang mai', '曼谷|泰國|泰国|普吉'), 'THB'],
+  [place('singapore', '新加坡'), 'SGD'],
+  [place('london|uk|united kingdom|england|scotland|edinburgh|manchester', '倫敦|伦敦|英國|英国'), 'GBP'],
+  [place('paris|france|rome|italy|madrid|barcelona|spain|berlin|munich|germany|amsterdam|lisbon|portugal|vienna|athens|dublin', '巴黎|羅馬|罗马|歐洲|欧洲|法國|法国|德國|德国|意大利|義大利|西班牙'), 'EUR'],
+  [place('vancouver|toronto|montreal|canada', '溫哥華|温哥华|多倫多|多伦多|加拿大'), 'CAD'],
+  [place('sydney|melbourne|brisbane|australia', '悉尼|雪梨|墨爾本|墨尔本|澳洲'), 'AUD'],
+  [place('macau|macao', '澳門|澳门'), 'MOP'],
+  [place('mexico|cancun', '墨西哥'), 'MXN'],
 ];
 
 export function guessCurrency(place: string): string | null {

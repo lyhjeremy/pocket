@@ -10,7 +10,7 @@ export function todayUtc(): string {
 }
 
 export function json(data: unknown, status = 200, headers: Record<string, string> = {}): Response {
-  return new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers } });
+  return new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', ...headers } });
 }
 
 export function corsHeaders(req: Request, env: Env): Record<string, string> {
@@ -28,12 +28,36 @@ export function corsHeaders(req: Request, env: Env): Record<string, string> {
     : { vary: 'origin' };
 }
 
+/**
+ * Reads a JSON body of at most `max` bytes. Requests with a body must say they are JSON, which also means a
+ * browser on another site cannot send one without a CORS preflight that this Worker refuses.
+ */
 export async function readJson(req: Request, max = 32 * 1024): Promise<unknown> {
   const len = Number(req.headers.get('content-length') ?? '0');
   if (len > max) throw new HttpError(413, 'too_large');
-  const text = await req.text();
-  if (text.length > max) throw new HttpError(413, 'too_large');
-  if (!text) return {};
+  if (!req.body) return {};
+  const reader = req.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let size = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > max) {
+      await reader.cancel();
+      throw new HttpError(413, 'too_large');
+    }
+    chunks.push(value);
+  }
+  if (size === 0) return {};
+  if (!/^application\/json\b/i.test(req.headers.get('content-type') ?? '')) throw new HttpError(415, 'json_only', 'Send the body as application/json.');
+  const bytes = new Uint8Array(size);
+  let at = 0;
+  for (const c of chunks) {
+    bytes.set(c, at);
+    at += c.byteLength;
+  }
+  const text = new TextDecoder().decode(bytes);
   try {
     return JSON.parse(text);
   } catch {

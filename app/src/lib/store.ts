@@ -26,8 +26,12 @@ export function savedTrips(): SavedTrip[] {
 }
 
 export function rememberTrip(t: Omit<SavedTrip, 'opened_at'>): void {
-  const list = savedTrips().filter((x) => x.id !== t.id);
-  list.unshift({ ...t, opened_at: new Date().toISOString() });
+  const all = savedTrips();
+  const old = all.find((x) => x.id === t.id);
+  // Opening the view link on a device that can already edit keeps the edit key.
+  const keep = old && old.kind === 'edit' && t.kind === 'view' ? old : t;
+  const list = all.filter((x) => x.id !== t.id);
+  list.unshift({ ...keep, name: t.name || old?.name || '', opened_at: new Date().toISOString() });
   localStorage.setItem(TRIPS, JSON.stringify(list.slice(0, 50)));
 }
 

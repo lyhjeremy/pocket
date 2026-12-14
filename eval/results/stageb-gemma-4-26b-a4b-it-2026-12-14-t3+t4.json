@@ -1,0 +1,3433 @@
+{
+ "model": "@cf/google/gemma-4-26b-a4b-it",
+ "date": "2026-12-14",
+ "prompt_note": "prompts as in shared/src/prompts.ts at this commit",
+ "t3": [
+  {
+   "key": "CHIPOTLE 2291",
+   "want": "Chipotle",
+   "got": "Chipotle",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "MCDONALD'S F31205",
+   "want": "McDonald's",
+   "got": "McDonald's",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "IN N OUT BURGER 112",
+   "want": "In-N-Out Burger",
+   "got": "In-N-Out Burger",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "PANDA EXPRESS #1879",
+   "want": "Panda Express",
+   "got": "Panda Express",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "CHICK-FIL-A #03417",
+   "want": "Chick-fil-A",
+   "got": "Chick-fil-A",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TACO BELL #031552",
+   "want": "Taco Bell",
+   "got": "Taco Bell",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "DOMINO'S 7713",
+   "want": "Domino's",
+   "got": "Domino's",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SHAKE SHACK #1210",
+   "want": "Shake Shack",
+   "got": "Shake Shack",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "FIVE GUYS 1342 QSR",
+   "want": "Five Guys",
+   "got": "Five Guys",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "JACK IN THE BOX 3318",
+   "want": "Jack in the Box",
+   "got": "Jack in the Box",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "THE CHEESECAKE FACTORY 0123",
+   "want": "The Cheesecake Factory",
+   "got": "The Cheesecake Factory",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "PF CHANGS #9102",
+   "want": "P.F. Chang's",
+   "got": "P.F. Chang's",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "DIN TAI FUNG ARCADIA",
+   "want": "Din Tai Fung",
+   "got": "Din Tai Fung",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SWEETGREEN SANTA MONICA",
+   "want": "Sweetgreen",
+   "got": "Sweetgreen",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "CAVA 0217",
+   "want": "CAVA",
+   "got": "Cava",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "RAISING CANES 0587",
+   "want": "Raising Cane's",
+   "got": "Raising Cane's",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "WINGSTOP 1144",
+   "want": "Wingstop",
+   "got": "Wingstop",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "POPEYES 11893",
+   "want": "Popeyes",
+   "got": "Popeyes",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "EL POLLO LOCO #3389",
+   "want": "El Pollo Loco",
+   "got": "El Pollo Loco",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "JOLLIBEE WEST COVINA",
+   "want": "Jollibee",
+   "got": "Jollibee",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "85C BAKERY CAFE IRVINE",
+   "want": "85°C Bakery Cafe",
+   "got": "85C Bakery Cafe",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "HAIDILAO HOT POT ARCADIA",
+   "want": "Haidilao Hot Pot",
+   "got": "Haidilao Hot Pot",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "KURA SUSHI USA 1022",
+   "want": "Kura Sushi",
+   "got": "Kura Sushi",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "BJS RESTAURANTS 0532",
+   "want": "BJ's Restaurant & Brewhouse",
+   "got": "BJ's Restaurant & Brewhouse",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "PANERA BREAD #601143",
+   "want": "Panera Bread",
+   "got": "Panera Bread",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "NOODLES & CO 0277",
+   "want": "Noodles & Company",
+   "got": "Noodles & Co",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "PORTOS BAKERY BURBANK",
+   "want": "Porto's Bakery",
+   "got": "Porto's Bakery",
+   "nameOk": true,
+   "catOk": false,
+   "category": "other",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* JOE'S PIZZA 123",
+   "want": "Joe's Pizza",
+   "got": "Joe's Pizza",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *BLUE BOTTLE COF",
+   "want": "Blue Bottle Coffee",
+   "got": "Blue Bottle Coffee",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "STARBUCKS STORE 05521",
+   "want": "Starbucks",
+   "got": "Starbucks",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "PEETS COFFEE #1520",
+   "want": "Peet's Coffee",
+   "got": "Peet's Coffee",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "DUTCH BROS #0811",
+   "want": "Dutch Bros Coffee",
+   "got": "Dutch Bros Coffee",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "DUNKIN #348112",
+   "want": "Dunkin'",
+   "got": "Dunkin'",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "PHILZ COFFEE 019",
+   "want": "Philz Coffee",
+   "got": "Philz Coffee",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "BOBA GUYS 0118",
+   "want": "Boba Guys",
+   "got": "Boba Guys",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* SUNRIGHT TEA STUDIO",
+   "want": "Sunright Tea Studio",
+   "got": "Sunright Tea Studio",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *TASTEA 0412",
+   "want": "Tastea",
+   "got": "Tastea",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "KUNG FU TEA #1219",
+   "want": "Kung Fu Tea",
+   "got": "Kung Fu Tea",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* GOLDEN DRAGON KITCHEN",
+   "want": "Golden Dragon Kitchen",
+   "got": "Golden Dragon Kitchen",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *LITTLE OAK COFFEE",
+   "want": "Little Oak Coffee",
+   "got": "Little Oak Coffee",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* MAMA LUCIA TRATTORIA",
+   "want": "Mama Lucia Trattoria",
+   "got": "Mama Lucia Trattoria",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *PAPER LANTERN TEA",
+   "want": "Paper Lantern Tea",
+   "got": "Paper Lantern Tea",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TACOS EL GUERO 2",
+   "want": "Tacos El Guero",
+   "got": "Tacos El Guero",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SEOUL GARDEN BBQ LA",
+   "want": "Seoul Garden BBQ",
+   "got": "Seoul Garden BBQ",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* SAKURA RAMEN HOUSE",
+   "want": "Sakura Ramen House",
+   "got": "Sakura Ramen House",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *HILLTOP BAKERY",
+   "want": "Hilltop Bakery",
+   "got": "Hilltop Bakery",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* LUCKY DUMPLING - DTLA",
+   "want": "Lucky Dumpling",
+   "got": "Lucky Dumpling",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "BANGKOK BASIL THAI CUISIN",
+   "want": "Bangkok Basil Thai Cuisine",
+   "got": "Bangkok Basil Thai Cuisine",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* HARBOR FISH GRILL",
+   "want": "Harbor Fish Grill",
+   "got": "Harbor Fish Grill",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *FERN AND FIG CAFE",
+   "want": "Fern and Fig Cafe",
+   "got": "Fern and Fig Cafe",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* NOODLE ALLEY - PASADENA",
+   "want": "Noodle Alley",
+   "got": "Noodle Alley",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "PHO SAIGON NOODLE #2",
+   "want": "Pho Saigon Noodle",
+   "got": "Pho Saigon Noodle",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *MORNING DOVE CAFE",
+   "want": "Morning Dove Cafe",
+   "got": "Morning Dove Cafe",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* THE CORNER BISTRO 0042",
+   "want": "The Corner Bistro",
+   "got": "The Corner Bistro",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *JADE PALACE DIM SUM",
+   "want": "Jade Palace Dim Sum",
+   "got": "Jade Palace Dim Sum",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* SUNSET BURGER CO",
+   "want": "Sunset Burger Co.",
+   "got": "Sunset Burger Co",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "SQ *ABUELA ROSA TAMALES",
+   "want": "Abuela Rosa Tamales",
+   "got": "Abuela Rosa Tamales",
+   "nameOk": true,
+   "catOk": false,
+   "category": "food",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "TST* WESTLAKE NOODLE BAR",
+   "want": "Westlake Noodle Bar",
+   "got": "Westlake Noodle Bar",
+   "nameOk": true,
+   "catOk": true,
+   "category": "restaurants",
+   "want_category": "restaurants",
+   "hard": false
+  },
+  {
+   "key": "DOORDASH*GOLDENDRAGON",
+   "want": "DoorDash (Golden Dragon)",
+   "got": "DoorDash (Golden Dragon)",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "DD *DOORDASH SAKURARAM",
+   "want": "DoorDash (Sakura Ramen)",
+   "got": "DoorDash (Sakura Ram)",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "UBER *EATS PENDING",
+   "want": "Uber Eats",
+   "got": "Uber Eats",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "UBER EATS HELP.UBER.COM",
+   "want": "Uber Eats",
+   "got": "Uber Eats",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "GRUBHUB*LUCKYDUMPLING",
+   "want": "Grubhub (Lucky Dumpling)",
+   "got": "Grubhub (Lucky Dumpling)",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "CAVIAR*CORNERBISTRO",
+   "want": "Caviar (Corner Bistro)",
+   "got": "Caviar (Corner Bistro)",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "SEAMLSS*TWIN PALMS",
+   "want": "Seamless (Twin Palms)",
+   "got": "Twin Palms",
+   "nameOk": true,
+   "catOk": false,
+   "category": "restaurants",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "INSTACART*HMART",
+   "want": "Instacart (H Mart)",
+   "got": "Instacart (H Mart)",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "GOPUFF 2Q8RK",
+   "want": "Gopuff",
+   "got": "Gopuff",
+   "nameOk": true,
+   "catOk": false,
+   "category": "groceries",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "WEEE! INC",
+   "want": "Weee!",
+   "got": "Weee!",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "FRESHDIRECT",
+   "want": "FreshDirect",
+   "got": "FreshDirect",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "TRADER JOE S #552",
+   "want": "Trader Joe's",
+   "got": "Trader Joe's",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "H MART LOS ANGELES",
+   "want": "H Mart",
+   "got": "H Mart",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "99 RANCH MARKET #1207",
+   "want": "99 Ranch Market",
+   "got": "99 Ranch Market",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "SAFEWAY #1453",
+   "want": "Safeway",
+   "got": "Safeway",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "WHOLEFDS LAX 10293",
+   "want": "Whole Foods Market",
+   "got": "Whole Foods",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "RALPHS #0137",
+   "want": "Ralphs",
+   "got": "Ralphs",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "VONS #2245",
+   "want": "Vons",
+   "got": "Vons",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "ALDI 72031",
+   "want": "Aldi",
+   "got": "Aldi",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "SPROUTS FARMERS MKT #241",
+   "want": "Sprouts Farmers Market",
+   "got": "Sprouts Farmers Market",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "SMART AND FINAL 421",
+   "want": "Smart & Final",
+   "got": "Smart & Final",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "NIJIYA MARKET TORRANCE",
+   "want": "Nijiya Market",
+   "got": "Nijiya Market",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "MITSUWA MARKETPLACE TORR",
+   "want": "Mitsuwa Marketplace",
+   "got": "Mitsuwa Marketplace",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "ZION MARKET IRVINE",
+   "want": "Zion Market",
+   "got": "Zion Market",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "SEAFOOD CITY #12",
+   "want": "Seafood City",
+   "got": "Seafood City",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "GREENLEAF ASIAN GROCERY",
+   "want": "Greenleaf Asian Grocery",
+   "got": "Greenleaf Asian Grocery",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "SQ *SUNNY ACRES FARM STAND",
+   "want": "Sunny Acres Farm Stand",
+   "got": "Sunny Acres Farm Stand",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "HOLLYWOOD FARMERS MKT",
+   "want": "Hollywood Farmers' Market",
+   "got": "Hollywood Farmers Market",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "TARGET 00021945",
+   "want": "Target",
+   "got": "Target",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "WAL-MART #2231",
+   "want": "Walmart",
+   "got": "Walmart",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "COSTCO WHSE #0479",
+   "want": "Costco",
+   "got": "Costco",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "COSTCO GAS #0479",
+   "want": "Costco Gas",
+   "got": "Costco Gas",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "AMZN MKTP US*2K4LM8QZ1",
+   "want": "Amazon",
+   "got": "Amazon Marketplace",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "AMAZON.COM*7R2LP0KX3",
+   "want": "Amazon",
+   "got": "Amazon",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "CVS/PHARMACY #09812",
+   "want": "CVS Pharmacy",
+   "got": "CVS Pharmacy",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "WALGREENS #11382",
+   "want": "Walgreens",
+   "got": "Walgreens",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "HOME DEPOT #6615",
+   "want": "The Home Depot",
+   "got": "The Home Depot",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "LOWES #01822",
+   "want": "Lowe's",
+   "got": "Lowe's",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "IKEA BURBANK",
+   "want": "IKEA",
+   "got": "IKEA",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "BEST BUY 00001826",
+   "want": "Best Buy",
+   "got": "Best Buy",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "TJ MAXX #0822",
+   "want": "T.J. Maxx",
+   "got": "TJ Maxx",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "ROSS STORES #1355",
+   "want": "Ross Dress for Less",
+   "got": "Ross Stores",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "UNIQLO USA 0402",
+   "want": "Uniqlo",
+   "got": "Uniqlo",
+   "nameOk": true,
+   "catOk": false,
+   "category": "shopping",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "REI #77 ARCADIA",
+   "want": "REI",
+   "got": "REI",
+   "nameOk": true,
+   "catOk": false,
+   "category": "shopping",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "DAISO #0145",
+   "want": "Daiso",
+   "got": "Daiso",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "MUJI USA LA",
+   "want": "Muji",
+   "got": "Muji",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "SEPHORA 0517",
+   "want": "Sephora",
+   "got": "Sephora",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "ULTA #0228",
+   "want": "Ulta Beauty",
+   "got": "Ulta Beauty",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "PETCO 1277",
+   "want": "Petco",
+   "got": "Petco",
+   "nameOk": true,
+   "catOk": true,
+   "category": "retail",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "BARNES & NOBLE #2771",
+   "want": "Barnes & Noble",
+   "got": "Barnes & Noble",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "KINOKUNIYA LOS ANGELES",
+   "want": "Kinokuniya",
+   "got": "Kinokuniya",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "THE LAST BOOKSTORE",
+   "want": "The Last Bookstore",
+   "got": "The Last Bookstore",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "SQ *PAGE TURNER BOOKS",
+   "want": "Page Turner Books",
+   "got": "Page Turner Books",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "ETSY.COM - CLAYANDKILN",
+   "want": "Etsy (ClayAndKiln)",
+   "got": "Etsy",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "PAYPAL *EBAY 7HQ2",
+   "want": "eBay",
+   "got": "eBay",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "TEMU.COM",
+   "want": "Temu",
+   "got": "Temu",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "WAYFAIR*4231877",
+   "want": "Wayfair",
+   "got": "Wayfair",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "CHEWY.COM",
+   "want": "Chewy",
+   "got": "Chewy",
+   "nameOk": true,
+   "catOk": false,
+   "category": "retail",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "ALIEXPRESS.COM",
+   "want": "AliExpress",
+   "got": "AliExpress",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "SP * CANDLEWICK CO",
+   "want": "Candlewick Co.",
+   "got": "Candlewick Press",
+   "nameOk": true,
+   "catOk": false,
+   "category": "books",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "SP * MOSSY OAK PLANTS",
+   "want": "Mossy Oak Plants",
+   "got": "Mossy Oak Plants",
+   "nameOk": true,
+   "catOk": false,
+   "category": "home",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "SQ *BRIGHTSIDE FLORIST",
+   "want": "Brightside Florist",
+   "got": "Brightside Florist",
+   "nameOk": true,
+   "catOk": false,
+   "category": "other",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "APPLE STORE R102",
+   "want": "Apple Store",
+   "got": "Apple",
+   "nameOk": true,
+   "catOk": false,
+   "category": "software",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "SHELL OIL 57443298",
+   "want": "Shell",
+   "got": "Shell",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "CHEVRON 0201882",
+   "want": "Chevron",
+   "got": "Chevron",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "ARCO #42817 AMPM",
+   "want": "ARCO",
+   "got": "Arco / Ampm",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "76 - SUNSET BLVD",
+   "want": "76",
+   "got": "76 Gas Station",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "UBER *TRIP HELP.UBER.COM CA",
+   "want": "Uber",
+   "got": "Uber",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "LYFT *RIDE SUN 3PM",
+   "want": "Lyft",
+   "got": "Lyft",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "METRO TAP CARD RELOAD",
+   "want": "LA Metro TAP",
+   "got": "Metro Tap Card",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "MTA*NYCT PAYGO",
+   "want": "MTA (New York subway)",
+   "got": "MTA New York City Transit",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "AMTRAK .COM 2910341",
+   "want": "Amtrak",
+   "got": "Amtrak",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "SOUTHWES 5262178049321",
+   "want": "Southwest Airlines",
+   "got": "Southwest Airlines",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "UNITED 0162345678901",
+   "want": "United Airlines",
+   "got": "United Airlines",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "DELTA AIR 0062178093345",
+   "want": "Delta Air Lines",
+   "got": "Delta Air Lines",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "EVA AIRWAYS 6952331028",
+   "want": "EVA Air",
+   "got": "EVA Air",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "CATHAY PACIFIC 1601234",
+   "want": "Cathay Pacific",
+   "got": "Cathay Pacific",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "LAZ PARKING 690112",
+   "want": "LAZ Parking",
+   "got": "LAZ Parking",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "PARKMOBILE 3",
+   "want": "ParkMobile",
+   "got": "ParkMobile",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "SPOTHERO 8423",
+   "want": "SpotHero",
+   "got": "SpotHero",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "CITY OF ALDER BAY PARKING",
+   "want": "City of Alder Bay parking",
+   "got": "City of Alder Bay Parking",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "LIME*RIDE 4KD2",
+   "want": "Lime",
+   "got": "Lime",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "TESLA SUPERCHARGER US",
+   "want": "Tesla Supercharger",
+   "got": "Tesla Supercharger",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "CHARGEPOINT INC",
+   "want": "ChargePoint",
+   "got": "ChargePoint",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "SQ *QUICKSHINE CAR WASH",
+   "want": "QuickShine Car Wash",
+   "got": "Quickshine Car Wash",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "DMV CA ONLINE",
+   "want": "California DMV",
+   "got": "California DMV",
+   "nameOk": true,
+   "catOk": false,
+   "category": "other",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "PG&E WEBRECURRING",
+   "want": "PG&E",
+   "got": "PG&E",
+   "nameOk": true,
+   "catOk": true,
+   "category": "utilities",
+   "want_category": "utilities",
+   "hard": false
+  },
+  {
+   "key": "CON ED OF NY INTELLIGENT",
+   "want": "Con Edison",
+   "got": "Con Edison",
+   "nameOk": true,
+   "catOk": true,
+   "category": "utilities",
+   "want_category": "utilities",
+   "hard": false
+  },
+  {
+   "key": "SDGE WEB PAYMENT",
+   "want": "SDG&E",
+   "got": "SDG&E",
+   "nameOk": true,
+   "catOk": true,
+   "category": "utilities",
+   "want_category": "utilities",
+   "hard": false
+  },
+  {
+   "key": "PASADENA WATER AND POWER",
+   "want": "Pasadena Water and Power",
+   "got": "Pasadena Water and Power",
+   "nameOk": true,
+   "catOk": true,
+   "category": "utilities",
+   "want_category": "utilities",
+   "hard": false
+  },
+  {
+   "key": "MAPLE VALLEY WATER DIST",
+   "want": "Maple Valley Water District",
+   "got": "Maple Valley Water District",
+   "nameOk": true,
+   "catOk": true,
+   "category": "utilities",
+   "want_category": "utilities",
+   "hard": false
+  },
+  {
+   "key": "ALDER BAY REFUSE SVC",
+   "want": "Alder Bay Refuse Service",
+   "got": "Alder Bay Refuse Service",
+   "nameOk": true,
+   "catOk": true,
+   "category": "utilities",
+   "want_category": "utilities",
+   "hard": false
+  },
+  {
+   "key": "CITY OF ALDER BAY UTIL",
+   "want": "City of Alder Bay Utilities",
+   "got": "City of Alder Bay Utilities",
+   "nameOk": true,
+   "catOk": true,
+   "category": "utilities",
+   "want_category": "utilities",
+   "hard": false
+  },
+  {
+   "key": "CRICKET WIRELESS 8231",
+   "want": "Cricket Wireless",
+   "got": "Cricket Wireless",
+   "nameOk": true,
+   "catOk": true,
+   "category": "phone",
+   "want_category": "phone",
+   "hard": false
+  },
+  {
+   "key": "VISIBLE SERVICE",
+   "want": "Visible",
+   "got": "Visible",
+   "nameOk": true,
+   "catOk": true,
+   "category": "phone",
+   "want_category": "phone",
+   "hard": false
+  },
+  {
+   "key": "BOOST MOBILE",
+   "want": "Boost Mobile",
+   "got": "Boost Mobile",
+   "nameOk": true,
+   "catOk": true,
+   "category": "phone",
+   "want_category": "phone",
+   "hard": false
+  },
+  {
+   "key": "METRO BY T MOBL",
+   "want": "Metro by T-Mobile",
+   "got": "Metro by T-Mobile",
+   "nameOk": true,
+   "catOk": true,
+   "category": "phone",
+   "want_category": "phone",
+   "hard": false
+  },
+  {
+   "key": "FRONTIER COMM",
+   "want": "Frontier",
+   "got": "Frontier Communications",
+   "nameOk": true,
+   "catOk": true,
+   "category": "internet",
+   "want_category": "internet",
+   "hard": false
+  },
+  {
+   "key": "COX COMM SVCS",
+   "want": "Cox",
+   "got": "Cox Communications",
+   "nameOk": true,
+   "catOk": true,
+   "category": "internet",
+   "want_category": "internet",
+   "hard": false
+  },
+  {
+   "key": "STARLINK INTERNET",
+   "want": "Starlink",
+   "got": "Starlink",
+   "nameOk": true,
+   "catOk": true,
+   "category": "internet",
+   "want_category": "internet",
+   "hard": false
+  },
+  {
+   "key": "GOOGLE FIBER",
+   "want": "Google Fiber",
+   "got": "Google Fiber",
+   "nameOk": true,
+   "catOk": true,
+   "category": "internet",
+   "want_category": "internet",
+   "hard": false
+  },
+  {
+   "key": "ALLSTATE INS 4482",
+   "want": "Allstate",
+   "got": "Allstate Insurance",
+   "nameOk": true,
+   "catOk": true,
+   "category": "insurance",
+   "want_category": "insurance",
+   "hard": false
+  },
+  {
+   "key": "FARMERS INSURANCE",
+   "want": "Farmers Insurance",
+   "got": "Farmers Insurance",
+   "nameOk": true,
+   "catOk": true,
+   "category": "insurance",
+   "want_category": "insurance",
+   "hard": false
+  },
+  {
+   "key": "LIBERTY MUTUAL INS",
+   "want": "Liberty Mutual",
+   "got": "Liberty Mutual Insurance",
+   "nameOk": true,
+   "catOk": true,
+   "category": "insurance",
+   "want_category": "insurance",
+   "hard": false
+  },
+  {
+   "key": "KAISER PERMANENTE ONLINE",
+   "want": "Kaiser Permanente",
+   "got": "Kaiser Permanente",
+   "nameOk": true,
+   "catOk": false,
+   "category": "wellness",
+   "want_category": "insurance",
+   "hard": false
+  },
+  {
+   "key": "USAA P&C INT AUTOPAY",
+   "want": "USAA",
+   "got": "USAA Property & Casualty Insurance",
+   "nameOk": true,
+   "catOk": true,
+   "category": "insurance",
+   "want_category": "insurance",
+   "hard": false
+  },
+  {
+   "key": "HARBORLINE MUTUAL INS",
+   "want": "Harborline Mutual",
+   "got": "Harborline Mutual Insurance",
+   "nameOk": true,
+   "catOk": true,
+   "category": "insurance",
+   "want_category": "insurance",
+   "hard": false
+  },
+  {
+   "key": "FIGMA MONTHLY RENEWAL",
+   "want": "Figma",
+   "got": "Figma",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "SLACK T0451NMX",
+   "want": "Slack",
+   "got": "Slack",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "ATLASSIAN 4471",
+   "want": "Atlassian",
+   "got": "Atlassian",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "SQSP* INV98123417",
+   "want": "Squarespace",
+   "got": "Squarespace",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "GODADDY.COM",
+   "want": "GoDaddy",
+   "got": "GoDaddy",
+   "nameOk": true,
+   "catOk": false,
+   "category": "internet",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "CLOUDFLARE",
+   "want": "Cloudflare",
+   "got": "Cloudflare",
+   "nameOk": true,
+   "catOk": false,
+   "category": "internet",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "DIGITALOCEAN.COM",
+   "want": "DigitalOcean",
+   "got": "DigitalOcean",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "AWS EMEA",
+   "want": "Amazon Web Services",
+   "got": "Amazon Web Services",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "JETBRAINS AMERICAS",
+   "want": "JetBrains",
+   "got": "JetBrains",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "EVERNOTE",
+   "want": "Evernote",
+   "got": "Evernote",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "DOCUSIGN INC",
+   "want": "DocuSign",
+   "got": "DocuSign",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "TURBOTAX ONLINE",
+   "want": "TurboTax",
+   "got": "TurboTax",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "INTUIT *QUICKBOOKS",
+   "want": "QuickBooks",
+   "got": "QuickBooks",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "BACKBLAZE INC",
+   "want": "Backblaze",
+   "got": "Backblaze",
+   "nameOk": true,
+   "catOk": true,
+   "category": "storage",
+   "want_category": "storage",
+   "hard": false
+  },
+  {
+   "key": "BOX.COM",
+   "want": "Box",
+   "got": "Box",
+   "nameOk": true,
+   "catOk": true,
+   "category": "storage",
+   "want_category": "storage",
+   "hard": false
+  },
+  {
+   "key": "WWW.FOTOVAULT.COM",
+   "want": "FotoVault",
+   "got": "Fotovault",
+   "nameOk": true,
+   "catOk": true,
+   "category": "storage",
+   "want_category": "storage",
+   "hard": false
+  },
+  {
+   "key": "MIDJOURNEY INC.",
+   "want": "Midjourney",
+   "got": "Midjourney",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "SURFSHARK",
+   "want": "Surfshark",
+   "got": "Surfshark VPN",
+   "nameOk": true,
+   "catOk": false,
+   "category": "internet",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "PROTON AG",
+   "want": "Proton",
+   "got": "Proton",
+   "nameOk": true,
+   "catOk": false,
+   "category": "internet",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "BITWARDEN",
+   "want": "Bitwarden",
+   "got": "Bitwarden",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "LIFE360",
+   "want": "Life360",
+   "got": "Life360",
+   "nameOk": true,
+   "catOk": false,
+   "category": "other",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "TINDER",
+   "want": "Tinder",
+   "got": "Tinder",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "SCRIBD",
+   "want": "Scribd",
+   "got": "Scribd",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "BLINKIST",
+   "want": "Blinkist",
+   "got": "Blinkist",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "LIBRO.FM",
+   "want": "Libro.fm",
+   "got": "Libro.fm",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "SUBSTACK",
+   "want": "Substack",
+   "got": "Substack",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "THE ATLANTIC",
+   "want": "The Atlantic",
+   "got": "The Atlantic",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "NEW YORKER SUBSCRIPTION",
+   "want": "The New Yorker",
+   "got": "The New Yorker",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "BLOOMBERG",
+   "want": "Bloomberg",
+   "got": "Bloomberg",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "THE INFORMATION",
+   "want": "The Information",
+   "got": "The Information",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "APPLE NEWS",
+   "want": "Apple News+",
+   "got": "Apple News",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "SOUNDCLOUD",
+   "want": "SoundCloud",
+   "got": "SoundCloud",
+   "nameOk": true,
+   "catOk": true,
+   "category": "music",
+   "want_category": "music",
+   "hard": false
+  },
+  {
+   "key": "DEEZER",
+   "want": "Deezer",
+   "got": "Deezer",
+   "nameOk": true,
+   "catOk": true,
+   "category": "music",
+   "want_category": "music",
+   "hard": false
+  },
+  {
+   "key": "STEAMGAMES.COM 4259522985",
+   "want": "Steam",
+   "got": "Steam",
+   "nameOk": true,
+   "catOk": true,
+   "category": "gaming",
+   "want_category": "gaming",
+   "hard": false
+  },
+  {
+   "key": "PAYPAL *STEAMGAMES",
+   "want": "Steam",
+   "got": "Steam",
+   "nameOk": true,
+   "catOk": true,
+   "category": "gaming",
+   "want_category": "gaming",
+   "hard": false
+  },
+  {
+   "key": "EPIC GAMES",
+   "want": "Epic Games",
+   "got": "Epic Games",
+   "nameOk": true,
+   "catOk": true,
+   "category": "gaming",
+   "want_category": "gaming",
+   "hard": false
+  },
+  {
+   "key": "ROBLOX CORPORATION",
+   "want": "Roblox",
+   "got": "Roblox",
+   "nameOk": true,
+   "catOk": true,
+   "category": "gaming",
+   "want_category": "gaming",
+   "hard": false
+  },
+  {
+   "key": "BLIZZARD ENT",
+   "want": "Blizzard",
+   "got": "Blizzard Entertainment",
+   "nameOk": true,
+   "catOk": true,
+   "category": "gaming",
+   "want_category": "gaming",
+   "hard": false
+  },
+  {
+   "key": "TWITCH INTERACTIVE",
+   "want": "Twitch",
+   "got": "Twitch",
+   "nameOk": true,
+   "catOk": true,
+   "category": "video",
+   "want_category": "video",
+   "hard": false
+  },
+  {
+   "key": "MUBI",
+   "want": "MUBI",
+   "got": "MUBI",
+   "nameOk": true,
+   "catOk": true,
+   "category": "video",
+   "want_category": "video",
+   "hard": false
+  },
+  {
+   "key": "CRITERION CHANNEL",
+   "want": "The Criterion Channel",
+   "got": "The Criterion Channel",
+   "nameOk": true,
+   "catOk": true,
+   "category": "video",
+   "want_category": "video",
+   "hard": false
+  },
+  {
+   "key": "KANOPY",
+   "want": "Kanopy",
+   "got": "Kanopy",
+   "nameOk": true,
+   "catOk": true,
+   "category": "video",
+   "want_category": "video",
+   "hard": false
+  },
+  {
+   "key": "ZWIFT INC",
+   "want": "Zwift",
+   "got": "Zwift",
+   "nameOk": true,
+   "catOk": true,
+   "category": "fitness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "OURA RING",
+   "want": "Oura",
+   "got": "Oura",
+   "nameOk": true,
+   "catOk": true,
+   "category": "wellness",
+   "want_category": "wellness",
+   "hard": false
+  },
+  {
+   "key": "WHOOP INC",
+   "want": "WHOOP",
+   "got": "Whoop",
+   "nameOk": true,
+   "catOk": false,
+   "category": "wellness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "BETTERHELP",
+   "want": "BetterHelp",
+   "got": "BetterHelp",
+   "nameOk": true,
+   "catOk": true,
+   "category": "wellness",
+   "want_category": "wellness",
+   "hard": false
+  },
+  {
+   "key": "TALKSPACE",
+   "want": "Talkspace",
+   "got": "Talkspace",
+   "nameOk": true,
+   "catOk": true,
+   "category": "wellness",
+   "want_category": "wellness",
+   "hard": false
+  },
+  {
+   "key": "GOODRX GOLD",
+   "want": "GoodRx Gold",
+   "got": "GoodRx",
+   "nameOk": true,
+   "catOk": true,
+   "category": "wellness",
+   "want_category": "wellness",
+   "hard": false
+  },
+  {
+   "key": "HIMS & HERS",
+   "want": "Hims & Hers",
+   "got": "Hims & Hers",
+   "nameOk": true,
+   "catOk": true,
+   "category": "wellness",
+   "want_category": "wellness",
+   "hard": false
+  },
+  {
+   "key": "ORANGETHEORY FITNESS",
+   "want": "Orangetheory Fitness",
+   "got": "Orangetheory Fitness",
+   "nameOk": true,
+   "catOk": true,
+   "category": "fitness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "EQUINOX 0413",
+   "want": "Equinox",
+   "got": "Equinox",
+   "nameOk": true,
+   "catOk": true,
+   "category": "fitness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "CRUNCH FITNESS 2210",
+   "want": "Crunch Fitness",
+   "got": "Crunch Fitness",
+   "nameOk": true,
+   "catOk": true,
+   "category": "fitness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "YMCA OF ALDER BAY",
+   "want": "YMCA",
+   "got": "YMCA",
+   "nameOk": true,
+   "catOk": true,
+   "category": "fitness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "SQ *SUNSET PIANO STUDIO",
+   "want": "Sunset Piano Studio",
+   "got": "Sunset Piano Studio",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "WESTSIDE MARTIAL ARTS",
+   "want": "Westside Martial Arts",
+   "got": "Westside Martial Arts",
+   "nameOk": true,
+   "catOk": true,
+   "category": "fitness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "SQ *SUNRISE YOGA COLLECTIVE",
+   "want": "Sunrise Yoga Collective",
+   "got": "Sunrise Yoga Collective",
+   "nameOk": true,
+   "catOk": true,
+   "category": "fitness",
+   "want_category": "fitness",
+   "hard": false
+  },
+  {
+   "key": "MASTERCLASS",
+   "want": "MasterClass",
+   "got": "MasterClass",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "COURSERA",
+   "want": "Coursera",
+   "got": "Coursera",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "UDEMY",
+   "want": "Udemy",
+   "got": "Udemy",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "KHANACADEMY.ORG",
+   "want": "Khan Academy",
+   "got": "Khan Academy",
+   "nameOk": true,
+   "catOk": false,
+   "category": "education",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "ROSETTA STONE",
+   "want": "Rosetta Stone",
+   "got": "Rosetta Stone",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "BABBEL",
+   "want": "Babbel",
+   "got": "Babbel",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "BRILLIANT.ORG",
+   "want": "Brilliant",
+   "got": "Brilliant",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "ABCMOUSE.COM",
+   "want": "ABCmouse",
+   "got": "ABCmouse",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "KUMON ALDER BAY",
+   "want": "Kumon",
+   "got": "Kumon Learning Center",
+   "nameOk": true,
+   "catOk": true,
+   "category": "education",
+   "want_category": "education",
+   "hard": false
+  },
+  {
+   "key": "BARKBOX*",
+   "want": "BarkBox",
+   "got": "BarkBox",
+   "nameOk": true,
+   "catOk": false,
+   "category": "other",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "FABFITFUN",
+   "want": "FabFitFun",
+   "got": "FabFitFun",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "STITCH FIX",
+   "want": "Stitch Fix",
+   "got": "Stitch Fix",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "DOLLAR SHAVE CLUB",
+   "want": "Dollar Shave Club",
+   "got": "Dollar Shave Club",
+   "nameOk": true,
+   "catOk": false,
+   "category": "retail",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "BUTCHERBOX",
+   "want": "ButcherBox",
+   "got": "ButcherBox",
+   "nameOk": true,
+   "catOk": false,
+   "category": "groceries",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "FACTOR 75",
+   "want": "Factor",
+   "got": "Factor",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "BLUE APRON",
+   "want": "Blue Apron",
+   "got": "Blue Apron",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "THRIVE MARKET",
+   "want": "Thrive Market",
+   "got": "Thrive Market",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "MISFITS MARKET",
+   "want": "Misfits Market",
+   "got": "Misfits Market",
+   "nameOk": true,
+   "catOk": true,
+   "category": "groceries",
+   "want_category": "groceries",
+   "hard": false
+  },
+  {
+   "key": "PAYPAL *FRESHCRATE MEALS",
+   "want": "FreshCrate Meals",
+   "got": "Freshcrate Meals",
+   "nameOk": true,
+   "catOk": true,
+   "category": "food",
+   "want_category": "food",
+   "hard": false
+  },
+  {
+   "key": "ADT SECURITY",
+   "want": "ADT",
+   "got": "ADT",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "SIMPLISAFE",
+   "want": "SimpliSafe",
+   "got": "SimpliSafe",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "ARLO TECHNOLOGIES",
+   "want": "Arlo",
+   "got": "Arlo",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "CLEANSWEEP HOME SVCS",
+   "want": "CleanSweep Home Services",
+   "got": "Clean Sweep Home Services",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "SQ *ALDER BAY PEST CONTROL",
+   "want": "Alder Bay Pest Control",
+   "got": "Alder Bay Pest Control",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "TASKRABBIT",
+   "want": "TaskRabbit",
+   "got": "TaskRabbit",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "ANGI",
+   "want": "Angi",
+   "got": "Angi",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "PUBLIC STORAGE 21882",
+   "want": "Public Storage",
+   "got": "Public Storage",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "EXTRA SPACE 4417",
+   "want": "Extra Space Storage",
+   "got": "Extra Space Storage",
+   "nameOk": true,
+   "catOk": true,
+   "category": "home",
+   "want_category": "home",
+   "hard": false
+  },
+  {
+   "key": "ROVER.COM",
+   "want": "Rover",
+   "got": "Rover",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "BANFIELD PET HOSP",
+   "want": "Banfield Pet Hospital",
+   "got": "Banfield Pet Hospital",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "TRUPANION",
+   "want": "Trupanion",
+   "got": "Trupanion Pet Insurance",
+   "nameOk": true,
+   "catOk": true,
+   "category": "insurance",
+   "want_category": "insurance",
+   "hard": false
+  },
+  {
+   "key": "LEGALZOOM",
+   "want": "LegalZoom",
+   "got": "LegalZoom",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "KIVA.ORG",
+   "want": "Kiva",
+   "got": "Kiva",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "WIKIMEDIA FOUNDATION",
+   "want": "Wikimedia Foundation",
+   "got": "Wikimedia Foundation",
+   "nameOk": true,
+   "catOk": false,
+   "category": "education",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "RED CROSS DONATION",
+   "want": "American Red Cross",
+   "got": "American Red Cross",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "SQ *HARBORVIEW MUSEUM",
+   "want": "Harborview Museum",
+   "got": "Harborview Museum",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "TICKETMASTER",
+   "want": "Ticketmaster",
+   "got": "Ticketmaster",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "AMC THEATRES 2210",
+   "want": "AMC Theatres",
+   "got": "AMC Theatres",
+   "nameOk": true,
+   "catOk": false,
+   "category": "video",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "REGAL CINEMAS 0412",
+   "want": "Regal Cinemas",
+   "got": "Regal Cinemas",
+   "nameOk": true,
+   "catOk": false,
+   "category": "video",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "AIRBNB HMQ2K4",
+   "want": "Airbnb",
+   "got": "Airbnb",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "BOOKING.COM HOTEL",
+   "want": "Booking.com",
+   "got": "Booking.com",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "EXPEDIA 7212331",
+   "want": "Expedia",
+   "got": "Expedia",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "MARRIOTT SAN DIEGO",
+   "want": "Marriott",
+   "got": "Marriott Hotels",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "ALIPAY *TAOBAO",
+   "want": "Taobao (via Alipay)",
+   "got": "Taobao",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": false
+  },
+  {
+   "key": "WEIXIN*SHANGHAI MERCH",
+   "want": "WeChat Pay merchant (Shanghai)",
+   "got": "WeChat Merchant",
+   "nameOk": false,
+   "catOk": false,
+   "category": "shopping",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "OCTOPUS CARDS LTD",
+   "want": "Octopus card top-up",
+   "got": "Octopus Card",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "EASYCARD CORP TAIPEI",
+   "want": "EasyCard top-up",
+   "got": "EasyCard",
+   "nameOk": true,
+   "catOk": true,
+   "category": "transport",
+   "want_category": "transport",
+   "hard": false
+  },
+  {
+   "key": "7-ELEVEN 38821",
+   "want": "7-Eleven",
+   "got": "7-Eleven",
+   "nameOk": true,
+   "catOk": false,
+   "category": "groceries",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "FAMILYMART TOKYO",
+   "want": "FamilyMart",
+   "got": "FamilyMart",
+   "nameOk": true,
+   "catOk": false,
+   "category": "groceries",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "LAWSON STORE TOKYO",
+   "want": "Lawson",
+   "got": "Lawson",
+   "nameOk": true,
+   "catOk": false,
+   "category": "groceries",
+   "want_category": "retail",
+   "hard": false
+  },
+  {
+   "key": "SQ *JB LLC",
+   "want": "JB LLC",
+   "got": "JB LLC",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": true
+  },
+  {
+   "key": "PAYPAL *GLOBALSERV",
+   "want": "Globalserv",
+   "got": "PayPal Global Services",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": true
+  },
+  {
+   "key": "CKO*PADDLE.NET* N8N",
+   "want": "n8n (billed through Paddle)",
+   "got": "Paddle.net",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": true
+  },
+  {
+   "key": "SP * KITTYCAT CO",
+   "want": "Kittycat Co.",
+   "got": "Kittycat Co",
+   "nameOk": true,
+   "catOk": true,
+   "category": "shopping",
+   "want_category": "shopping",
+   "hard": true
+  },
+  {
+   "key": "POS 4471 KWIK STOP #2",
+   "want": "Kwik Stop",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* THE STANDARD 0042",
+   "want": "The Standard",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PP*MAPLEHOLDINGS",
+   "want": "Maple Holdings",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "IC* CORNERSTORE",
+   "want": "Corner Store (via Instacart)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FS *SOFTWAREKIT",
+   "want": "SoftwareKit (via FastSpring)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "2CO.COM*UTILSOFT",
+   "want": "UtilSoft (via 2Checkout)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DRI*AVAST",
+   "want": "Avast (via Digital River)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MSBILL.INFO",
+   "want": "Microsoft purchase",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *KD",
+   "want": "KD",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* BAR 1201",
+   "want": "Bar 1201",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *M&J ENTERPRISES",
+   "want": "M&J Enterprises",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PAYPAL *ACCTVERIFY",
+   "want": "PayPal account verification",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GOOGLE *SVCSAPPS_ALDER",
+   "want": "Google Workspace (alder domain)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AMZ*PRIMEVIDEO CHANNELS",
+   "want": "Prime Video Channels",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "video",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "NAYAX VENDING 4471",
+   "want": "Vending machine (Nayax)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CANTEEN VENDING",
+   "want": "Canteen vending machine",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *FARMERS MKT VENDOR 22",
+   "want": "Farmers market vendor",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EB *SPRING GALA 2026",
+   "want": "Eventbrite (Spring Gala 2026)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CLOVER* ROSA'S",
+   "want": "Rosa's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TOAST* KITCHEN 22",
+   "want": "Kitchen 22",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SUMUP *MARKET STALL",
+   "want": "Market stall (SumUp)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BT*DUNKINWALLET",
+   "want": "Dunkin' (prepaid wallet)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PADDLE.NET* RAYCAST",
+   "want": "Raycast (billed through Paddle)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ZTL*ALDERBAYCHURCH",
+   "want": "Alder Bay Church (donation)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *ACME AUTO 7",
+   "want": "Acme Auto",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": true,
+   "error": "The AI could not answer."
+  }
+ ],
+ "t4": [
+  {
+   "id": 1,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 2,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 3,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 4,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 5,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 6,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 7,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 8,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 9,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 10,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 11,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 12,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 13,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 14,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 15,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 16,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 17,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 18,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 19,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 20,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 21,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 22,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 23,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 24,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 25,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 26,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 27,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 28,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 29,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 30,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 31,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 32,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 33,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 34,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 35,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 36,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 37,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 38,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 39,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 40,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 41,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 42,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 43,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 44,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 45,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 46,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 47,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 48,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 49,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 50,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 51,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 52,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 53,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 54,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 55,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 56,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 57,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 58,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 59,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 60,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  }
+ ],
+ "summary": {
+  "t3": {
+   "n": 300,
+   "name": 274,
+   "category": 245,
+   "name_not_hard": "270/271",
+   "missing": 25
+  },
+  "t4": {
+   "n": 60,
+   "errors": 60,
+   "scams_caught": "0/0",
+   "scams_caught_by_model_alone": "0/0",
+   "real_called_scam": "0/0",
+   "act_by": "0/0",
+   "invented_dates": 0,
+   "amount": "0/0",
+   "kind": "0/0",
+   "answers_with_invented_contacts": 0,
+   "answers_where_filter_removed": 0,
+   "script": "0/0"
+  },
+  "cost": {
+   "T3": {
+    "calls": 12,
+    "neurons": 339,
+    "neurons_per_call": 28.3,
+    "p50_ms": 26795,
+    "p95_ms": 33056
+   },
+   "T4": {
+    "calls": 60,
+    "neurons": 0,
+    "neurons_per_call": 0,
+    "p50_ms": 0,
+    "p95_ms": 0
+   }
+  }
+ }
+}

@@ -45,6 +45,9 @@ export function toMinor(amount: number | null | undefined, currency: string | nu
 const DOLLARS = new Set(['USD', 'HKD', 'TWD', 'SGD', 'AUD', 'CAD', 'NZD', 'MXN']);
 
 /** A "$" in the sentence with a non-dollar currency is a guess the person must check ("$640" in Tokyo). */
+/** Words for covering someone, treating, or uneven shares, in English and Chinese. */
+const UNEVEN_SPLIT = /\bcover(?:ing|s|ed)?\b|\btreat(?:ing|s)?\b|\bon me\b|\bhalf a share\b|\b(?:two|2|double) shares?\b|\bshares? each\b|我包|包埋|嗰份|那份|的份|幫.{0,3}出|帮.{0,3}出|請客|请客|兩份|两份|雙份|双份/i;
+
 export function dollarMismatch(sentence: string, currency: string | null): boolean {
   return /\$/.test(sentence) && currency !== null && !DOLLARS.has(currency);
 }
@@ -58,6 +61,8 @@ export function draftFromT1(out: T1Output, members: MemberRef[], meId: string | 
   if (!currency || dollarMismatch(sentence, currency)) unsure.add('currency');
   const amount_minor = toMinor(out.amount, currency);
   if (amount_minor === null) unsure.add('amount');
+  // "12.345" in dollars was rounded to fit the currency, so the person should look at it.
+  else if (currency && out.amount !== null && Math.abs(out.amount * 10 ** exponent(currency) - amount_minor) > 1e-6) unsure.add('amount');
   const date = out.date && isValidIso(out.date) ? out.date : today;
   let mode = out.split_mode ?? 'equal';
   let split: Draft['split'] = [];
@@ -84,6 +89,10 @@ export function draftFromT1(out: T1Output, members: MemberRef[], meId: string | 
     split = members.map((m) => ({ member_id: m.id, weight: 1 }));
     if (entries.length) unsure.add('split');
   }
+  // Stage B: the model's misses were all in the split, mostly "I'm covering Amy's share" and uneven shares.
+  // When a sentence talks that way, the person checks the split. A name in "unsure" also points at the split.
+  if (UNEVEN_SPLIT.test(sentence)) unsure.add('split');
+  if ([...unsure].some((u) => !['payer', 'amount', 'currency', 'date', 'split', 'description'].includes(u))) unsure.add('split');
   let split_mode: Draft['split_mode'] = mode;
   if (mode !== 'exact' && split.every((s) => s.weight === 1)) split_mode = 'equal';
   if (mode === 'shares' && split.some((s) => s.weight !== 1)) split_mode = 'shares';
@@ -130,7 +139,8 @@ export function draftFromT2(out: T2Output, members: MemberRef[], meId: string | 
 
 /** Pulls the first complete JSON object out of a model reply (code fences and thinking text allowed around it). */
 export function extractJson(text: string): unknown {
-  const t = text.replace(/<think>[\s\S]*?<\/think>/g, '');
+  // Thinking blocks are dropped, including one the model never closed.
+  const t = text.replace(/<think>[\s\S]*?<\/think>/g, '').replace(/<think>[\s\S]*$/, '');
   const start = t.indexOf('{');
   if (start < 0) throw new Error('No JSON object in reply');
   let depth = 0;
@@ -152,4 +162,41 @@ export function extractJson(text: string): unknown {
     }
   }
   throw new Error('Unfinished JSON object in reply');
+}
+
+/**
+ * Checks a draft that came over the network before the form uses it. A field that is not valid is cleared and
+ * marked unsure, so the review screen opens with only the good fields filled.
+ */
+export function cleanDraft(d: Partial<Draft> | null | undefined, memberIds: string[], today: string): Draft {
+  const unsure = new Set((Array.isArray(d?.unsure) ? d!.unsure : []).filter((u): u is string => typeof u === 'string'));
+  const ids = new Set(memberIds);
+  const currency = typeof d?.currency === 'string' && isCurrency(d.currency) ? d.currency : null;
+  if (!currency) unsure.add('currency');
+  const amount_minor = typeof d?.amount_minor === 'number' && Number.isSafeInteger(d.amount_minor) && d.amount_minor > 0 ? d.amount_minor : null;
+  if (amount_minor === null) unsure.add('amount');
+  const payer_id = typeof d?.payer_id === 'string' && ids.has(d.payer_id) ? d.payer_id : null;
+  if (!payer_id) unsure.add('payer');
+  const date = typeof d?.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d.date) && !Number.isNaN(Date.parse(d.date)) ? d.date : today;
+  if (date !== d?.date) unsure.add('date');
+  const mode = d?.split_mode === 'shares' || d?.split_mode === 'exact' ? d.split_mode : 'equal';
+  const seen = new Set<string>();
+  const split = (Array.isArray(d?.split) ? d!.split : []).filter((s) => {
+    if (!s || typeof s.member_id !== 'string' || !ids.has(s.member_id) || seen.has(s.member_id)) return false;
+    seen.add(s.member_id);
+    return true;
+  });
+  const okSplit = split.length > 0 && split.every((s) =>
+    mode === 'equal' ? true : mode === 'shares' ? Number.isInteger(s.weight) && s.weight! >= 1 && s.weight! <= 99 : Number.isSafeInteger(s.amount_minor) && s.amount_minor! >= 0);
+  if (!okSplit) unsure.add('split');
+  return {
+    payer_id, amount_minor, currency, date,
+    description: typeof d?.description === 'string' ? d.description.slice(0, 80) : '',
+    split_mode: okSplit ? mode : 'equal',
+    split: okSplit ? split : memberIds.map((id) => ({ member_id: id, weight: 1 })),
+    unsure: [...unsure],
+    notes: (Array.isArray(d?.notes) ? d!.notes : []).filter((n): n is string => typeof n === 'string'),
+    items: Array.isArray(d?.items) ? d!.items.filter((i) => i && typeof i.name === 'string' && Number.isSafeInteger(i.amount_minor)) : undefined,
+    items_mismatch: d?.items_mismatch === true,
+  };
 }

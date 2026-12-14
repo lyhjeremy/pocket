@@ -1,0 +1,3369 @@
+{
+ "generated_by": "eval/stageb/make_statements.py",
+ "seed": 20261214,
+ "scored_flags": [
+  "price_rise",
+  "trial",
+  "duplicate",
+  "cancelled",
+  "renews_soon",
+  "probably_yearly"
+ ],
+ "files": [
+  {
+   "file": "s01_basic_neg.csv",
+   "shape": "basic_neg",
+   "shape_notes": "date,description,amount; ISO dates; charges negative",
+   "encoding": "utf-8",
+   "start": "2025-12-01",
+   "end": "2026-11-30",
+   "months": 12,
+   "rows": 796,
+   "planted": [
+    {
+     "id": "s01-netflix",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-07",
+     "last_charge": "2026-11-07",
+     "amounts": [
+      15.49,
+      17.99
+     ],
+     "latest_amount": 17.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 15.49,
+      "to": 17.99,
+      "first_new_charge": "2026-04-07"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s01-spotify",
+     "name": "Spotify",
+     "service_id": "spotify",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "SPOTIFY USA 877-555-0161 NY",
+     "descriptor_regex": "^SPOTIFY",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      11.99
+     ],
+     "latest_amount": 11.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s01-icloud",
+     "name": "iCloud+",
+     "service_id": "apple",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "APPLE.COM/BILL 866-555-0177 CA",
+     "descriptor_regex": "^APPLE\\.COM/BILL",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-03",
+     "last_charge": "2026-11-03",
+     "amounts": [
+      2.99
+     ],
+     "latest_amount": 2.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s01-appletv",
+     "name": "Apple TV+",
+     "service_id": "apple",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "APPLE.COM/BILL 866-555-0177 CA",
+     "descriptor_regex": "^APPLE\\.COM/BILL",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-19",
+     "last_charge": "2026-11-19",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s01-chatgpt",
+     "name": "ChatGPT Plus",
+     "service_id": "chatgpt",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "OPENAI *CHATGPT SUBSCR SAN FRANCISCO CA",
+     "descriptor_regex": "OPENAI",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-22",
+     "last_charge": "2026-11-22",
+     "amounts": [
+      20.0
+     ],
+     "latest_amount": 20.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s01-prime",
+     "name": "Amazon Prime",
+     "service_id": "amazon_prime",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "shopping",
+     "descriptor_example": "Amazon Prime*7Q2W4E9R1 Amzn.com/bill WA",
+     "descriptor_regex": "^AMAZON PRIME",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-02-20",
+     "last_charge": "2026-02-20",
+     "amounts": [
+      139.0
+     ],
+     "latest_amount": 139.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s01-tmobile",
+     "name": "T-Mobile",
+     "service_id": "tmobile",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "phone",
+     "descriptor_example": "T-MOBILE*AUTO PAY 800-555-0137 WA",
+     "descriptor_regex": "^T-MOBILE",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-25",
+     "last_charge": "2026-11-25",
+     "amounts": [
+      140.0
+     ],
+     "latest_amount": 140.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s01-pianoweekly",
+     "name": "Sunset Piano Studio",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "education",
+     "descriptor_example": "SQ *SUNSET PIANO STUDIO",
+     "descriptor_regex": "SUNSET PIANO",
+     "cadence": "weekly",
+     "charges": 22,
+     "first_charge": "2026-07-03",
+     "last_charge": "2026-11-27",
+     "amounts": [
+      45.0
+     ],
+     "latest_amount": 45.0,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^STARBUCKS",
+     "amount": 5.75,
+     "why": "the same coffee order bought on irregular days; same amount, no cadence"
+    }
+   ]
+  },
+  {
+   "file": "s02_card_pos.csv",
+   "shape": "card_pos",
+   "shape_notes": "Transaction Date,Post Date,Description,Category,Type,Amount; MM/DD/YYYY; card export, charges positive and payments negative",
+   "encoding": "utf-8",
+   "start": "2026-03-06",
+   "end": "2026-12-05",
+   "months": 9,
+   "rows": 405,
+   "planted": [
+    {
+     "id": "s02-hulu",
+     "name": "Hulu",
+     "service_id": "hulu",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "HLU*Hulu 4K2M9P7Q1",
+     "descriptor_regex": "^HLU\\*|HULU",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-10",
+     "last_charge": "2026-11-10",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [
+      "trial"
+     ],
+     "notes": "trial charge of 0.00 on 2026-04-10"
+    },
+    {
+     "id": "s02-disney",
+     "name": "Disney+",
+     "service_id": "disney_plus",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "DISNEY PLUS 888-555-0118 CA",
+     "descriptor_regex": "DISNEY ?PLUS",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-03-15",
+     "last_charge": "2026-11-15",
+     "amounts": [
+      15.99
+     ],
+     "latest_amount": 15.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s02-ytp",
+     "name": "YouTube Premium",
+     "service_id": "youtube_premium",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "GOOGLE *YouTubePremium g.co/helppay#CA",
+     "descriptor_regex": "YOUTUBE ?PREM",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-04-05",
+     "last_charge": "2026-12-05",
+     "amounts": [
+      13.99
+     ],
+     "latest_amount": 13.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s02-gone",
+     "name": "Google One",
+     "service_id": "google_one",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "GOOGLE *Google One g.co/helppay#CA",
+     "descriptor_regex": "GOOGLE \\*GOOGLE ONE",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-03-28",
+     "last_charge": "2026-11-28",
+     "amounts": [
+      2.99
+     ],
+     "latest_amount": 2.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s02-dashpass",
+     "name": "DoorDash DashPass",
+     "service_id": "dashpass",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "food",
+     "descriptor_example": "DOORDASH DASHPASS SAN FRANCISCO CA",
+     "descriptor_regex": "DASHPASS",
+     "cadence": "monthly",
+     "charges": 5,
+     "first_charge": "2026-03-09",
+     "last_charge": "2026-07-09",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s02-costco",
+     "name": "Costco membership",
+     "service_id": "costco",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "shopping",
+     "descriptor_example": "COSTCO ANNUAL RENEWAL 800-555-0174 WA",
+     "descriptor_regex": "^COSTCO ANNUAL",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-10-15",
+     "last_charge": "2026-10-15",
+     "amounts": [
+      65.0
+     ],
+     "latest_amount": 65.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s02-figma",
+     "name": "Figma",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "FIGMA MONTHLY RENEWAL SAN FRANCISCO CA",
+     "descriptor_regex": "^FIGMA",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-04-01",
+     "last_charge": "2026-12-01",
+     "amounts": [
+      16.0
+     ],
+     "latest_amount": 16.0,
+     "flags": [],
+     "notes": "billing day drifts by up to 2 days"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s03_debit_credit.csv",
+   "shape": "debit_credit",
+   "shape_notes": "two preamble lines; Posting Date,Description,Debit,Credit,Balance; MM/DD/YYYY",
+   "encoding": "utf-8",
+   "start": "2025-09-29",
+   "end": "2026-11-28",
+   "months": 14,
+   "rows": 886,
+   "planted": [
+    {
+     "id": "s03-spotify-a",
+     "name": "Spotify",
+     "service_id": "spotify",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "SPOTIFY USA 877-555-0161 NY",
+     "descriptor_regex": "^SPOTIFY",
+     "cadence": "monthly",
+     "charges": 14,
+     "first_charge": "2025-10-04",
+     "last_charge": "2026-11-04",
+     "amounts": [
+      11.99
+     ],
+     "latest_amount": 11.99,
+     "flags": [
+      "duplicate"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s03-spotify-b",
+     "name": "Spotify",
+     "service_id": "spotify",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "Spotify P3B7D2K9Q",
+     "descriptor_regex": "^SPOTIFY P3B7",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-04-21",
+     "last_charge": "2026-11-21",
+     "amounts": [
+      16.99
+     ],
+     "latest_amount": 16.99,
+     "flags": [
+      "duplicate"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s03-planet",
+     "name": "Planet Fitness",
+     "service_id": "planet_fitness",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "PLANET FIT CLUB FEES 844-555-0180 NH",
+     "descriptor_regex": "^PLANET FIT CLUB",
+     "cadence": "monthly",
+     "charges": 14,
+     "first_charge": "2025-10-17",
+     "last_charge": "2026-11-17",
+     "amounts": [
+      15.0,
+      25.0
+     ],
+     "latest_amount": 25.0,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 15.0,
+      "to": 25.0,
+      "first_new_charge": "2026-06-17"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s03-planet_annual",
+     "name": "Planet Fitness annual fee",
+     "service_id": "planet_fitness",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "PLANET FIT ANNUAL FEE 844-555-0180 NH",
+     "descriptor_regex": "^PLANET FIT ANNUAL",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-05-16",
+     "last_charge": "2026-05-16",
+     "amounts": [
+      49.0
+     ],
+     "latest_amount": 49.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s03-xfinity",
+     "name": "Xfinity",
+     "service_id": "xfinity",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "internet",
+     "descriptor_example": "COMCAST XFINITY 800-555-0150 PA",
+     "descriptor_regex": "XFINITY",
+     "cadence": "monthly",
+     "charges": 14,
+     "first_charge": "2025-10-11",
+     "last_charge": "2026-11-11",
+     "amounts": [
+      80.0,
+      85.0
+     ],
+     "latest_amount": 85.0,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 80.0,
+      "to": 85.0,
+      "first_new_charge": "2026-07-11"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s03-ms365",
+     "name": "Microsoft 365",
+     "service_id": "microsoft_365",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "MSFT *MICROSOFT 365 PERSONAL REDMOND WA",
+     "descriptor_regex": "MICROSOFT 365",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2025-12-13",
+     "last_charge": "2025-12-13",
+     "amounts": [
+      99.99
+     ],
+     "latest_amount": 99.99,
+     "flags": [
+      "renews_soon",
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s03-water",
+     "name": "Maple Valley Water District",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "bill",
+     "category": "utilities",
+     "descriptor_example": "MAPLE VALLEY WATER DIST 626-555-0190 CA",
+     "descriptor_regex": "^MAPLE VALLEY WATER",
+     "cadence": "monthly",
+     "charges": 14,
+     "first_charge": "2025-10-19",
+     "last_charge": "2026-11-21",
+     "amounts": [
+      48.65,
+      53.05,
+      54.72,
+      55.31,
+      59.74,
+      61.24,
+      61.48,
+      64.42,
+      64.97,
+      65.24,
+      66.03,
+      69.86,
+      71.07,
+      74.79
+     ],
+     "latest_amount": 54.72,
+     "flags": [],
+     "notes": "billing day drifts by up to 3 days; amount varies with usage"
+    },
+    {
+     "id": "s03-cleansweep",
+     "name": "CleanSweep Home Services",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "home",
+     "descriptor_example": "CLEANSWEEP HOME SVCS 626-555-0108 CA",
+     "descriptor_regex": "^CLEANSWEEP",
+     "cadence": "biweekly",
+     "charges": 31,
+     "first_charge": "2025-10-03",
+     "last_charge": "2026-11-27",
+     "amounts": [
+      140.0
+     ],
+     "latest_amount": 140.0,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s04_semicolon_dmy.csv",
+   "shape": "semicolon_dmy",
+   "shape_notes": "Date;Description;Amount; DD/MM/YYYY; comma decimals; charges negative",
+   "encoding": "utf-8",
+   "start": "2026-03-21",
+   "end": "2026-11-20",
+   "months": 8,
+   "rows": 403,
+   "planted": [
+    {
+     "id": "s04-fotobox",
+     "name": "Fotobox",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "FOTOBOX GMBH BERLIN DE",
+     "descriptor_regex": "^FOTOBOX",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-04-02",
+     "last_charge": "2026-11-02",
+     "amounts": [
+      8.6,
+      8.62,
+      8.65,
+      8.66,
+      8.68,
+      8.72,
+      8.73
+     ],
+     "latest_amount": 8.65,
+     "flags": [],
+     "foreign_currency": "EUR",
+     "notes": "billed in EUR, so the dollar amount moves a little each month"
+    },
+    {
+     "id": "s04-lingoly",
+     "name": "Lingoly",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "education",
+     "descriptor_example": "LINGOLY LTD LONDON GB",
+     "descriptor_regex": "^LINGOLY",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-04-14",
+     "last_charge": "2026-11-14",
+     "amounts": [
+      8.77,
+      8.78,
+      8.82,
+      8.83,
+      8.92,
+      8.96,
+      8.97
+     ],
+     "latest_amount": 8.82,
+     "flags": [],
+     "foreign_currency": "GBP",
+     "notes": "billed in GBP, so the dollar amount moves a little each month"
+    },
+    {
+     "id": "s04-netflix",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-03-27",
+     "last_charge": "2026-10-27",
+     "amounts": [
+      15.49
+     ],
+     "latest_amount": 15.49,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s04-adobe",
+     "name": "Adobe",
+     "service_id": "adobe",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "ADOBE *CREATIVE CLD 408-555-0136 CA",
+     "descriptor_regex": "^ADOBE",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-04-09",
+     "last_charge": "2026-11-05",
+     "amounts": [
+      22.99
+     ],
+     "latest_amount": 22.99,
+     "flags": [],
+     "notes": "billing day drifts by up to 3 days"
+    },
+    {
+     "id": "s04-headspace",
+     "name": "Headspace",
+     "service_id": "headspace",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "wellness",
+     "descriptor_example": "HEADSPACE.COM SANTA MONICA CA",
+     "descriptor_regex": "^HEADSPACE",
+     "cadence": "monthly",
+     "charges": 4,
+     "first_charge": "2026-04-18",
+     "last_charge": "2026-07-18",
+     "amounts": [
+      12.99
+     ],
+     "latest_amount": 12.99,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s04-calm",
+     "name": "Calm",
+     "service_id": "calm",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "wellness",
+     "descriptor_example": "CALM.COM SAN FRANCISCO CA",
+     "descriptor_regex": "^CALM\\.COM",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-04-17",
+     "last_charge": "2026-04-17",
+     "amounts": [
+      69.99
+     ],
+     "latest_amount": 69.99,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s04-verizon",
+     "name": "Verizon",
+     "service_id": "verizon",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "phone",
+     "descriptor_example": "VERIZON WRLS P2604-01 800-555-0122 NJ",
+     "descriptor_regex": "^VERIZON",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-03-23",
+     "last_charge": "2026-10-23",
+     "amounts": [
+      85.0
+     ],
+     "latest_amount": 85.0,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^FOREIGN TRANSACTION FEE",
+     "why": "card fee added to each foreign-currency charge; recurring but not a subscription"
+    }
+   ]
+  },
+  {
+   "file": "s05_chinese_bom.csv",
+   "shape": "chinese_bom",
+   "shape_notes": "UTF-8 with BOM; 交易日期,描述,金額,餘額; YYYY/MM/DD; charges negative",
+   "encoding": "utf-8-sig",
+   "start": "2025-12-11",
+   "end": "2026-12-10",
+   "months": 12,
+   "rows": 788,
+   "planted": [
+    {
+     "id": "s05-tvb",
+     "name": "TVB Anywhere",
+     "service_id": "tvb_anywhere",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "TVB ANYWHERE HONG KONG HK",
+     "descriptor_regex": "^TVB ANYWHERE",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2026-01-08",
+     "last_charge": "2026-12-08",
+     "amounts": [
+      8.63,
+      8.64,
+      8.65,
+      8.67,
+      8.7,
+      8.71,
+      8.72,
+      8.75,
+      8.81
+     ],
+     "latest_amount": 8.7,
+     "flags": [],
+     "foreign_currency": "HKD",
+     "notes": "billed in HKD, so the dollar amount moves a little each month"
+    },
+    {
+     "id": "s05-iqiyi",
+     "name": "iQIYI",
+     "service_id": "iqiyi",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "IQIYI.COM SINGAPORE SG",
+     "descriptor_regex": "^IQIYI",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-16",
+     "last_charge": "2026-11-16",
+     "amounts": [
+      8.99
+     ],
+     "latest_amount": 8.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s05-kkbox",
+     "name": "KKBOX",
+     "service_id": "kkbox",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "KKBOX TAIPEI TW",
+     "descriptor_regex": "^KKBOX",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-26",
+     "last_charge": "2026-11-26",
+     "amounts": [
+      4.63,
+      4.64,
+      4.67,
+      4.68,
+      4.69,
+      4.7
+     ],
+     "latest_amount": 4.7,
+     "flags": [],
+     "foreign_currency": "TWD",
+     "notes": "billed in TWD, so the dollar amount moves a little each month"
+    },
+    {
+     "id": "s05-icloud",
+     "name": "iCloud+",
+     "service_id": "apple",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "APPLE.COM/BILL 866-555-0177 CA",
+     "descriptor_regex": "^APPLE\\.COM/BILL",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2026-01-01",
+     "last_charge": "2026-12-01",
+     "amounts": [
+      2.99
+     ],
+     "latest_amount": 2.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s05-ytp",
+     "name": "YouTube Premium",
+     "service_id": "youtube_premium",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "GOOGLE *YouTubePremium g.co/helppay#CA",
+     "descriptor_regex": "YOUTUBE ?PREM",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-13",
+     "last_charge": "2026-11-13",
+     "amounts": [
+      13.99,
+      15.99
+     ],
+     "latest_amount": 15.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 13.99,
+      "to": 15.99,
+      "first_new_charge": "2026-07-13"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s05-tmobile",
+     "name": "T-Mobile",
+     "service_id": "tmobile",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "phone",
+     "descriptor_example": "T-MOBILE*AUTO PAY 800-555-0137 WA",
+     "descriptor_regex": "^T-MOBILE",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-19",
+     "last_charge": "2026-11-19",
+     "amounts": [
+      140.0
+     ],
+     "latest_amount": 140.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s05-costco",
+     "name": "Costco membership",
+     "service_id": "costco",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "shopping",
+     "descriptor_example": "COSTCO ANNUAL RENEWAL 800-555-0174 WA",
+     "descriptor_regex": "^COSTCO ANNUAL",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-10-22",
+     "last_charge": "2026-10-22",
+     "amounts": [
+      65.0
+     ],
+     "latest_amount": 65.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^FOREIGN TRANSACTION FEE",
+     "why": "card fee added to each foreign-currency charge; recurring but not a subscription"
+    }
+   ]
+  },
+  {
+   "file": "s06_quoted_mon.csv",
+   "shape": "quoted_mon",
+   "shape_notes": "every field quoted; \"Mon DD, YYYY\" dates; amounts like -$15.49",
+   "encoding": "utf-8",
+   "start": "2026-01-31",
+   "end": "2026-11-30",
+   "months": 10,
+   "rows": 598,
+   "planted": [
+    {
+     "id": "s06-max",
+     "name": "Max",
+     "service_id": "max",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "MAX.COM 855-555-0102 NY",
+     "descriptor_regex": "^MAX\\.COM",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2026-01-31",
+     "last_charge": "2026-11-30",
+     "amounts": [
+      16.99
+     ],
+     "latest_amount": 16.99,
+     "flags": [],
+     "notes": "billed on day 31, moves to the month's last day in shorter months"
+    },
+    {
+     "id": "s06-peacock",
+     "name": "Peacock",
+     "service_id": "peacock",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "PEACOCK PREMIUM NEW YORK NY",
+     "descriptor_regex": "^PEACOCK",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-05",
+     "last_charge": "2026-11-05",
+     "amounts": [
+      7.99
+     ],
+     "latest_amount": 7.99,
+     "flags": [
+      "trial"
+     ],
+     "notes": "trial charge of 0.00 on 2026-04-17"
+    },
+    {
+     "id": "s06-nyt",
+     "name": "New York Times",
+     "service_id": "nytimes",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "news",
+     "descriptor_example": "NYTIMES*NYTIMES DIGITAL 800-555-0193 NY",
+     "descriptor_regex": "^NYTIMES",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2026-02-06",
+     "last_charge": "2026-11-13",
+     "amounts": [
+      4.0,
+      25.0
+     ],
+     "latest_amount": 25.0,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 4.0,
+      "to": 25.0,
+      "first_new_charge": "2026-06-26"
+     },
+     "notes": "billed every 28 days, which the spec's cadence table counts as monthly"
+    },
+    {
+     "id": "s06-peloton",
+     "name": "Peloton",
+     "service_id": "peloton",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "PELOTON* MEMBERSHIP 866-555-0129 NY",
+     "descriptor_regex": "^PELOTON",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-02-08",
+     "last_charge": "2026-07-08",
+     "amounts": [
+      44.0
+     ],
+     "latest_amount": 44.0,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s06-zwift",
+     "name": "Zwift",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "ZWIFT INC 855-555-0114 CA",
+     "descriptor_regex": "^ZWIFT",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-14",
+     "last_charge": "2026-11-14",
+     "amounts": [
+      19.99
+     ],
+     "latest_amount": 19.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s06-geico",
+     "name": "GEICO",
+     "service_id": "geico",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "insurance",
+     "descriptor_example": "GEICO *AUTO 800-555-0141 DC",
+     "descriptor_regex": "^GEICO",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-03",
+     "last_charge": "2026-11-01",
+     "amounts": [
+      138.2
+     ],
+     "latest_amount": 138.2,
+     "flags": [],
+     "notes": "billing day drifts by up to 2 days"
+    },
+    {
+     "id": "s06-museum",
+     "name": "Harborview Museum membership",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "other",
+     "descriptor_example": "SQ *HARBORVIEW MUSEUM ANNUAL",
+     "descriptor_regex": "HARBORVIEW MUSEUM",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-05-20",
+     "last_charge": "2026-05-20",
+     "amounts": [
+      120.0
+     ],
+     "latest_amount": 120.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s07_tab_parens.csv",
+   "shape": "tab_parens",
+   "shape_notes": "tab separated; Trans. Date, Description, Amount; MM/DD/YY; charges positive like $15.49, credits in parentheses",
+   "encoding": "utf-8",
+   "start": "2026-06-02",
+   "end": "2026-12-01",
+   "months": 6,
+   "rows": 337,
+   "planted": [
+    {
+     "id": "s07-chatgpt",
+     "name": "ChatGPT Plus",
+     "service_id": "chatgpt",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "OPENAI *CHATGPT SUBSCR SAN FRANCISCO CA",
+     "descriptor_regex": "OPENAI",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-09",
+     "last_charge": "2026-11-09",
+     "amounts": [
+      20.0
+     ],
+     "latest_amount": 20.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s07-dropbox",
+     "name": "Dropbox",
+     "service_id": "dropbox",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "DROPBOX*7GH2K9QWL4 SAN FRANCISCO CA",
+     "descriptor_regex": "^DROPBOX",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-19",
+     "last_charge": "2026-11-19",
+     "amounts": [
+      11.99
+     ],
+     "latest_amount": 11.99,
+     "flags": [],
+     "refunds": [
+      {
+       "date": "2026-08-24",
+       "amount": 11.99
+      }
+     ],
+     "notes": "one charge refunded in full a few days later"
+    },
+    {
+     "id": "s07-hellofresh",
+     "name": "HelloFresh",
+     "service_id": "hellofresh",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "food",
+     "descriptor_example": "HELLOFRESH 646-555-0163 NY",
+     "descriptor_regex": "^HELLOFRESH",
+     "cadence": "weekly",
+     "charges": 20,
+     "first_charge": "2026-06-07",
+     "last_charge": "2026-10-18",
+     "amounts": [
+      74.93
+     ],
+     "latest_amount": 74.93,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s07-uberone",
+     "name": "Uber One",
+     "service_id": "uber_one",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "food",
+     "descriptor_example": "UBER *ONE MEMBERSHIP HELP.UBER.COM CA",
+     "descriptor_regex": "UBER \\*ONE",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-24",
+     "last_charge": "2026-11-24",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s07-life360",
+     "name": "Life360",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "LIFE360 SAN FRANCISCO CA",
+     "descriptor_regex": "^LIFE360",
+     "cadence": "monthly",
+     "charges": 2,
+     "first_charge": "2026-10-03",
+     "last_charge": "2026-11-03",
+     "amounts": [
+      14.99
+     ],
+     "latest_amount": 14.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s07-spotify",
+     "name": "Spotify",
+     "service_id": "spotify",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "SPOTIFY USA 877-555-0161 NY",
+     "descriptor_regex": "^SPOTIFY",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-11",
+     "last_charge": "2026-11-11",
+     "amounts": [
+      11.99
+     ],
+     "latest_amount": 11.99,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s08_cp1252.csv",
+   "shape": "cp1252",
+   "shape_notes": "Windows-1252 encoding; Date,Payee,Withdrawals,Deposits,Balance; MM/DD/YYYY; accented merchant names",
+   "encoding": "windows-1252",
+   "start": "2025-12-26",
+   "end": "2026-11-25",
+   "months": 11,
+   "rows": 489,
+   "planted": [
+    {
+     "id": "s08-netflix",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2026-01-15",
+     "last_charge": "2026-11-15",
+     "amounts": [
+      15.49
+     ],
+     "latest_amount": 15.49,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s08-socalgas",
+     "name": "SoCalGas",
+     "service_id": "socalgas",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "utilities",
+     "descriptor_example": "SOCALGAS 800-555-0127 CA",
+     "descriptor_regex": "^SOCALGAS",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2026-01-05",
+     "last_charge": "2026-11-06",
+     "amounts": [
+      31.94,
+      34.29,
+      35.24,
+      35.91,
+      38.24,
+      39.48,
+      40.67,
+      42.56,
+      48.6,
+      49.1,
+      55.84
+     ],
+     "latest_amount": 40.67,
+     "flags": [],
+     "notes": "billing day drifts by up to 2 days; amount varies with usage"
+    },
+    {
+     "id": "s08-water",
+     "name": "Maple Valley Water District",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "bill",
+     "category": "utilities",
+     "descriptor_example": "MAPLE VALLEY WATER DIST 626-555-0190 CA",
+     "descriptor_regex": "^MAPLE VALLEY WATER",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2026-01-24",
+     "last_charge": "2026-11-21",
+     "amounts": [
+      47.31,
+      53.75,
+      56.64,
+      56.74,
+      61.93,
+      62.68,
+      62.87,
+      66.38,
+      69.1,
+      69.45,
+      73.51
+     ],
+     "latest_amount": 53.75,
+     "flags": [],
+     "notes": "billing day drifts by up to 2 days; amount varies with usage"
+    },
+    {
+     "id": "s08-karate",
+     "name": "Westside Martial Arts",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "WESTSIDE MARTIAL ARTS 310-555-0125 CA",
+     "descriptor_regex": "^WESTSIDE MARTIAL",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2026-01-01",
+     "last_charge": "2026-11-01",
+     "amounts": [
+      165.0
+     ],
+     "latest_amount": 165.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s08-pest",
+     "name": "Alder Bay Pest Control",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "home",
+     "descriptor_example": "SQ *ALDER BAY PEST CONTROL",
+     "descriptor_regex": "ALDER BAY PEST",
+     "cadence": "quarterly",
+     "charges": 3,
+     "first_charge": "2026-03-12",
+     "last_charge": "2026-09-12",
+     "amounts": [
+      95.0
+     ],
+     "latest_amount": 95.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s08-disney",
+     "name": "Disney+",
+     "service_id": "disney_plus",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "DISNEY PLUS 888-555-0118 CA",
+     "descriptor_regex": "DISNEY ?PLUS",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2026-01-03",
+     "last_charge": "2026-11-03",
+     "amounts": [
+      15.99,
+      18.99
+     ],
+     "latest_amount": 18.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 15.99,
+      "to": 18.99,
+      "first_new_charge": "2026-06-03"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s08-duolingo",
+     "name": "Duolingo",
+     "service_id": "duolingo",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "education",
+     "descriptor_example": "DUOLINGO PITTSBURGH PA",
+     "descriptor_regex": "^DUOLINGO",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2025-12-29",
+     "last_charge": "2025-12-29",
+     "amounts": [
+      83.99
+     ],
+     "latest_amount": 83.99,
+     "flags": [
+      "renews_soon",
+      "probably_yearly"
+     ],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s09_basic_neg.csv",
+   "shape": "basic_neg",
+   "shape_notes": "date,description,amount; ISO dates; charges negative",
+   "encoding": "utf-8",
+   "start": "2025-11-09",
+   "end": "2026-12-08",
+   "months": 13,
+   "rows": 837,
+   "planted": [
+    {
+     "id": "s09-prime",
+     "name": "Amazon Prime",
+     "service_id": "amazon_prime",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "shopping",
+     "descriptor_example": "Amazon Prime*7Q2W4E9R1 Amzn.com/bill WA",
+     "descriptor_regex": "^AMAZON PRIME",
+     "cadence": "yearly",
+     "charges": 2,
+     "first_charge": "2025-11-25",
+     "last_charge": "2026-11-25",
+     "amounts": [
+      139.0
+     ],
+     "latest_amount": 139.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s09-netflix",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 13,
+     "first_charge": "2025-11-21",
+     "last_charge": "2026-11-21",
+     "amounts": [
+      15.49,
+      17.99
+     ],
+     "latest_amount": 17.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 15.49,
+      "to": 17.99,
+      "first_new_charge": "2026-07-21"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s09-classpass",
+     "name": "ClassPass",
+     "service_id": "classpass",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "CLASSPASS* MONTHLY NEW YORK NY",
+     "descriptor_regex": "^CLASSPASS",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2025-12-02",
+     "last_charge": "2026-07-02",
+     "amounts": [
+      49.0
+     ],
+     "latest_amount": 49.0,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s09-goodrx",
+     "name": "GoodRx Gold",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "wellness",
+     "descriptor_example": "GOODRX GOLD SANTA MONICA CA",
+     "descriptor_regex": "^GOODRX",
+     "cadence": "monthly",
+     "charges": 13,
+     "first_charge": "2025-11-10",
+     "last_charge": "2026-11-10",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s09-barkbox",
+     "name": "BarkBox",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "shopping",
+     "descriptor_example": "BARKBOX* 855-555-0149 NY",
+     "descriptor_regex": "^BARKBOX",
+     "cadence": "monthly",
+     "charges": 13,
+     "first_charge": "2025-11-20",
+     "last_charge": "2026-11-16",
+     "amounts": [
+      35.0
+     ],
+     "latest_amount": 35.0,
+     "flags": [],
+     "notes": "billing day drifts by up to 3 days"
+    },
+    {
+     "id": "s09-statefarm",
+     "name": "State Farm",
+     "service_id": "state_farm",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "insurance",
+     "descriptor_example": "STATE FARM RO 27 800-555-0131 IL",
+     "descriptor_regex": "^STATE FARM",
+     "cadence": "monthly",
+     "charges": 13,
+     "first_charge": "2025-11-28",
+     "last_charge": "2026-11-28",
+     "amounts": [
+      112.5
+     ],
+     "latest_amount": 112.5,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s09-spectrum",
+     "name": "Spectrum",
+     "service_id": "spectrum",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "internet",
+     "descriptor_example": "SPECTRUM 855-555-0119 MO",
+     "descriptor_regex": "^SPECTRUM",
+     "cadence": "monthly",
+     "charges": 13,
+     "first_charge": "2025-11-14",
+     "last_charge": "2026-11-14",
+     "amounts": [
+      74.99
+     ],
+     "latest_amount": 74.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s09-gone",
+     "name": "Google One",
+     "service_id": "google_one",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "GOOGLE *Google One g.co/helppay#CA",
+     "descriptor_regex": "GOOGLE \\*GOOGLE ONE",
+     "cadence": "monthly",
+     "charges": 13,
+     "first_charge": "2025-12-07",
+     "last_charge": "2026-12-07",
+     "amounts": [
+      2.99,
+      3.99
+     ],
+     "latest_amount": 3.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 2.99,
+      "to": 3.99,
+      "first_new_charge": "2026-04-07"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s09-fotovault",
+     "name": "FotoVault",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "WWW.FOTOVAULT.COM RENEWAL",
+     "descriptor_regex": "FOTOVAULT",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-10-11",
+     "last_charge": "2026-10-11",
+     "amounts": [
+      49.99
+     ],
+     "latest_amount": 49.99,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^STARBUCKS",
+     "amount": 5.75,
+     "why": "the same coffee order bought on irregular days; same amount, no cadence"
+    }
+   ]
+  },
+  {
+   "file": "s10_card_pos.csv",
+   "shape": "card_pos",
+   "shape_notes": "Transaction Date,Post Date,Description,Category,Type,Amount; MM/DD/YYYY; card export, charges positive and payments negative",
+   "encoding": "utf-8",
+   "start": "2026-04-30",
+   "end": "2026-11-29",
+   "months": 7,
+   "rows": 386,
+   "planted": [
+    {
+     "id": "s10-adobe",
+     "name": "Adobe",
+     "service_id": "adobe",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "ADOBE *CREATIVE CLD 408-555-0136 CA",
+     "descriptor_regex": "^ADOBE",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      22.99
+     ],
+     "latest_amount": 22.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s10-figma",
+     "name": "Figma",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "FIGMA MONTHLY RENEWAL SAN FRANCISCO CA",
+     "descriptor_regex": "^FIGMA",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      16.0
+     ],
+     "latest_amount": 16.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s10-chatgpt",
+     "name": "ChatGPT Plus",
+     "service_id": "chatgpt",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "OPENAI *CHATGPT SUBSCR SAN FRANCISCO CA",
+     "descriptor_regex": "OPENAI",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      20.0
+     ],
+     "latest_amount": 20.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s10-dropbox",
+     "name": "Dropbox",
+     "service_id": "dropbox",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "DROPBOX*7GH2K9QWL4 SAN FRANCISCO CA",
+     "descriptor_regex": "^DROPBOX",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      11.99,
+      12.49
+     ],
+     "latest_amount": 12.49,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 11.99,
+      "to": 12.49,
+      "first_new_charge": "2026-08-12"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s10-nintendo",
+     "name": "Nintendo Switch Online",
+     "service_id": "nintendo_online",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "gaming",
+     "descriptor_example": "NINTENDO CA1234567 REDMOND WA",
+     "descriptor_regex": "^NINTENDO",
+     "cadence": "monthly",
+     "charges": 3,
+     "first_charge": "2026-05-20",
+     "last_charge": "2026-07-20",
+     "amounts": [
+      19.99
+     ],
+     "latest_amount": 19.99,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s10-headspace",
+     "name": "Headspace",
+     "service_id": "headspace",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "wellness",
+     "descriptor_example": "HEADSPACE.COM SANTA MONICA CA",
+     "descriptor_regex": "^HEADSPACE",
+     "cadence": "monthly",
+     "charges": 5,
+     "first_charge": "2026-07-04",
+     "last_charge": "2026-11-04",
+     "amounts": [
+      12.99
+     ],
+     "latest_amount": 12.99,
+     "flags": [
+      "trial"
+     ],
+     "notes": "trial charge of 1.00 on 2026-06-16"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s11_debit_credit.csv",
+   "shape": "debit_credit",
+   "shape_notes": "two preamble lines; Posting Date,Description,Debit,Credit,Balance; MM/DD/YYYY",
+   "encoding": "utf-8",
+   "start": "2026-05-31",
+   "end": "2026-11-30",
+   "months": 6,
+   "rows": 366,
+   "planted": [
+    {
+     "id": "s11-tmobile",
+     "name": "T-Mobile",
+     "service_id": "tmobile",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "phone",
+     "descriptor_example": "T-MOBILE*AUTO PAY 800-555-0137 WA",
+     "descriptor_regex": "^T-MOBILE",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-27",
+     "last_charge": "2026-11-27",
+     "amounts": [
+      165.0
+     ],
+     "latest_amount": 165.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s11-water",
+     "name": "Maple Valley Water District",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "bill",
+     "category": "utilities",
+     "descriptor_example": "MAPLE VALLEY WATER DIST 626-555-0190 CA",
+     "descriptor_regex": "^MAPLE VALLEY WATER",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-08",
+     "last_charge": "2026-11-11",
+     "amounts": [
+      48.46,
+      51.62,
+      52.17,
+      56.03,
+      56.6,
+      72.4
+     ],
+     "latest_amount": 52.17,
+     "flags": [],
+     "notes": "billing day drifts by up to 2 days; amount varies with usage"
+    },
+    {
+     "id": "s11-socalgas",
+     "name": "SoCalGas",
+     "service_id": "socalgas",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "utilities",
+     "descriptor_example": "SOCALGAS 800-555-0127 CA",
+     "descriptor_regex": "^SOCALGAS",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-16",
+     "last_charge": "2026-11-14",
+     "amounts": [
+      36.54,
+      37.66,
+      52.53,
+      53.96,
+      57.77,
+      63.01
+     ],
+     "latest_amount": 36.54,
+     "flags": [],
+     "notes": "billing day drifts by up to 3 days; amount varies with usage"
+    },
+    {
+     "id": "s11-karate",
+     "name": "Westside Martial Arts",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "WESTSIDE MARTIAL ARTS 310-555-0125 CA",
+     "descriptor_regex": "^WESTSIDE MARTIAL",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-04",
+     "last_charge": "2026-11-06",
+     "amounts": [
+      165.0
+     ],
+     "latest_amount": 165.0,
+     "flags": [],
+     "notes": "billing day drifts by up to 2 days"
+    },
+    {
+     "id": "s11-cleansweep",
+     "name": "CleanSweep Home Services",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "home",
+     "descriptor_example": "CLEANSWEEP HOME SVCS 626-555-0108 CA",
+     "descriptor_regex": "^CLEANSWEEP",
+     "cadence": "biweekly",
+     "charges": 13,
+     "first_charge": "2026-06-09",
+     "last_charge": "2026-11-24",
+     "amounts": [
+      120.0
+     ],
+     "latest_amount": 120.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s11-pantry",
+     "name": "Sunrise Pantry Box",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "groceries",
+     "descriptor_example": "TST* SUNRISE PANTRY BOX",
+     "descriptor_regex": "SUNRISE PANTRY",
+     "cadence": "biweekly",
+     "charges": 8,
+     "first_charge": "2026-08-11",
+     "last_charge": "2026-11-17",
+     "amounts": [
+      38.0
+     ],
+     "latest_amount": 38.0,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s12_semicolon_dmy.csv",
+   "shape": "semicolon_dmy",
+   "shape_notes": "Date;Description;Amount; DD/MM/YYYY; comma decimals; charges negative",
+   "encoding": "utf-8",
+   "start": "2025-10-03",
+   "end": "2026-12-02",
+   "months": 14,
+   "rows": 677,
+   "planted": [
+    {
+     "id": "s12-lingoly",
+     "name": "Lingoly",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "education",
+     "descriptor_example": "LINGOLY LTD LONDON GB",
+     "descriptor_regex": "^LINGOLY",
+     "cadence": "monthly",
+     "charges": 14,
+     "first_charge": "2025-10-28",
+     "last_charge": "2026-11-28",
+     "amounts": [
+      8.77,
+      8.78,
+      8.79,
+      8.82,
+      8.84,
+      8.85,
+      8.87,
+      8.88,
+      8.91,
+      8.92,
+      8.95,
+      8.96
+     ],
+     "latest_amount": 8.84,
+     "flags": [],
+     "foreign_currency": "GBP",
+     "notes": "billed in GBP, so the dollar amount moves a little each month"
+    },
+    {
+     "id": "s12-netflix",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 14,
+     "first_charge": "2025-10-09",
+     "last_charge": "2026-11-09",
+     "amounts": [
+      15.49,
+      17.99
+     ],
+     "latest_amount": 17.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 15.49,
+      "to": 17.99,
+      "first_new_charge": "2026-04-09"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s12-hulu",
+     "name": "Hulu",
+     "service_id": "hulu",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "HLU*Hulu 4K2M9P7Q1",
+     "descriptor_regex": "^HLU\\*|HULU",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2025-10-20",
+     "last_charge": "2026-06-20",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s12-max",
+     "name": "Max",
+     "service_id": "max",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "MAX.COM 855-555-0102 NY",
+     "descriptor_regex": "^MAX\\.COM",
+     "cadence": "monthly",
+     "charges": 5,
+     "first_charge": "2026-07-20",
+     "last_charge": "2026-11-20",
+     "amounts": [
+      16.99
+     ],
+     "latest_amount": 16.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s12-duolingo",
+     "name": "Duolingo",
+     "service_id": "duolingo",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "education",
+     "descriptor_example": "DUOLINGO PITTSBURGH PA",
+     "descriptor_regex": "^DUOLINGO",
+     "cadence": "yearly",
+     "charges": 2,
+     "first_charge": "2025-11-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      83.99
+     ],
+     "latest_amount": 83.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s12-fotobox",
+     "name": "Fotobox",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "FOTOBOX GMBH BERLIN DE",
+     "descriptor_regex": "^FOTOBOX",
+     "cadence": "monthly",
+     "charges": 11,
+     "first_charge": "2025-10-05",
+     "last_charge": "2026-08-05",
+     "amounts": [
+      8.54,
+      8.55,
+      8.56,
+      8.59,
+      8.6,
+      8.61,
+      8.66,
+      8.67,
+      8.68,
+      8.7
+     ],
+     "latest_amount": 8.68,
+     "flags": [
+      "cancelled"
+     ],
+     "foreign_currency": "EUR",
+     "notes": "billed in EUR, so the dollar amount moves a little each month"
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^FOREIGN TRANSACTION FEE",
+     "why": "card fee added to each foreign-currency charge; recurring but not a subscription"
+    }
+   ]
+  },
+  {
+   "file": "s13_chinese_bom.csv",
+   "shape": "chinese_bom",
+   "shape_notes": "UTF-8 with BOM; 交易日期,描述,金額,餘額; YYYY/MM/DD; charges negative",
+   "encoding": "utf-8-sig",
+   "start": "2026-02-28",
+   "end": "2026-11-27",
+   "months": 9,
+   "rows": 428,
+   "planted": [
+    {
+     "id": "s13-iqiyi",
+     "name": "iQIYI",
+     "service_id": "iqiyi",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "IQIYI.COM SINGAPORE SG",
+     "descriptor_regex": "^IQIYI",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-03-01",
+     "last_charge": "2026-11-01",
+     "amounts": [
+      8.99,
+      10.99
+     ],
+     "latest_amount": 10.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 8.99,
+      "to": 10.99,
+      "first_new_charge": "2026-08-01"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s13-tvb",
+     "name": "TVB Anywhere",
+     "service_id": "tvb_anywhere",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "TVB ANYWHERE HONG KONG HK",
+     "descriptor_regex": "^TVB ANYWHERE",
+     "cadence": "monthly",
+     "charges": 5,
+     "first_charge": "2026-03-19",
+     "last_charge": "2026-07-19",
+     "amounts": [
+      8.63,
+      8.66,
+      8.7,
+      8.72,
+      8.74
+     ],
+     "latest_amount": 8.63,
+     "flags": [
+      "cancelled"
+     ],
+     "foreign_currency": "HKD",
+     "notes": "billed in HKD, so the dollar amount moves a little each month"
+    },
+    {
+     "id": "s13-spotify",
+     "name": "Spotify",
+     "service_id": "spotify",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "SPOTIFY USA 877-555-0161 NY",
+     "descriptor_regex": "^SPOTIFY",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-03-06",
+     "last_charge": "2026-11-06",
+     "amounts": [
+      11.99
+     ],
+     "latest_amount": 11.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s13-appletv",
+     "name": "Apple TV+",
+     "service_id": "apple",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "APPLE.COM/BILL 866-555-0177 CA",
+     "descriptor_regex": "^APPLE\\.COM/BILL",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-03-23",
+     "last_charge": "2026-11-23",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s13-icloud",
+     "name": "iCloud+",
+     "service_id": "apple",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "APPLE.COM/BILL 866-555-0177 CA",
+     "descriptor_regex": "^APPLE\\.COM/BILL",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-03-23",
+     "last_charge": "2026-11-23",
+     "amounts": [
+      2.99
+     ],
+     "latest_amount": 2.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s13-verizon",
+     "name": "Verizon",
+     "service_id": "verizon",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "phone",
+     "descriptor_example": "VERIZON WRLS P2604-01 800-555-0122 NJ",
+     "descriptor_regex": "^VERIZON",
+     "cadence": "monthly",
+     "charges": 9,
+     "first_charge": "2026-03-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      85.0
+     ],
+     "latest_amount": 85.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s13-parkpermit",
+     "name": "Alder Bay residential parking permit",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "bill",
+     "category": "transport",
+     "descriptor_example": "CITY OF ALDER BAY PERMIT RENEWAL",
+     "descriptor_regex": "ALDER BAY PERMIT",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-07-26",
+     "last_charge": "2026-07-26",
+     "amounts": [
+      46.0
+     ],
+     "latest_amount": 46.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^FOREIGN TRANSACTION FEE",
+     "why": "card fee added to each foreign-currency charge; recurring but not a subscription"
+    }
+   ]
+  },
+  {
+   "file": "s14_quoted_mon.csv",
+   "shape": "quoted_mon",
+   "shape_notes": "every field quoted; \"Mon DD, YYYY\" dates; amounts like -$15.49",
+   "encoding": "utf-8",
+   "start": "2025-12-10",
+   "end": "2026-12-09",
+   "months": 12,
+   "rows": 590,
+   "planted": [
+    {
+     "id": "s14-ytp",
+     "name": "YouTube Premium",
+     "service_id": "youtube_premium",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "GOOGLE *YouTubePremium g.co/helppay#CA",
+     "descriptor_regex": "YOUTUBE ?PREM",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2026-01-02",
+     "last_charge": "2026-12-02",
+     "amounts": [
+      13.99
+     ],
+     "latest_amount": 13.99,
+     "flags": [
+      "duplicate"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s14-ytp-b",
+     "name": "YouTube Premium",
+     "service_id": "youtube_premium",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "GOOGLE *YouTubePremium g.co/helppay#CA",
+     "descriptor_regex": "YOUTUBE ?PREM",
+     "cadence": "monthly",
+     "charges": 4,
+     "first_charge": "2026-08-16",
+     "last_charge": "2026-11-16",
+     "amounts": [
+      13.99
+     ],
+     "latest_amount": 13.99,
+     "flags": [
+      "duplicate"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s14-peloton",
+     "name": "Peloton",
+     "service_id": "peloton",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "PELOTON* MEMBERSHIP 866-555-0129 NY",
+     "descriptor_regex": "^PELOTON",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-13",
+     "last_charge": "2026-11-13",
+     "amounts": [
+      39.0,
+      44.0
+     ],
+     "latest_amount": 44.0,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 39.0,
+      "to": 44.0,
+      "first_new_charge": "2026-07-13"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s14-freshcrate",
+     "name": "FreshCrate Meals",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "food",
+     "descriptor_example": "PAYPAL *FRESHCRATE MEALS",
+     "descriptor_regex": "FRESHCRATE",
+     "cadence": "weekly",
+     "charges": 42,
+     "first_charge": "2025-12-12",
+     "last_charge": "2026-09-25",
+     "amounts": [
+      59.99
+     ],
+     "latest_amount": 59.99,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s14-xfinity",
+     "name": "Xfinity",
+     "service_id": "xfinity",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "internet",
+     "descriptor_example": "COMCAST XFINITY 800-555-0150 PA",
+     "descriptor_regex": "XFINITY",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-26",
+     "last_charge": "2026-11-26",
+     "amounts": [
+      80.0
+     ],
+     "latest_amount": 80.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s14-calm",
+     "name": "Calm",
+     "service_id": "calm",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "wellness",
+     "descriptor_example": "CALM.COM SAN FRANCISCO CA",
+     "descriptor_regex": "^CALM\\.COM",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-10-24",
+     "last_charge": "2026-10-24",
+     "amounts": [
+      69.99
+     ],
+     "latest_amount": 69.99,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s14-zwift",
+     "name": "Zwift",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "ZWIFT INC 855-555-0114 CA",
+     "descriptor_regex": "^ZWIFT",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-29",
+     "last_charge": "2026-11-29",
+     "amounts": [
+      19.99
+     ],
+     "latest_amount": 19.99,
+     "flags": [
+      "trial"
+     ],
+     "notes": "billed on day 29, moves to the month's last day in shorter months; trial charge of 0.00 on 2026-06-09"
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s15_tab_parens.csv",
+   "shape": "tab_parens",
+   "shape_notes": "tab separated; Trans. Date, Description, Amount; MM/DD/YY; charges positive like $15.49, credits in parentheses",
+   "encoding": "utf-8",
+   "start": "2026-01-27",
+   "end": "2026-11-26",
+   "months": 10,
+   "rows": 611,
+   "planted": [
+    {
+     "id": "s15-netflix",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-18",
+     "last_charge": "2026-11-18",
+     "amounts": [
+      15.49
+     ],
+     "latest_amount": 15.49,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s15-disney",
+     "name": "Disney+",
+     "service_id": "disney_plus",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "DISNEY PLUS 888-555-0118 CA",
+     "descriptor_regex": "DISNEY ?PLUS",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-18",
+     "last_charge": "2026-11-18",
+     "amounts": [
+      15.99
+     ],
+     "latest_amount": 15.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s15-hulu",
+     "name": "Hulu",
+     "service_id": "hulu",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "HLU*Hulu 4K2M9P7Q1",
+     "descriptor_regex": "^HLU\\*|HULU",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-18",
+     "last_charge": "2026-11-18",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s15-max",
+     "name": "Max",
+     "service_id": "max",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "MAX.COM 855-555-0102 NY",
+     "descriptor_regex": "^MAX\\.COM",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-02-18",
+     "last_charge": "2026-08-18",
+     "amounts": [
+      16.99
+     ],
+     "latest_amount": 16.99,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s15-peacock",
+     "name": "Peacock",
+     "service_id": "peacock",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "PEACOCK PREMIUM NEW YORK NY",
+     "descriptor_regex": "^PEACOCK",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-02",
+     "last_charge": "2026-11-02",
+     "amounts": [
+      7.99,
+      8.29
+     ],
+     "latest_amount": 8.29,
+     "flags": [],
+     "price_change": {
+      "from": 7.99,
+      "to": 8.29,
+      "first_new_charge": "2026-06-02"
+     },
+     "notes": "price change below the 2% and 0.50 bar, so no price_rise flag is expected"
+    },
+    {
+     "id": "s15-uberone",
+     "name": "Uber One",
+     "service_id": "uber_one",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "food",
+     "descriptor_example": "UBER *ONE MEMBERSHIP HELP.UBER.COM CA",
+     "descriptor_regex": "UBER \\*ONE",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-07",
+     "last_charge": "2026-11-07",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [],
+     "refunds": [
+      {
+       "date": "2026-07-09",
+       "amount": 9.99
+      }
+     ],
+     "notes": "one charge refunded in full a few days later"
+    },
+    {
+     "id": "s15-ms365",
+     "name": "Microsoft 365",
+     "service_id": "microsoft_365",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "MSFT *MICROSOFT 365 PERSONAL REDMOND WA",
+     "descriptor_regex": "MICROSOFT 365",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-10-09",
+     "last_charge": "2026-10-09",
+     "amounts": [
+      99.99
+     ],
+     "latest_amount": 99.99,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^STARBUCKS",
+     "amount": 5.75,
+     "why": "the same coffee order bought on irregular days; same amount, no cadence"
+    }
+   ]
+  },
+  {
+   "file": "s16_cp1252.csv",
+   "shape": "cp1252",
+   "shape_notes": "Windows-1252 encoding; Date,Payee,Withdrawals,Deposits,Balance; MM/DD/YYYY; accented merchant names",
+   "encoding": "windows-1252",
+   "start": "2026-04-05",
+   "end": "2026-12-04",
+   "months": 8,
+   "rows": 518,
+   "planted": [
+    {
+     "id": "s16-chatgpt",
+     "name": "ChatGPT Plus",
+     "service_id": "chatgpt",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "OPENAI *CHATGPT SUBSCR SAN FRANCISCO CA",
+     "descriptor_regex": "OPENAI",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-04-30",
+     "last_charge": "2026-11-30",
+     "amounts": [
+      20.0
+     ],
+     "latest_amount": 20.0,
+     "flags": [],
+     "notes": "billed on day 30, moves to the month's last day in shorter months"
+    },
+    {
+     "id": "s16-barkbox",
+     "name": "BarkBox",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "shopping",
+     "descriptor_example": "BARKBOX* 855-555-0149 NY",
+     "descriptor_regex": "^BARKBOX",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-04-08",
+     "last_charge": "2026-11-08",
+     "amounts": [
+      35.0
+     ],
+     "latest_amount": 35.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s16-goodrx",
+     "name": "GoodRx Gold",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "wellness",
+     "descriptor_example": "GOODRX GOLD SANTA MONICA CA",
+     "descriptor_regex": "^GOODRX",
+     "cadence": "monthly",
+     "charges": 5,
+     "first_charge": "2026-04-21",
+     "last_charge": "2026-08-21",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s16-geico",
+     "name": "GEICO",
+     "service_id": "geico",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "insurance",
+     "descriptor_example": "GEICO *AUTO 800-555-0141 DC",
+     "descriptor_regex": "^GEICO",
+     "cadence": "monthly",
+     "charges": 8,
+     "first_charge": "2026-04-17",
+     "last_charge": "2026-11-17",
+     "amounts": [
+      138.2
+     ],
+     "latest_amount": 138.2,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s16-pianoweekly",
+     "name": "Sunset Piano Studio",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "education",
+     "descriptor_example": "SQ *SUNSET PIANO STUDIO",
+     "descriptor_regex": "SUNSET PIANO",
+     "cadence": "weekly",
+     "charges": 35,
+     "first_charge": "2026-04-10",
+     "last_charge": "2026-12-04",
+     "amounts": [
+      50.0
+     ],
+     "latest_amount": 50.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s16-pest",
+     "name": "Alder Bay Pest Control",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "home",
+     "descriptor_example": "SQ *ALDER BAY PEST CONTROL",
+     "descriptor_regex": "ALDER BAY PEST",
+     "cadence": "quarterly",
+     "charges": 2,
+     "first_charge": "2026-06-25",
+     "last_charge": "2026-09-25",
+     "amounts": [
+      95.0
+     ],
+     "latest_amount": 95.0,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s17_basic_neg.csv",
+   "shape": "basic_neg",
+   "shape_notes": "date,description,amount; ISO dates; charges negative",
+   "encoding": "utf-8",
+   "start": "2026-04-25",
+   "end": "2026-11-24",
+   "months": 7,
+   "rows": 418,
+   "planted": [
+    {
+     "id": "s17-spotify",
+     "name": "Spotify",
+     "service_id": "spotify",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "SPOTIFY USA 877-555-0161 NY",
+     "descriptor_regex": "^SPOTIFY",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-04-30",
+     "last_charge": "2026-11-02",
+     "amounts": [
+      11.99
+     ],
+     "latest_amount": 11.99,
+     "flags": [],
+     "notes": "billing day drifts by up to 3 days"
+    },
+    {
+     "id": "s17-gone",
+     "name": "Google One",
+     "service_id": "google_one",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "GOOGLE *Google One g.co/helppay#CA",
+     "descriptor_regex": "GOOGLE \\*GOOGLE ONE",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-03",
+     "last_charge": "2026-10-31",
+     "amounts": [
+      2.99
+     ],
+     "latest_amount": 2.99,
+     "flags": [],
+     "notes": "billing day drifts by up to 3 days"
+    },
+    {
+     "id": "s17-classpass",
+     "name": "ClassPass",
+     "service_id": "classpass",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "CLASSPASS* MONTHLY NEW YORK NY",
+     "descriptor_regex": "^CLASSPASS",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-05-15",
+     "last_charge": "2026-11-15",
+     "amounts": [
+      49.0,
+      59.0
+     ],
+     "latest_amount": 59.0,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 49.0,
+      "to": 59.0,
+      "first_new_charge": "2026-08-15"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s17-life360",
+     "name": "Life360",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "LIFE360 SAN FRANCISCO CA",
+     "descriptor_regex": "^LIFE360",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-04-26",
+     "last_charge": "2026-10-26",
+     "amounts": [
+      14.99
+     ],
+     "latest_amount": 14.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s17-dashpass",
+     "name": "DoorDash DashPass",
+     "service_id": "dashpass",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "food",
+     "descriptor_example": "DOORDASH DASHPASS SAN FRANCISCO CA",
+     "descriptor_regex": "DASHPASS",
+     "cadence": "monthly",
+     "charges": 5,
+     "first_charge": "2026-07-11",
+     "last_charge": "2026-11-11",
+     "amounts": [
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [
+      "trial"
+     ],
+     "notes": "trial charge of 0.00 on 2026-06-16"
+    },
+    {
+     "id": "s17-museum",
+     "name": "Harborview Museum membership",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "other",
+     "descriptor_example": "SQ *HARBORVIEW MUSEUM ANNUAL",
+     "descriptor_regex": "HARBORVIEW MUSEUM",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-07-04",
+     "last_charge": "2026-07-04",
+     "amounts": [
+      120.0
+     ],
+     "latest_amount": 120.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s18_card_pos.csv",
+   "shape": "card_pos",
+   "shape_notes": "Transaction Date,Post Date,Description,Category,Type,Amount; MM/DD/YYYY; card export, charges positive and payments negative",
+   "encoding": "utf-8",
+   "start": "2025-12-08",
+   "end": "2026-12-07",
+   "months": 12,
+   "rows": 654,
+   "planted": [
+    {
+     "id": "s18-netflix",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-29",
+     "last_charge": "2026-11-29",
+     "amounts": [
+      15.49
+     ],
+     "latest_amount": 15.49,
+     "flags": [
+      "duplicate"
+     ],
+     "notes": "billed on day 29, moves to the month's last day in shorter months"
+    },
+    {
+     "id": "s18-netflix-b",
+     "name": "Netflix",
+     "service_id": "netflix",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "NETFLIX.COM 866-555-0143 CA",
+     "descriptor_regex": "^NETFLIX",
+     "cadence": "monthly",
+     "charges": 7,
+     "first_charge": "2026-06-04",
+     "last_charge": "2026-12-04",
+     "amounts": [
+      7.99
+     ],
+     "latest_amount": 7.99,
+     "flags": [
+      "duplicate"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s18-appletv",
+     "name": "Apple TV+",
+     "service_id": "apple",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "APPLE.COM/BILL 866-555-0177 CA",
+     "descriptor_regex": "^APPLE\\.COM/BILL",
+     "cadence": "monthly",
+     "charges": 12,
+     "first_charge": "2025-12-14",
+     "last_charge": "2026-11-14",
+     "amounts": [
+      9.99,
+      12.99
+     ],
+     "latest_amount": 12.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 9.99,
+      "to": 12.99,
+      "first_new_charge": "2026-07-14"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s18-prime",
+     "name": "Amazon Prime",
+     "service_id": "amazon_prime",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "shopping",
+     "descriptor_example": "Amazon Prime*7Q2W4E9R1 Amzn.com/bill WA",
+     "descriptor_regex": "^AMAZON PRIME",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-04-13",
+     "last_charge": "2026-04-13",
+     "amounts": [
+      139.0
+     ],
+     "latest_amount": 139.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s18-nyt",
+     "name": "New York Times",
+     "service_id": "nytimes",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "news",
+     "descriptor_example": "NYTIMES*NYTIMES DIGITAL 800-555-0193 NY",
+     "descriptor_regex": "^NYTIMES",
+     "cadence": "monthly",
+     "charges": 13,
+     "first_charge": "2025-12-10",
+     "last_charge": "2026-11-11",
+     "amounts": [
+      25.0
+     ],
+     "latest_amount": 25.0,
+     "flags": [],
+     "notes": "billed every 28 days, which the spec's cadence table counts as monthly"
+    },
+    {
+     "id": "s18-hellofresh",
+     "name": "HelloFresh",
+     "service_id": "hellofresh",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "food",
+     "descriptor_example": "HELLOFRESH 646-555-0163 NY",
+     "descriptor_regex": "^HELLOFRESH",
+     "cadence": "weekly",
+     "charges": 35,
+     "first_charge": "2026-04-08",
+     "last_charge": "2026-12-02",
+     "amounts": [
+      74.93
+     ],
+     "latest_amount": 74.93,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": []
+  },
+  {
+   "file": "s19_debit_credit.csv",
+   "shape": "debit_credit",
+   "shape_notes": "two preamble lines; Posting Date,Description,Debit,Credit,Balance; MM/DD/YYYY",
+   "encoding": "utf-8",
+   "start": "2026-01-31",
+   "end": "2026-11-30",
+   "months": 10,
+   "rows": 460,
+   "planted": [
+    {
+     "id": "s19-statefarm",
+     "name": "State Farm",
+     "service_id": "state_farm",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "insurance",
+     "descriptor_example": "STATE FARM RO 27 800-555-0131 IL",
+     "descriptor_regex": "^STATE FARM",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-03",
+     "last_charge": "2026-11-03",
+     "amounts": [
+      112.5
+     ],
+     "latest_amount": 112.5,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s19-spectrum",
+     "name": "Spectrum",
+     "service_id": "spectrum",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "internet",
+     "descriptor_example": "SPECTRUM 855-555-0119 MO",
+     "descriptor_regex": "^SPECTRUM",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-18",
+     "last_charge": "2026-11-18",
+     "amounts": [
+      74.99,
+      79.99
+     ],
+     "latest_amount": 79.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 74.99,
+      "to": 79.99,
+      "first_new_charge": "2026-07-18"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s19-water",
+     "name": "Maple Valley Water District",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "bill",
+     "category": "utilities",
+     "descriptor_example": "MAPLE VALLEY WATER DIST 626-555-0190 CA",
+     "descriptor_regex": "^MAPLE VALLEY WATER",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-28",
+     "last_charge": "2026-11-27",
+     "amounts": [
+      52.81,
+      55.41,
+      58.09,
+      63.95,
+      67.29,
+      70.11,
+      71.64,
+      71.67,
+      75.15,
+      76.79
+     ],
+     "latest_amount": 58.09,
+     "flags": [],
+     "notes": "billing day drifts by up to 2 days; amount varies with usage"
+    },
+    {
+     "id": "s19-tmobile",
+     "name": "T-Mobile",
+     "service_id": "tmobile",
+     "in_directory": true,
+     "kind": "bill",
+     "category": "phone",
+     "descriptor_example": "T-MOBILE*AUTO PAY 800-555-0137 WA",
+     "descriptor_regex": "^T-MOBILE",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-08",
+     "last_charge": "2026-11-08",
+     "amounts": [
+      140.0
+     ],
+     "latest_amount": 140.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s19-karate",
+     "name": "Westside Martial Arts",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "fitness",
+     "descriptor_example": "WESTSIDE MARTIAL ARTS 310-555-0125 CA",
+     "descriptor_regex": "^WESTSIDE MARTIAL",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-02-01",
+     "last_charge": "2026-07-01",
+     "amounts": [
+      165.0
+     ],
+     "latest_amount": 165.0,
+     "flags": [
+      "cancelled"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s19-parkpermit",
+     "name": "Alder Bay residential parking permit",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "bill",
+     "category": "transport",
+     "descriptor_example": "CITY OF ALDER BAY PERMIT RENEWAL",
+     "descriptor_regex": "ALDER BAY PERMIT",
+     "cadence": "yearly",
+     "charges": 1,
+     "first_charge": "2026-03-16",
+     "last_charge": "2026-03-16",
+     "amounts": [
+      46.0
+     ],
+     "latest_amount": 46.0,
+     "flags": [
+      "probably_yearly"
+     ],
+     "notes": ""
+    },
+    {
+     "id": "s19-kkbox",
+     "name": "KKBOX",
+     "service_id": "kkbox",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "music",
+     "descriptor_example": "KKBOX TAIPEI TW",
+     "descriptor_regex": "^KKBOX",
+     "cadence": "monthly",
+     "charges": 10,
+     "first_charge": "2026-02-12",
+     "last_charge": "2026-11-12",
+     "amounts": [
+      4.61,
+      4.62,
+      4.63,
+      4.64,
+      4.65,
+      4.66,
+      4.69,
+      4.7
+     ],
+     "latest_amount": 4.69,
+     "flags": [],
+     "foreign_currency": "TWD",
+     "notes": "billed in TWD, so the dollar amount moves a little each month"
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^FOREIGN TRANSACTION FEE",
+     "why": "card fee added to each foreign-currency charge; recurring but not a subscription"
+    }
+   ]
+  },
+  {
+   "file": "s20_chinese_bom.csv",
+   "shape": "chinese_bom",
+   "shape_notes": "UTF-8 with BOM; 交易日期,描述,金額,餘額; YYYY/MM/DD; charges negative",
+   "encoding": "utf-8-sig",
+   "start": "2026-05-19",
+   "end": "2026-11-18",
+   "months": 6,
+   "rows": 382,
+   "planted": [
+    {
+     "id": "s20-tvb",
+     "name": "TVB Anywhere",
+     "service_id": "tvb_anywhere",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "TVB ANYWHERE HONG KONG HK",
+     "descriptor_regex": "^TVB ANYWHERE",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-05",
+     "last_charge": "2026-11-05",
+     "amounts": [
+      8.71,
+      8.72,
+      8.73,
+      8.79,
+      8.8
+     ],
+     "latest_amount": 8.72,
+     "flags": [],
+     "foreign_currency": "HKD",
+     "notes": "billed in HKD, so the dollar amount moves a little each month"
+    },
+    {
+     "id": "s20-icloud",
+     "name": "iCloud+",
+     "service_id": "apple",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "storage",
+     "descriptor_example": "APPLE.COM/BILL 866-555-0177 CA",
+     "descriptor_regex": "^APPLE\\.COM/BILL",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-09",
+     "last_charge": "2026-11-09",
+     "amounts": [
+      2.99,
+      9.99
+     ],
+     "latest_amount": 9.99,
+     "flags": [
+      "price_rise"
+     ],
+     "price_change": {
+      "from": 2.99,
+      "to": 9.99,
+      "first_new_charge": "2026-09-09"
+     },
+     "notes": ""
+    },
+    {
+     "id": "s20-ytp",
+     "name": "YouTube Premium",
+     "service_id": "youtube_premium",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "video",
+     "descriptor_example": "GOOGLE *YouTubePremium g.co/helppay#CA",
+     "descriptor_regex": "YOUTUBE ?PREM",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-05-21",
+     "last_charge": "2026-10-21",
+     "amounts": [
+      13.99
+     ],
+     "latest_amount": 13.99,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s20-chatgpt",
+     "name": "ChatGPT Plus",
+     "service_id": "chatgpt",
+     "in_directory": true,
+     "kind": "subscription",
+     "category": "software",
+     "descriptor_example": "OPENAI *CHATGPT SUBSCR SAN FRANCISCO CA",
+     "descriptor_regex": "OPENAI",
+     "cadence": "monthly",
+     "charges": 6,
+     "first_charge": "2026-06-17",
+     "last_charge": "2026-11-17",
+     "amounts": [
+      20.0
+     ],
+     "latest_amount": 20.0,
+     "flags": [],
+     "notes": ""
+    },
+    {
+     "id": "s20-pantry",
+     "name": "Sunrise Pantry Box",
+     "service_id": null,
+     "in_directory": false,
+     "kind": "subscription",
+     "category": "groceries",
+     "descriptor_example": "TST* SUNRISE PANTRY BOX",
+     "descriptor_regex": "SUNRISE PANTRY",
+     "cadence": "biweekly",
+     "charges": 13,
+     "first_charge": "2026-05-31",
+     "last_charge": "2026-11-15",
+     "amounts": [
+      38.0
+     ],
+     "latest_amount": 38.0,
+     "flags": [],
+     "notes": ""
+    }
+   ],
+   "traps": [
+    {
+     "descriptor_regex": "^FOREIGN TRANSACTION FEE",
+     "why": "card fee added to each foreign-currency charge; recurring but not a subscription"
+    }
+   ]
+  }
+ ]
+}

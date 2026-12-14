@@ -1,0 +1,93 @@
+{
+ "note": "T1, T2 and T4 from the first run (every second sentence and receipt, all 60 letters, 41 answered); T3 from the second run, after the per-call time limit was fixed.",
+ "summary": {
+  "t1": {
+   "n": 100,
+   "strict": 83,
+   "right_or_flagged": 84,
+   "errors": 1,
+   "by_lang": {
+    "en": "29/34",
+    "yue": "24/28",
+    "zh-Hant": "8/11",
+    "zh-Hans": "10/11",
+    "mixed": "13/16"
+   },
+   "by_case": {
+    "equal": "32/32",
+    "exact": "13/13",
+    "shares": "7/11",
+    "exclusion": "18/20",
+    "covered": "6/14",
+    "ambiguous": "8/10"
+   }
+  },
+  "t2": {
+   "n": 20,
+   "total_and_currency": 20,
+   "right_or_flagged": 20,
+   "date": "20/20",
+   "by_place": {
+    "Hong Kong": "3/3",
+    "Shanghai": "2/2",
+    "Taipei": "3/3",
+    "Tokyo": "2/2",
+    "Seoul": "3/3",
+    "Bangkok": "2/2",
+    "New York": "3/3",
+    "Paris": "2/2"
+   }
+  },
+  "t3": {
+   "n": 300,
+   "name": 274,
+   "category": 245,
+   "name_not_hard": "270/271",
+   "missing": 25
+  },
+  "t4": {
+   "n": 60,
+   "errors": 19,
+   "scams_caught": "5/5",
+   "scams_caught_by_model_alone": "5/5",
+   "real_called_scam": "0/36",
+   "act_by": "35/36",
+   "invented_dates": 0,
+   "amount": "39/41",
+   "kind": "37/41",
+   "answers_with_invented_contacts": 2,
+   "answers_where_filter_removed": 1,
+   "script": "26/27"
+  },
+  "cost": {
+   "T1": {
+    "calls": 100,
+    "neurons": 776,
+    "neurons_per_call": 7.8,
+    "p50_ms": 3623,
+    "p95_ms": 11671
+   },
+   "T2": {
+    "calls": 20,
+    "neurons": 181,
+    "neurons_per_call": 9.1,
+    "p50_ms": 6154,
+    "p95_ms": 14358
+   },
+   "T3": {
+    "calls": 12,
+    "neurons": 339,
+    "neurons_per_call": 28.3,
+    "p50_ms": 26795,
+    "p95_ms": 33056
+   },
+   "T4": {
+    "calls": 60,
+    "neurons": 663,
+    "neurons_per_call": 11.1,
+    "p50_ms": 9686,
+    "p95_ms": 18944
+   }
+  }
+ }
+}

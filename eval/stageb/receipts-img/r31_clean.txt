@@ -1,0 +1,17 @@
+MORNINGSIDE DINER
+2871 BroadwaY, New York NY
+(212） 555-0172
+Server: T Table 14 Guests 3
+2 2 Eggs Any Style 23.90
+1 Pancake Stack 12.50
+3 Coffee 9.75
+1 OJ Large 5.50
+Subtotal 51.65
+Sales Tax 4.58
+Total 56.23
+VISA XXXXXXXXXXXX6614
+AUTH 05519C
+Tip 9.00
+TOTAL 65.23
+12/05/2026 10:22 AM
+CUSTOMER COPY

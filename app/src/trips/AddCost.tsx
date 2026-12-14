@@ -1,5 +1,8 @@
 import { useRef, useState } from 'react';
-import { LIMITS } from '@pocket/shared';
+import { LIMITS, cleanDraft } from '@pocket/shared';
+
+// The Worker gives up on the model after 20 seconds; the page waits a little longer than that.
+const AI_TIMEOUT = 25000;
 import { useI18n } from '../i18n';
 import { call, type DraftResponse } from '../lib/api';
 import { getMe } from '../lib/store';
@@ -55,9 +58,9 @@ export function AddCost({ st }: { st: TripState }) {
     setBusy(true);
     setErr(null);
     try {
-      const r = await call<DraftResponse>('/api/ai/parse-expense', { method: 'POST', key: st.key, body: { trip_id: d.trip.id, sentence: sentence.trim(), me, today: todayLocal(), lang } });
+      const r = await call<DraftResponse>('/api/ai/parse-expense', { method: 'POST', key: st.key, body: { trip_id: d.trip.id, sentence: sentence.trim(), me, today: todayLocal(), lang }, signal: AbortSignal.timeout(AI_TIMEOUT) });
       setSource('sentence');
-      setDraft(r.draft);
+      setDraft(cleanDraft(r.draft, d.members.map((m) => m.id), todayLocal()));
     } catch (x) {
       setErr(errorText(x, t));
     } finally {
@@ -78,9 +81,9 @@ export function AddCost({ st }: { st: TripState }) {
       }
       setOcr({ stage: 'done', text });
       setBusy(true);
-      const r = await call<DraftResponse>('/api/ai/parse-receipt', { method: 'POST', key: st.key, body: { trip_id: d.trip.id, text: text.slice(0, LIMITS.ocrText), me, today: todayLocal(), lang } });
+      const r = await call<DraftResponse>('/api/ai/parse-receipt', { method: 'POST', key: st.key, body: { trip_id: d.trip.id, text: text.slice(0, LIMITS.ocrText), me, today: todayLocal(), lang }, signal: AbortSignal.timeout(AI_TIMEOUT) });
       setSource('receipt');
-      setDraft(r.draft);
+      setDraft(cleanDraft(r.draft, d.members.map((m) => m.id), todayLocal()));
     } catch (x) {
       setErr(errorText(x, t));
     } finally {

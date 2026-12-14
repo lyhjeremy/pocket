@@ -78,7 +78,7 @@ export async function runCloudflare(env: Env, model: string, system: string, use
   if (usesJsonMode(model)) input.response_format = { type: 'json_object' };
   // Hybrid thinking models: thinking off, so no reasoning tokens are billed.
   if (isQwen3 || /glm-4|gemma-4/.test(model)) input.chat_template_kwargs = { enable_thinking: false };
-  const out = (await env.AI.run(model as Parameters<Ai['run']>[0], input as never)) as Record<string, unknown>;
+  const out = (await withTimeout(env.AI.run(model as Parameters<Ai['run']>[0], input as never), timeoutFor(maxTokens))) as Record<string, unknown>;
   let text = '';
   if (typeof out.response === 'string') text = out.response;
   else if (out.response && typeof out.response === 'object') text = JSON.stringify(out.response);
@@ -93,6 +93,7 @@ export async function runCloudflare(env: Env, model: string, system: string, use
 export async function runGemini(env: Env, system: string, user: string, maxTokens: number): Promise<{ text: string; inTok: number; outTok: number }> {
   if (!env.GEMINI_API_KEY) throw new Error('no_gemini_key');
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${env.GEMINI_MODEL}:generateContent`, {
+    signal: AbortSignal.timeout(timeoutFor(maxTokens)),
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
     body: JSON.stringify({
@@ -156,6 +157,16 @@ export interface RunOpts<T> {
 }
 
 /** Runs a task through its provider order: Cloudflare slot, then Gemini (T1 and T2 only). Throws 503 codes when both are unavailable. */
+/** How long one model call may take: 20 seconds, or 50 ms per allowed output token if longer (a batch of merchant names needs more). A slower answer counts as a failure. */
+function timeoutFor(maxTokens: number): number {
+  return Math.max(20000, maxTokens * 50);
+}
+
+function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  return Promise.race([p, new Promise<never>((_, reject) => (timer = setTimeout(() => reject(new Error('AI call timed out')), ms)))]).finally(() => clearTimeout(timer));
+}
+
 export async function runTask<T>(env: Env, o: RunOpts<T>): Promise<AiResult & { data: T }> {
   const t0 = Date.now();
   if (env.AI_MODE === 'mock') {
@@ -172,6 +183,7 @@ export async function runTask<T>(env: Env, o: RunOpts<T>): Promise<AiResult & { 
       await record(env, o.task, r.neurons, 'call');
       return { data: r.data, provider: 'cloudflare', model, in_tokens: r.inTok, out_tokens: r.outTok, neurons: r.neurons, ms: Date.now() - t0, raw: r.raw };
     } catch (e) {
+      console.log(JSON.stringify({ ai_error: o.task, model, message: String((e as Error)?.message ?? e).slice(0, 300) }));
       await record(env, o.task, (e as { neurons?: number }).neurons ?? 0, 'error');
       if (!geminiOk) throw new HttpError(503, 'ai_unavailable', 'The AI could not answer.');
     }

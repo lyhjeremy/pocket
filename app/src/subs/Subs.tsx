@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
-import { parseCsv, decodeBytes, mergeRows, findSubscriptions, compileDirectory, titleCaseKey, isPersonTransfer, minorToDecimal, type StatementRow, type ServiceEntry, type Subscription, type Flag, type ParseResult, type Mapping } from '@pocket/shared';
+import { parseCsv, decodeBytes, detectDelimiter, maskKeyForAi, mergeRows, findSubscriptions, compileDirectory, titleCaseKey, isPersonTransfer, minorToDecimal, type StatementRow, type ServiceEntry, type Subscription, type Flag, type ParseResult, type Mapping } from '@pocket/shared';
 import servicesJson from '../../../data/services.json';
 import { useI18n, type T } from '../i18n';
 import { call } from '../lib/api';
@@ -10,13 +10,33 @@ import { PageHead, Notice, Busy, errorText } from '../ui/bits';
 const SERVICES = servicesJson as ServiceEntry[];
 const lookup = compileDirectory(SERVICES);
 const byId = new Map(SERVICES.map((s) => [s.id, s]));
-const HIDE = 'pocket.subs.hidden';
+// Categories the naming model can return that are bills rather than subscriptions.
+const BILL_CATEGORIES = new Set(['phone', 'internet', 'utilities', 'insurance', 'home']);
 const MAX_FILES = 24;
 const MAX_BYTES = 5 * 1024 * 1024;
 
 interface Named {
   name: string | null;
+  category: string;
   confidence: 'high' | 'medium' | 'low';
+}
+
+/** True when the bytes look like a text file and not a spreadsheet, image or other binary. */
+function looksLikeText(bytes: Uint8Array, text: string): boolean {
+  const head = bytes.subarray(0, 4096);
+  if (head[0] === 0x50 && head[1] === 0x4b) return false; // zip, so xlsx or numbers
+  if (head[0] === 0xd0 && head[1] === 0xcf) return false; // old xls
+  const utf16 = (head[0] === 0xff && head[1] === 0xfe) || (head[0] === 0xfe && head[1] === 0xff);
+  if (!utf16 && head.includes(0)) return false;
+  const sample = text.slice(0, 4096);
+  const bad = (sample.match(/\uFFFD/g) ?? []).length;
+  return sample.trim().length > 0 && bad < sample.length * 0.02;
+}
+
+/** Spreadsheet apps run cells that start with these characters as formulas. */
+function csvCell(v: string): string {
+  const safe = /^[=+@\t\r]/.test(v) || (/^-/.test(v) && !/^-\d/.test(v)) ? `'${v}` : v;
+  return /[",\n\r]/.test(safe) ? `"${safe.replace(/"/g, '""')}"` : safe;
 }
 
 interface Pending {
@@ -34,27 +54,47 @@ export default function Subs() {
   const [names, setNames] = useState<Map<string, Named>>(new Map());
   const [naming, setNaming] = useState(false);
   const [nameErr, setNameErr] = useState<string | null>(null);
-  const [hidden, setHidden] = useState<Set<string>>(() => new Set(JSON.parse(localStorage.getItem(HIDE) ?? '[]')));
+  // Hidden rows last for this visit only, like the statements themselves.
+  const [hidden, setHidden] = useState<Set<string>>(() => {
+    try {
+      localStorage.removeItem('pocket.subs.hidden');
+    } catch {
+      /* storage blocked */
+    }
+    return new Set();
+  });
   const [over, setOver] = useState(false);
   const input = useRef<HTMLInputElement>(null);
 
   const rows = useMemo(() => mergeRows(files.map((f) => f.rows)), [files]);
+  const billKeys = useMemo(() => new Set([...names].filter(([, n]) => BILL_CATEGORIES.has(n.category)).map(([k]) => k)), [names]);
   const result = useMemo(() => {
     if (!rows.length) return null;
     const dates = rows.map((r) => r.date).sort();
-    return { ...findSubscriptions(rows, { lookup, dataStart: dates[0], dataEnd: dates[dates.length - 1] }), start: dates[0], end: dates[dates.length - 1] };
-  }, [rows]);
+    return { ...findSubscriptions(rows, { lookup, dataStart: dates[0], dataEnd: dates[dates.length - 1], billKeys }), start: dates[0], end: dates[dates.length - 1] };
+  }, [rows, billKeys]);
 
   const nameUnknown = async (subs: Subscription[]) => {
     const keys = [...new Set(subs.filter((s) => !s.service_id && !isPersonTransfer(s.key)).map((s) => s.key))].filter((k) => !names.has(k)).slice(0, 100);
     if (!keys.length) return;
     setNaming(true);
     setNameErr(null);
+    // Dates, amounts and long numbers are taken out here, before anything leaves the device.
+    const masked = keys.map(maskKeyForAi);
+    const send = [...new Set(masked.filter(Boolean))];
+    if (!send.length) {
+      setNaming(false);
+      return;
+    }
     try {
-      const r = await call<{ results: { key: string; name: string | null; confidence: Named['confidence'] }[] }>('/api/ai/name-merchants', { method: 'POST', body: { keys } });
+      const r = await call<{ results: { key: string; name: string | null; category: string; confidence: Named['confidence'] }[] }>('/api/ai/name-merchants', { method: 'POST', body: { keys: send } });
+      const byMasked = new Map(r.results.map((x) => [x.key, x]));
       setNames((prev) => {
         const n = new Map(prev);
-        for (const x of r.results) n.set(x.key, { name: x.name, confidence: x.confidence });
+        keys.forEach((k, i) => {
+          const x = byMasked.get(masked[i]);
+          if (x) n.set(k, { name: x.name, category: x.category, confidence: x.confidence });
+        });
         return n;
       });
     } catch (e) {
@@ -95,9 +135,16 @@ export default function Subs() {
         }
         continue;
       }
-      const text = decodeBytes(new Uint8Array(buf));
-      const res = parseCsv(text, { usLayout: true });
+      const bytes = new Uint8Array(buf);
+      const text = decodeBytes(bytes);
+      if (!f.size || !looksLikeText(bytes, text)) {
+        errs.push(t('subs.not_text', { file: f.name }));
+        continue;
+      }
+      // Semicolon files come from banks that write dates day first and decimals with a comma, so ask rather than assume US dates.
+      const res = parseCsv(text, { usLayout: detectDelimiter(text) !== ';' });
       if (res.needsMapping) needs.push({ file: f.name, text, res });
+      else if (!res.rows.length) errs.push(t('subs.no_rows', { file: f.name }));
       else got.push({ name: f.name, rows: res.rows.map((r) => ({ ...r, file: f.name })), unread: res.unread });
     }
     setErrors(errs);
@@ -120,6 +167,11 @@ export default function Subs() {
 
   const applyMapping = (p: Pending, m: Mapping) => {
     const res = parseCsv(p.text, { mapping: m });
+    if (!res.rows.length) {
+      setErrors([t('subs.no_rows', { file: p.file })]);
+      return;
+    }
+    setErrors([]);
     setPending((x) => x.filter((y) => y !== p));
     const next = [...files, { name: p.file, rows: res.rows.map((r) => ({ ...r, file: p.file })), unread: res.unread }];
     setFiles(next);
@@ -128,12 +180,11 @@ export default function Subs() {
     nameUnknown(findSubscriptions(all, { lookup, dataStart: dates[0], dataEnd: dates[dates.length - 1] }).subscriptions);
   };
 
-  const hide = (g: string, on: boolean) => {
+  const hide = (id: string, on: boolean) => {
     const n = new Set(hidden);
-    if (on) n.add(g);
-    else n.delete(g);
+    if (on) n.add(id);
+    else n.delete(id);
     setHidden(n);
-    localStorage.setItem(HIDE, JSON.stringify([...n]));
   };
 
   const displayName = (s: Subscription): { name: string; guess: boolean } => {
@@ -149,10 +200,11 @@ export default function Subs() {
     setPending([]);
     setErrors([]);
     setNames(new Map());
+    setHidden(new Set());
   };
 
   const subs = result?.subscriptions ?? [];
-  const visible = subs.filter((s) => !hidden.has(s.group));
+  const visible = subs.filter((s) => !hidden.has(s.id));
   const activeSubs = visible.filter((s) => s.kind === 'subscription' && s.active);
   const bills = visible.filter((s) => s.kind === 'bill' && s.active);
   const cancelled = visible.filter((s) => !s.active);
@@ -165,8 +217,7 @@ export default function Subs() {
   const exportCsv = () => {
     const head = ['service', 'cadence', 'latest_amount', 'monthly', 'yearly', 'first_charge', 'last_charge', 'flags'];
     const lines = visible.map((s) => [displayName(s).name, s.cadence, minorToDecimal(s.latest_minor, 'USD'), minorToDecimal(s.monthly_minor, 'USD'), minorToDecimal(s.yearly_minor, 'USD'), s.first_date, s.last_date, s.flags.map((f) => f.kind).join(' ')]);
-    const esc = (v: string) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
-    const csv = '﻿' + [head, ...lines].map((r) => r.map((v) => esc(String(v))).join(',')).join('\r\n');
+    const csv = '\uFEFF' + [head, ...lines].map((r) => r.map((v) => csvCell(String(v))).join(',')).join('\r\n');
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
     a.download = 'subscriptions.csv';
@@ -201,7 +252,7 @@ export default function Subs() {
 
       {result && (
         <div className="stack-lg" style={{ marginTop: 'var(--space-lg)' }}>
-          <section className="sheet sheet--pear" aria-label={t('subs.found', { n: activeSubs.length })}>
+          <section className="sheet sheet--pear" aria-label={t('subs.totals')}>
             <div className="row" style={{ gap: 'var(--space-xl)', alignItems: 'flex-end' }}>
               <div>
                 <div className="figure-big">{money(monthly, 'USD', lang)}</div>
@@ -229,14 +280,14 @@ export default function Subs() {
           {activeSubs.length > 0 && <SubList title={t('subs.found', { n: activeSubs.length })} list={activeSubs} displayName={displayName} hide={hide} />}
           {bills.length > 0 && <SubList title={t('subs.bills')} help={t('subs.bills_help')} list={bills} displayName={displayName} hide={hide} />}
           {cancelled.length > 0 && <SubList title={t('subs.cancelled')} list={cancelled} displayName={displayName} hide={hide} />}
-          {hidden.size > 0 && subs.some((s) => hidden.has(s.group)) && (
+          {hidden.size > 0 && subs.some((s) => hidden.has(s.id)) && (
             <section className="sheet sheet--flat stack">
-              <h2>{t('subs.hidden', { n: subs.filter((s) => hidden.has(s.group)).length })}</h2>
+              <h2>{t('subs.hidden', { n: subs.filter((s) => hidden.has(s.id)).length })}</h2>
               <ul className="list">
-                {subs.filter((s) => hidden.has(s.group)).map((s) => (
+                {subs.filter((s) => hidden.has(s.id)).map((s) => (
                   <li key={s.id} className="item">
                     <span className="grow">{displayName(s).name}</span>
-                    <button className="linkbtn" onClick={() => hide(s.group, false)}>{t('deleted.restore')}</button>
+                    <button className="linkbtn" onClick={() => hide(s.id, false)}>{t('deleted.restore')}</button>
                   </li>
                 ))}
               </ul>
@@ -249,7 +300,7 @@ export default function Subs() {
             <button className="linkbtn" onClick={() => input.current?.click()}>{t('subs.drop')}</button>
           </div>
           <p className="help">
-            {t(unknownSent ? 'subs.footer' : 'subs.footer_none', { n: rows.length, files: files.length === 1 ? t('subs.files_one') : t('subs.files_other', { n: files.length }), start: dateLong(result.start, lang), end: dateLong(result.end, lang), k: unknownSent })}
+            {t(unknownSent ? 'subs.footer' : 'subs.footer_none', { n: rows.length, tx: t('subs.tx', { n: rows.length }), files: files.length === 1 ? t('subs.files_one') : t('subs.files_other', { n: files.length }), start: dateLong(result.start, lang), end: dateLong(result.end, lang), k: unknownSent, svc: t('subs.svc', { n: unknownSent }) })}
           </p>
           {unread > 0 && (
             <details>
@@ -320,6 +371,9 @@ function SubList({ title, help, list, displayName, hide }: { title: string; help
                     {steps ? (
                       <>
                         <ol className="steps">{steps.map((x, i) => <li key={i}>{x}</li>)}</ol>
+                        {svc!.cancel_url && /^https:\/\//.test(svc!.cancel_url) && (
+                          <p><a href={svc!.cancel_url} target="_blank" rel="noopener noreferrer">{t('subs.cancel_open', { host: new URL(svc!.cancel_url).host })}</a></p>
+                        )}
                         <p className="help">{t('subs.cancel_source', { host: new URL(svc!.source_url).host })}</p>
                       </>
                     ) : (
@@ -328,7 +382,7 @@ function SubList({ title, help, list, displayName, hide }: { title: string; help
                   </div>
                 )}
                 <div>
-                  <button className="linkbtn" onClick={() => hide(s.group, true)}>{t('subs.not_sub')}</button>
+                  <button className="linkbtn" onClick={() => hide(s.id, true)}>{t('subs.not_sub')}</button>
                 </div>
               </div>
             </details>
@@ -346,7 +400,7 @@ function flagText(f: Flag, t: T, lang: Parameters<typeof money>[2]): string {
     case 'price_rise':
       return t('flag.price_rise', { from: m(f.from_minor), to: m(f.to_minor), month: f.date ? monthYear(f.date, lang) : '' });
     case 'trial':
-      return t('flag.trial', { from: m(f.from_minor ?? 0), to: m(f.to_minor), date: d(f.date) });
+      return f.from_minor ? t('flag.trial', { from: m(f.from_minor), to: m(f.to_minor), date: d(f.date) }) : t('flag.trial_free', { to: m(f.to_minor), date: d(f.date) });
     case 'cancelled':
       return t('flag.cancelled', { date: d(f.date) });
     case 'renews_soon':
@@ -363,6 +417,9 @@ function MapFile({ p, onApply, t }: { p: Pending; onApply: (m: Mapping) => void;
   const [date, setDate] = useState(0);
   const [desc, setDesc] = useState(Math.min(1, header.length - 1));
   const [amt, setAmt] = useState(Math.min(2, header.length - 1));
+  const [split, setSplit] = useState(false);
+  const [debit, setDebit] = useState(Math.min(2, header.length - 1));
+  const [credit, setCredit] = useState(Math.min(3, header.length - 1));
   const [order, setOrder] = useState<Mapping['dateOrder']>('MDY');
   const [neg, setNeg] = useState(true);
   const sel = (id: string, label: string, v: number, set: (n: number) => void) => (
@@ -386,8 +443,17 @@ function MapFile({ p, onApply, t }: { p: Pending; onApply: (m: Mapping) => void;
       <div className="grid-2">
         {sel(`md-${p.file}`, t('subs.map_date'), date, setDate)}
         {sel(`mdesc-${p.file}`, t('subs.map_desc'), desc, setDesc)}
-        {sel(`mamt-${p.file}`, t('subs.map_amount'), amt, setAmt)}
+        {!split && sel(`mamt-${p.file}`, t('subs.map_amount'), amt, setAmt)}
+        {split && sel(`mdeb-${p.file}`, t('subs.map_debit'), debit, setDebit)}
+        {split && sel(`mcred-${p.file}`, t('subs.map_credit'), credit, setCredit)}
       </div>
+      <fieldset className="field" style={{ border: 0, padding: 0, margin: 0 }}>
+        <legend className="label">{t('subs.map_columns')}</legend>
+        <div className="pills">
+          <button type="button" className="pill" aria-pressed={!split} onClick={() => setSplit(false)}>{t('subs.map_one_col')}</button>
+          <button type="button" className="pill" aria-pressed={split} onClick={() => setSplit(true)}>{t('subs.map_two_cols')}</button>
+        </div>
+      </fieldset>
       <fieldset className="field" style={{ border: 0, padding: 0, margin: 0 }}>
         <legend className="label">{t('subs.map_order')}</legend>
         <div className="pills">
@@ -395,14 +461,14 @@ function MapFile({ p, onApply, t }: { p: Pending; onApply: (m: Mapping) => void;
           <button type="button" className="pill" aria-pressed={order === 'DMY'} onClick={() => setOrder('DMY')}>{t('subs.map_dmy')}</button>
         </div>
       </fieldset>
-      <fieldset className="field" style={{ border: 0, padding: 0, margin: 0 }}>
+      {!split && <fieldset className="field" style={{ border: 0, padding: 0, margin: 0 }}>
         <legend className="label">{t('subs.map_sign')}</legend>
         <div className="pills">
           <button type="button" className="pill" aria-pressed={neg} onClick={() => setNeg(true)}>{t('subs.map_neg')}</button>
           <button type="button" className="pill" aria-pressed={!neg} onClick={() => setNeg(false)}>{t('subs.map_pos')}</button>
         </div>
-      </fieldset>
-      <button className="btn btn--primary" onClick={() => onApply({ date, description: desc, amount: amt, dateOrder: order, chargesNegative: neg })}>{t('subs.map_go')}</button>
+      </fieldset>}
+      <button className="btn btn--primary" onClick={() => onApply(split ? { date, description: desc, debit, credit, dateOrder: order, chargesNegative: true } : { date, description: desc, amount: amt, dateOrder: order, chargesNegative: neg })}>{t('subs.map_go')}</button>
     </section>
   );
 }

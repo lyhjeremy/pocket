@@ -33,6 +33,9 @@ export interface ParseResult {
 
 /** Decodes bytes as UTF-8 (BOM allowed), falling back to Windows-1252 when UTF-8 is not valid. */
 export function decodeBytes(bytes: Uint8Array): string {
+  // UTF-16 with a byte order mark (Excel's "Unicode text").
+  if (bytes[0] === 0xff && bytes[1] === 0xfe) return new TextDecoder('utf-16le').decode(bytes.subarray(2));
+  if (bytes[0] === 0xfe && bytes[1] === 0xff) return new TextDecoder('utf-16be').decode(bytes.subarray(2));
   try {
     return new TextDecoder('utf-8', { fatal: true, ignoreBOM: false }).decode(bytes).replace(/^﻿/, '');
   } catch {
@@ -40,8 +43,26 @@ export function decodeBytes(bytes: Uint8Array): string {
   }
 }
 
+/** Splits text into records on line breaks that are not inside a quoted field. */
+export function splitRecords(text: string): string[] {
+  const out: string[] = [];
+  let cur = '';
+  let q = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (ch === '"') q = !q;
+    if (!q && (ch === '\n' || ch === '\r')) {
+      if (ch === '\r' && text[i + 1] === '\n') i++;
+      out.push(cur);
+      cur = '';
+    } else cur += ch;
+  }
+  out.push(cur);
+  return out;
+}
+
 export function detectDelimiter(text: string): string {
-  const lines = text.split(/\r?\n/).slice(0, 20);
+  const lines = splitRecords(text).slice(0, 20);
   let best = ',';
   let bestScore = -1;
   for (const d of [',', ';', '\t']) {
@@ -97,7 +118,7 @@ export function parseDate(s: string, order: Mapping['dateOrder']): string | null
     m = MONTHS[r[1].toLowerCase()];
     d = Number(r[2]);
     y = Number(r[3]);
-  } else if ((r = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2,4})$/.exec(t))) {
+  } else if ((r = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2,4})(?:[ T]\d{1,2}:\d{2}(?::\d{2})?(?: ?[AP]M)?)?$/i.exec(t))) {
     const a = Number(r[1]);
     const b = Number(r[2]);
     y = Number(r[3]);
@@ -122,7 +143,7 @@ export function parseAmount(s: string): number | null {
     neg = true;
     t = t.slice(0, -1);
   }
-  if (/\bCR$/i.test(t)) t = t.replace(/\s*CR$/i, '');
+  t = t.replace(/\s*\b(?:CR|DR)\.?$/i, '');
   t = t.replace(/[$€£¥\s]|USD|HKD|CNY|RMB|元/g, '');
   if (t.startsWith('-')) {
     neg = !neg;
@@ -131,7 +152,7 @@ export function parseAmount(s: string): number | null {
   if (t.startsWith('+')) t = t.slice(1);
   // "1.234,56" European style.
   if (/^\d{1,3}(\.\d{3})*,\d{2}$/.test(t)) t = t.replace(/\./g, '').replace(',', '.');
-  else if (/^\d+,\d{2}$/.test(t)) t = t.replace(',', '.');
+  else if (/^\d+,\d{1,2}$/.test(t)) t = t.replace(',', '.');
   t = t.replace(/,/g, '');
   if (!/^\d+(\.\d{1,2})?$/.test(t)) return null;
   const [w, f = ''] = t.split('.');
@@ -144,7 +165,7 @@ function detectDateOrder(values: string[]): { order: Mapping['dateOrder']; ambig
   let firstOver12 = false;
   let secondOver12 = false;
   for (const v of values) {
-    const r = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2,4})$/.exec(v.trim());
+    const r = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{2,4})(?:[ T]\d{1,2}:\d{2}(?::\d{2})?(?: ?[AP]M)?)?$/i.exec(v.trim());
     if (!r) continue;
     slash++;
     if (Number(r[1]) > 12) firstOver12 = true;
@@ -166,7 +187,7 @@ export interface CsvOptions {
 
 export function parseCsv(text: string, opts: CsvOptions = {}): ParseResult {
   const d = detectDelimiter(text);
-  const lines = text.split(/\r?\n/).filter((l) => l.trim().length > 0);
+  const lines = splitRecords(text).filter((l) => l.trim().length > 0);
   const table = lines.map((l) => splitLine(l, d));
   let headerIdx = -1;
   for (let i = 0; i < Math.min(15, table.length); i++) {
@@ -232,11 +253,13 @@ export function parseCsv(text: string, opts: CsvOptions = {}): ParseResult {
   const unread: string[] = [];
   for (const r of body) {
     const date = parseDate(r[mapping.date] ?? '', dateOrder);
-    const description = (r[mapping.description] ?? '').trim();
+    const description = (r[mapping.description] ?? '').replace(/[\r\n]+/g, ' ').trim();
     let amount: number | null = null;
     if ((mapping.amount ?? -1) >= 0) {
-      const a = parseAmount(r[mapping.amount!] ?? '');
-      if (a !== null) amount = chargesNegative ? a : -a;
+      const cell = r[mapping.amount!] ?? '';
+      const a = parseAmount(cell);
+      // "CR" marks a credit and "DR" a charge, whatever sign the file uses.
+      if (a !== null) amount = /\bCR\.?\s*$/i.test(cell) ? Math.abs(a) : /\bDR\.?\s*$/i.test(cell) ? -Math.abs(a) : chargesNegative ? a : -a;
     } else {
       const deb = parseAmount(r[mapping.debit!] ?? '');
       const cre = (mapping.credit ?? -1) >= 0 ? parseAmount(r[mapping.credit!] ?? '') : null;
@@ -245,7 +268,7 @@ export function parseCsv(text: string, opts: CsvOptions = {}): ParseResult {
       else if (deb === 0 || cre === 0) amount = 0;
     }
     if (!date || !description || amount === null) {
-      unread.push(r.join(d === '\t' ? '  ' : d));
+      unread.push(r.join(d === '\t' ? '  ' : d).replace(/[\r\n]+/g, ' '));
       continue;
     }
     rows.push({ date, description, amount_minor: amount });

@@ -4,6 +4,13 @@ import { useI18n } from '../i18n';
 import { ApiError } from '../lib/api';
 
 export function PageHead({ title, intro, back, children }: { title: string; intro?: string; back?: { href: string; label: string }; children?: ReactNode }) {
+  // Each screen names itself in the tab title.
+  useEffect(() => {
+    document.title = `${title} · Pocket`;
+    return () => {
+      document.title = 'Pocket';
+    };
+  }, [title]);
   return (
     <div className="page-head">
       {back && (
@@ -29,15 +36,19 @@ export function Busy({ busy, children, ...rest }: { busy: boolean; children: Rea
 }
 
 export function errorText(e: unknown, t: ReturnType<typeof useI18n>['t']): string {
+  const lang = document.documentElement.lang || 'en';
   if (e instanceof ApiError) {
     if (e.code === 'offline') return t('common.offline');
     if (e.code === 'budget_used') return t('common.budget', { time: resetTime() });
-    if (e.code === 'ai_unavailable') return t('common.ai_down');
+    if (e.code === 'ai_unavailable' || e.code === 'timeout') return t('common.ai_down');
     if (e.status === 429) return t('common.rate_limited');
-    if (e.status === 404) return t('trips.not_found');
-    return t('common.error', { detail: e.message || e.code });
+    if (e.status === 404 || e.status === 401) return t('trips.not_found');
+    if (e.status === 409) return t('common.conflict');
+    if (e.status === 403) return t('common.view_only');
+    // Server messages are written in English, so other languages get the plain message only.
+    return t('common.error', { detail: lang === 'en' ? e.message || e.code : '' }).trim();
   }
-  return t('common.error', { detail: (e as Error)?.message ?? '' });
+  return t('common.error', { detail: lang === 'en' ? ((e as Error)?.message ?? '') : '' }).trim();
 }
 
 function resetTime(): string {
@@ -88,10 +99,10 @@ export function Toast({ text, onDone }: { text: string | null; onDone: () => voi
     const h = setTimeout(onDone, 2200);
     return () => clearTimeout(h);
   }, [text, onDone]);
-  if (!text) return null;
+  // The live region is always on the page, so screen readers announce the text when it arrives.
   return (
-    <div className="toast" role="status">
-      {text}
+    <div role="status" aria-live="polite" className="toast-region">
+      {text && <div className="toast">{text}</div>}
     </div>
   );
 }

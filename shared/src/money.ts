@@ -11,7 +11,9 @@ export function parseRate(rate: string): bigint {
   const [whole, frac = ''] = s.split('.');
   if (frac.length > RATE_DECIMALS) {
     // Rates are stored with at most 12 significant digits; extra decimals are rounded half-even.
-    return roundDiv(BigInt(whole + frac), 10n ** BigInt(frac.length - RATE_DECIMALS));
+    const r = roundDiv(BigInt(whole + frac), 10n ** BigInt(frac.length - RATE_DECIMALS));
+    if (r <= 0n) throw new Error('Rate must be positive');
+    return r;
   }
   const scaled = BigInt(whole) * RATE_SCALE + BigInt(frac.padEnd(RATE_DECIMALS, '0'));
   if (scaled <= 0n) throw new Error('Rate must be positive');
@@ -122,16 +124,10 @@ export function computeShares(input: SplitInput): SplitResult {
     if (!Number.isSafeInteger(s.amount_minor) || (s.amount_minor ?? -1) < 0) throw new Error('Exact amounts must be whole minor units, 0 or more');
   }
   if (sum !== amount_minor) throw new Error(`Exact amounts add up to ${sum}, not ${amount_minor}`);
-  const shares = split.map((s) => ({ member_id: s.member_id, settle_minor: convertMinor(s.amount_minor!, currency, settle_currency, rate) }));
-  let diff = settle_minor - shares.reduce((t, s) => t + s.settle_minor, 0);
-  if (diff !== 0) {
-    // Leftover from conversion goes to the largest share, ties by member order.
-    let k = 0;
-    for (let i = 1; i < shares.length; i++) if (shares[i].settle_minor > shares[k].settle_minor) k = i;
-    shares[k].settle_minor += diff;
-    diff = 0;
-  }
-  return { settle_minor, shares_minor: shares };
+  // The converted total is shared in proportion to the exact amounts, by largest remainder, so no share is ever negative.
+  const paying = split.filter((s) => (s.amount_minor ?? 0) > 0);
+  const got = new Map(allocate(settle_minor, paying.map((s) => ({ member_id: s.member_id, weight: s.amount_minor! }))).map((x) => [x.member_id, x.settle_minor]));
+  return { settle_minor, shares_minor: split.map((s) => ({ member_id: s.member_id, settle_minor: got.get(s.member_id) ?? 0 })) };
 }
 
 /** Formats minor units as a plain decimal string in major units ("1234.50"). */

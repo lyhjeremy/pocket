@@ -32,7 +32,9 @@ export function useTrip(id: string) {
         setError(null);
         rememberTrip({ id, key: kk.key, kind: d.role, name: d.trip.name });
       } catch (e) {
-        if (!quiet) setError(e);
+        // A background check that finds the trip gone or the link changed says so; other background errors wait for the next try.
+        const st = (e as { status?: number })?.status;
+        if (!quiet || st === 401 || st === 404) setError(e);
       } finally {
         setLoading(false);
       }
@@ -44,9 +46,13 @@ export function useTrip(id: string) {
     load();
     const onFocus = () => document.visibilityState === 'visible' && load(true);
     document.addEventListener('visibilitychange', onFocus);
+    // A desktop window switch fires focus but not visibilitychange.
+    const onWindowFocus = () => load(true);
+    window.addEventListener('focus', onWindowFocus);
     const iv = setInterval(() => document.visibilityState === 'visible' && load(true), 30000);
     return () => {
       document.removeEventListener('visibilitychange', onFocus);
+      window.removeEventListener('focus', onWindowFocus);
       clearInterval(iv);
     };
   }, [load]);

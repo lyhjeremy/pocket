@@ -67,7 +67,7 @@ export function App() {
 
   return (
     <>
-      <a className="visually-hidden" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>Skip to content</a>
+      <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>{t('common.skip')}</a>
       <header className="bar">
         <div className="bar-sheet">
           <div className="bar-inner">
@@ -90,6 +90,7 @@ export function App() {
       <footer className="foot">
         <span>{t('footer.line')}</span>
         <a href="#/about">{t('common.about')}</a>
+        <a href={`${import.meta.env.BASE_URL}overview/`}>{t('footer.writeup')}</a>
         <a href="#/privacy">{t('common.privacy')}</a>
         <a href="#/terms">{t('common.terms')}</a>
       </footer>

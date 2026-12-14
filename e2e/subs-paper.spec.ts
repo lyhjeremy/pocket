@@ -49,7 +49,7 @@ test.describe('paperwork', () => {
     await page.goto('#/paper');
     await page.getByLabel('Paste the text').fill('ACME CARD SERVICES\nCard 4111 1111 1111 1111\nPlease pay $45.10 by 01/05/2027.');
     await page.getByRole('button', { name: 'Done' }).click();
-    await expect(page.getByText(/1 numbers will be hidden before sending: card/)).toBeVisible();
+    await expect(page.getByText(/1 number will be hidden before sending: card/)).toBeVisible();
     await page.getByRole('button', { name: 'Explain it' }).click();
     await expect(page.getByText('Test answer: a document Pocket read in test mode.')).toBeVisible();
     await expect(page.getByText('$45.10', { exact: true })).toBeVisible();

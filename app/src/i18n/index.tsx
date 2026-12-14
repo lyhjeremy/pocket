@@ -39,7 +39,11 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   }, [lang]);
   const value = useMemo(() => {
     const m = MESSAGES[lang] as Record<string, string>;
-    const t: T = (key, vars) => fill(m[key] ?? (en as Record<string, string>)[key] ?? key, vars);
+    // English has a separate "_one" message where the count is 1 ("1 file", not "1 files"); Chinese does not need one.
+    const t: T = (key, vars) => {
+      const one = vars?.n === 1 || vars?.days === 1 ? m[`${key}_one`] : undefined;
+      return fill(one ?? m[key] ?? (en as Record<string, string>)[key] ?? key, vars);
+    };
     return { lang, t, setLang: (l: Lang) => { saveLang(l); setLangState(l); } };
   }, [lang]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

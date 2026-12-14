@@ -118,7 +118,8 @@ async function route(req: Request, env: Env, url: URL): Promise<Response> {
   if (p === '/api/rates' && m === 'GET') {
     const date = url.searchParams.get('date') ?? todayUtc();
     const base = (url.searchParams.get('base') ?? '').toUpperCase();
-    return json(await getRates(env, date, base), 200, { 'cache-control': 'public, max-age=3600' });
+    const v = await visitorHash(req, env);
+    return json(await getRates(env, date, base, () => windowLimit(env, `v:rates:${v}`, hourKey(), 30)), 200, { 'cache-control': 'public, max-age=3600' });
   }
 
   if (p === '/api/trips' && m === 'POST') {

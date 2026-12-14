@@ -1,0 +1,7971 @@
+{
+ "model": "@cf/google/gemma-4-26b-a4b-it",
+ "date": "2026-12-14",
+ "prompt_note": "prompts as in shared/src/prompts.ts at this commit",
+ "t1": [
+  {
+   "id": 1,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 4800,
+    "currency": "JPY",
+    "split": "amy:1200,ben:1200,chloe:1200,jamie:1200"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 4800,
+    "currency": "JPY",
+    "split": "amy:1200,ben:1200,chloe:1200,jamie:1200"
+   },
+   "unsure": [],
+   "text": "I paid 4,800 yen for the sushi lunch, split between all four of us"
+  },
+  {
+   "id": 3,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 6000,
+    "currency": "JPY",
+    "split": "amy:1500,ben:1500,chloe:1500,jamie:1500"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 6000,
+    "currency": "JPY",
+    "split": "amy:1500,ben:1500,chloe:1500,jamie:1500"
+   },
+   "unsure": [],
+   "text": "ben bought 4 day passes at 1500 each, one for each of us"
+  },
+  {
+   "id": 5,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 9300,
+    "currency": "JPY",
+    "split": "amy:2600,chloe:2600,jamie:4100"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 9300,
+    "currency": "JPY",
+    "split": "amy:2600,chloe:2600,jamie:4100"
+   },
+   "unsure": [],
+   "text": "I paid 9,300 yen at Don Quijote: 4,100 was mine, 2,600 Amy's and 2,600 Chloe's"
+  },
+  {
+   "id": 7,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 3200,
+    "currency": "JPY",
+    "split": "amy:800,ben:800,chloe:800,jamie:800"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 3200,
+    "currency": "JPY",
+    "split": "amy:800,ben:800,chloe:800,jamie:800"
+   },
+   "unsure": [],
+   "text": "uh Ben paid three thousand two hundred yen for the taxi to the hotel everyone was in it"
+  },
+  {
+   "id": 9,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 86000,
+    "currency": "HKD",
+    "split": "amy:21500,ben:21500,chloe:21500,jamie:21500"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 86000,
+    "currency": "HKD",
+    "split": "amy:21500,ben:21500,chloe:21500,jamie:21500"
+   },
+   "unsure": [],
+   "text": "I paid HK$860 for dim sum, all four"
+  },
+  {
+   "id": 11,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 360000,
+    "currency": "HKD",
+    "split": "amy:60000,ben:120000,chloe:120000,jamie:60000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 360000,
+    "currency": "HKD",
+    "split": "amy:60000,ben:120000,chloe:120000,jamie:60000"
+   },
+   "unsure": [],
+   "text": "Ben paid HK$3,600 for the extra hotel night: Ben 1,200, Chloe 1,200, Amy 600 and me 600"
+  },
+  {
+   "id": 13,
+   "lang": "en",
+   "case": "shares",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "jamie",
+    "amount": 228000,
+    "currency": "HKD",
+    "split": "amy:32571,ben:65143,chloe:65143,jamie:65143"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 228000,
+    "currency": "HKD",
+    "split": "amy:57000,ben:57000,chloe:57000,jamie:57000"
+   },
+   "unsure": [],
+   "text": "I paid HK$2,280 for seafood in Sai Kung for all of us. Amy doesn't eat shellfish so she pays half a share"
+  },
+  {
+   "id": 15,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 196000,
+    "currency": "TWD",
+    "split": "amy:49000,ben:49000,chloe:49000,jamie:49000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 196000,
+    "currency": "TWD",
+    "split": "amy:49000,ben:49000,chloe:49000,jamie:49000"
+   },
+   "unsure": [],
+   "text": "I paid NT$1,960 for beef noodles and bubble tea for everyone"
+  },
+  {
+   "id": 17,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 250000,
+    "currency": "TWD",
+    "split": "amy:100000,ben:50000,chloe:100000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 250000,
+    "currency": "TWD",
+    "split": "amy:100000,ben:50000,chloe:100000"
+   },
+   "unsure": [],
+   "text": "Amy paid NT$2,500 for the hot spring: Amy 1,000, Chloe 1,000, Ben 500"
+  },
+  {
+   "id": 19,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 240000,
+    "currency": "TWD",
+    "split": "amy:60000,ben:60000,chloe:60000,jamie:60000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 240000,
+    "currency": "TWD",
+    "split": "amy:60000,ben:60000,chloe:60000,jamie:60000"
+   },
+   "unsure": [],
+   "text": "Taipei 101 tickets, 600 TWD each for the four of us, I put it on my card"
+  },
+  {
+   "id": 21,
+   "lang": "en",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 36000,
+    "currency": "CNY",
+    "split": "chloe:18000,jamie:18000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 36000,
+    "currency": "CNY",
+    "split": "chloe:18000,jamie:18000"
+   },
+   "unsure": [],
+   "text": "I paid 360 yuan for the Maglev, just for me and Chloe"
+  },
+  {
+   "id": 23,
+   "lang": "en",
+   "case": "covered",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 54000,
+    "currency": "CNY",
+    "split": "ben:13500,chloe:13500,jamie:27000"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 54000,
+    "currency": "CNY",
+    "split": "ben:13500,chloe:13500,jamie:27000"
+   },
+   "unsure": [],
+   "text": "Chloe paid 540 CNY at the tea house for all of us, I'll cover Amy's share"
+  },
+  {
+   "id": 25,
+   "lang": "en",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 45000,
+    "currency": "KRW",
+    "split": "amy:15000,chloe:15000,jamie:15000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 45000,
+    "currency": "KRW",
+    "split": "amy:15000,chloe:15000,jamie:15000"
+   },
+   "unsure": [],
+   "text": "Amy paid ₩45,000 for the jjimjilbang, not Ben, he stayed at the hotel"
+  },
+  {
+   "id": 27,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 52000,
+    "currency": "KRW",
+    "split": "amy:13000,ben:13000,chloe:13000,jamie:13000"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 52000,
+    "currency": "KRW",
+    "split": "amy:13000,ben:13000,chloe:13000,jamie:13000"
+   },
+   "unsure": [],
+   "text": "chloe paid fifty two thousand won for chicken and beer everyone"
+  },
+  {
+   "id": 29,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 264000,
+    "currency": "THB",
+    "split": "amy:66000,ben:66000,chloe:66000,jamie:66000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 264000,
+    "currency": "THB",
+    "split": "amy:66000,ben:66000,chloe:66000,jamie:66000"
+   },
+   "unsure": [],
+   "text": "Ben paid 2,640 baht for the floating market tour for all of us"
+  },
+  {
+   "id": 31,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 300000,
+    "currency": "THB",
+    "split": "amy:180000,chloe:120000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 300000,
+    "currency": "THB",
+    "split": "amy:180000,chloe:120000"
+   },
+   "unsure": [],
+   "text": "Amy paid 3,000 baht at the tailor: Amy 1,800, Chloe 1,200"
+  },
+  {
+   "id": 33,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 8400,
+    "currency": "EUR",
+    "split": "amy:2100,ben:2100,chloe:2100,jamie:2100"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 8400,
+    "currency": "EUR",
+    "split": "amy:2100,ben:2100,chloe:2100,jamie:2100"
+   },
+   "unsure": [],
+   "text": "I paid €84 for the Seine cruise, all four"
+  },
+  {
+   "id": 35,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 21260,
+    "currency": "EUR",
+    "split": "amy:15000,ben:6260"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 21260,
+    "currency": "EUR",
+    "split": "amy:15000,ben:6260"
+   },
+   "unsure": [],
+   "text": "Ben paid €212.60 at the pharmacy: €150.00 is Amy's, €62.60 his"
+  },
+  {
+   "id": 37,
+   "lang": "en",
+   "case": "exclusion",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "jamie",
+    "amount": 6200,
+    "currency": "EUR",
+    "split": "chloe:3100,jamie:3100"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 6200,
+    "currency": "EUR",
+    "split": "jamie:6200"
+   },
+   "unsure": [
+    "chloe"
+   ],
+   "text": "uber to CDG 62 eur, I paid. Amy and Ben owe nothing, they took the RER"
+  },
+  {
+   "id": 39,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 9200,
+    "currency": "USD",
+    "split": "amy:2300,ben:2300,chloe:2300,jamie:2300"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 9200,
+    "currency": "USD",
+    "split": "amy:2300,ben:2300,chloe:2300,jamie:2300"
+   },
+   "unsure": [],
+   "text": "Amy paid $92 for pizza, split 4 ways"
+  },
+  {
+   "id": 41,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 5775,
+    "currency": "USD",
+    "split": "ben:1850,chloe:1800,jamie:2125"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 5775,
+    "currency": "USD",
+    "split": "ben:1850,chloe:1800,jamie:2125"
+   },
+   "unsure": [],
+   "text": "Chloe paid $57.75 at the deli: me $21.25, Ben $18.50, Chloe $18.00"
+  },
+  {
+   "id": 43,
+   "lang": "en",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 4400,
+    "currency": "USD",
+    "split": "amy:2200,ben:2200"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 4400,
+    "currency": "USD",
+    "split": "amy:2200,ben:2200"
+   },
+   "unsure": [],
+   "text": "amy paid 44 dollars for the subway passes for her and ben"
+  },
+  {
+   "id": 45,
+   "lang": "en",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 8800,
+    "currency": "USD",
+    "split": "amy:2200,ben:2200,chloe:2200,jamie:2200"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 8800,
+    "currency": "USD",
+    "split": "amy:2200,ben:2200,chloe:2200,jamie:2200"
+   },
+   "unsure": [],
+   "text": "Amy booked the Ghibli museum online, $88 total for all four, paid in US dollars"
+  },
+  {
+   "id": 47,
+   "lang": "en",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 12000,
+    "currency": "USD",
+    "split": "ben:6000,chloe:6000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 12000,
+    "currency": "USD",
+    "split": "ben:6000,chloe:6000"
+   },
+   "unsure": [],
+   "text": "Ben paid $120 USD for the elephant sanctuary deposit for Ben and Chloe"
+  },
+  {
+   "id": 49,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 100000,
+    "currency": "HKD",
+    "split": "amy:30000,ben:30000,chloe:20000,jamie:20000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 100000,
+    "currency": "HKD",
+    "split": "amy:30000,ben:30000,chloe:20000,jamie:20000"
+   },
+   "unsure": [],
+   "text": "I paid the HK$1,000 junk boat deposit. Amy and Ben owe 300 each, Chloe 200 and me 200"
+  },
+  {
+   "id": 51,
+   "lang": "en",
+   "case": "covered",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 21000,
+    "currency": "CNY",
+    "split": "amy:5250,ben:10500,jamie:5250"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 21000,
+    "currency": "CNY",
+    "split": "amy:5250,ben:10500,jamie:5250"
+   },
+   "unsure": [],
+   "text": "Ben paid 210 yuan for 4 metro cards, one each, and said he'll cover Chloe's"
+  },
+  {
+   "id": 53,
+   "lang": "en",
+   "case": "exclusion",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "chloe",
+    "amount": 5500,
+    "currency": "JPY",
+    "split": "ben:2750,jamie:2750"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 5500,
+    "currency": "JPY",
+    "split": "chloe:2750,jamie:2750"
+   },
+   "unsure": [],
+   "text": "chloe paid 5500 yen for Ben's and my Sanrio stuff, half each"
+  },
+  {
+   "id": 55,
+   "lang": "en",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "jamie",
+    "amount": 264000,
+    "currency": "KRW",
+    "split": "ben:66000,chloe:66000,jamie:132000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 264000,
+    "currency": "KRW",
+    "split": "ben:88000,chloe:88000,jamie:88000"
+   },
+   "unsure": [],
+   "text": "I paid 264,000 won for theme park tickets for all of us, and I'm covering Amy's share"
+  },
+  {
+   "id": 57,
+   "lang": "en",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 238000,
+    "currency": "HKD",
+    "split": "amy:60000,ben:59000,chloe:60000,jamie:59000"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 238000,
+    "currency": "HKD",
+    "split": "amy:60000,ben:59000,chloe:60000,jamie:59000"
+   },
+   "unsure": [],
+   "text": "Chloe paid 2,380 for the hotpot buffet. Chloe 600, Amy 600, Ben 590, me 590"
+  },
+  {
+   "id": 59,
+   "lang": "en",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "ben",
+    "amount": 320000,
+    "currency": "TWD",
+    "split": "amy:80000,ben:160000,chloe:80000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 320000,
+    "currency": "TWD",
+    "split": "amy:106667,ben:106667,chloe:106666"
+   },
+   "unsure": [],
+   "text": "Ben paid NT$3,200 for the dumpling dinner, all four of us ate, and Ben's covering my share"
+  },
+  {
+   "id": 61,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 52000,
+    "currency": "HKD",
+    "split": "amy:13000,ben:13000,chloe:13000,jamie:13000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 52000,
+    "currency": "HKD",
+    "split": "amy:13000,ben:13000,chloe:13000,jamie:13000"
+   },
+   "unsure": [],
+   "text": "我俾咗 $520 食燒鵝飯，四個人平分"
+  },
+  {
+   "id": 63,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 186000,
+    "currency": "HKD",
+    "split": "amy:46500,ben:46500,chloe:46500,jamie:46500"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 186000,
+    "currency": "HKD",
+    "split": "amy:46500,ben:46500,chloe:46500,jamie:46500"
+   },
+   "unsure": [],
+   "text": "阿Ben埋單 $1,860 打邊爐，大家夾"
+  },
+  {
+   "id": 65,
+   "lang": "yue",
+   "case": "shares",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 320000,
+    "currency": "HKD",
+    "split": "amy:106667,ben:106667,chloe:53333,jamie:53333"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 320000,
+    "currency": "HKD",
+    "split": "amy:106667,ben:106667,chloe:53333,jamie:53333"
+   },
+   "unsure": [],
+   "text": "我俾咗 $3,200 酒店按金，Amy 同 Ben 各佔兩份，我同 Chloe 各一份"
+  },
+  {
+   "id": 67,
+   "lang": "yue",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "jamie",
+    "amount": 31200,
+    "currency": "HKD",
+    "split": "amy:7800,ben:7800,jamie:15600"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 31200,
+    "currency": "HKD",
+    "split": "amy:10400,ben:10400,jamie:10400"
+   },
+   "unsure": [],
+   "text": "茶餐廳 $312 我埋單，四個人食，Chloe 嗰份我包"
+  },
+  {
+   "id": 69,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 68000,
+    "currency": "MOP",
+    "split": "amy:17000,ben:17000,chloe:17000,jamie:17000"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 68000,
+    "currency": "MOP",
+    "split": "amy:17000,ben:17000,chloe:17000,jamie:17000"
+   },
+   "unsure": [],
+   "text": "Chloe 喺澳門俾咗 MOP 680 食葡國餐，大家平分"
+  },
+  {
+   "id": 71,
+   "lang": "yue",
+   "case": "exclusion",
+   "ok": false,
+   "flagged": true,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "amy",
+    "amount": 145000,
+    "currency": "HKD",
+    "split": "amy:72500,jamie:72500"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 145000,
+    "currency": "HKD",
+    "split": "jamie:145000"
+   },
+   "unsure": [
+    "split"
+   ],
+   "text": "Amy 俾咗加床費 $1,450，Ben 同 Chloe 唔使俾"
+  },
+  {
+   "id": 73,
+   "lang": "yue",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 18000,
+    "currency": "HKD",
+    "split": "amy:10000,ben:8000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 18000,
+    "currency": "HKD",
+    "split": "amy:10000,ben:8000"
+   },
+   "unsure": [],
+   "text": "我俾咗 $180 幫人增值八達通，Amy $100，Ben $80"
+  },
+  {
+   "id": 75,
+   "lang": "yue",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "jamie",
+    "amount": 24800,
+    "currency": "HKD",
+    "split": "ben:6200,chloe:6200,jamie:12400"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 24800,
+    "currency": "HKD",
+    "split": "ben:8267,chloe:8266,jamie:8267"
+   },
+   "unsure": [],
+   "text": "我俾咗長洲船票 $248，四個人，Amy 嗰份我包埋"
+  },
+  {
+   "id": 77,
+   "lang": "yue",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 12000,
+    "currency": "JPY",
+    "split": "amy:6000,chloe:6000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 12000,
+    "currency": "JPY",
+    "split": "amy:6000,chloe:6000"
+   },
+   "unsure": [],
+   "text": "Amy 俾咗一萬二日元酒店早餐，淨係佢同 Chloe 食"
+  },
+  {
+   "id": 79,
+   "lang": "yue",
+   "case": "shares",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "chloe",
+    "amount": 8800,
+    "currency": "JPY",
+    "split": "amy:1467,ben:2933,chloe:1467,jamie:2933"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 8800,
+    "currency": "JPY",
+    "split": "ben:4400,jamie:4400"
+   },
+   "unsure": [],
+   "text": "Chloe 俾咗 ¥8,800 唱K，四個人，我同 Ben 各兩份"
+  },
+  {
+   "id": 81,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 216000,
+    "currency": "TWD",
+    "split": "amy:54000,ben:54000,chloe:54000,jamie:54000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 216000,
+    "currency": "TWD",
+    "split": "amy:54000,ben:54000,chloe:54000,jamie:54000"
+   },
+   "unsure": [],
+   "text": "我俾咗台幣 2,160 食火鍋，四個平分"
+  },
+  {
+   "id": 83,
+   "lang": "yue",
+   "case": "covered",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 420000,
+    "currency": "TWD",
+    "split": "amy:105000,ben:105000,jamie:210000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 420000,
+    "currency": "TWD",
+    "split": "amy:105000,ben:105000,jamie:210000"
+   },
+   "unsure": [],
+   "text": "Ben 俾咗台幣 4,200 包車去九份，四個人，Chloe 嗰份我包"
+  },
+  {
+   "id": 85,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 320000,
+    "currency": "TWD",
+    "split": "amy:80000,ben:80000,chloe:80000,jamie:80000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 320000,
+    "currency": "TWD",
+    "split": "amy:80000,ben:80000,chloe:80000,jamie:80000"
+   },
+   "unsure": [],
+   "text": "我俾咗台幣三千二酒店按金，大家夾"
+  },
+  {
+   "id": 87,
+   "lang": "yue",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 42000,
+    "currency": "CNY",
+    "split": "amy:14000,chloe:14000,jamie:14000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 42000,
+    "currency": "CNY",
+    "split": "amy:14000,chloe:14000,jamie:14000"
+   },
+   "unsure": [],
+   "text": "我俾咗 RMB 420 坐船遊黃浦江，除咗 Ben"
+  },
+  {
+   "id": 89,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 30000,
+    "currency": "CNY",
+    "split": "amy:7500,ben:7500,chloe:7500,jamie:7500"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 30000,
+    "currency": "CNY",
+    "split": "amy:7500,ben:7500,chloe:7500,jamie:7500"
+   },
+   "unsure": [],
+   "text": "Chloe 俾咗 ¥300 滴滴車費，我哋四個一齊坐"
+  },
+  {
+   "id": 91,
+   "lang": "yue",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 60000,
+    "currency": "KRW",
+    "split": "amy:20000,ben:20000,chloe:20000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 60000,
+    "currency": "KRW",
+    "split": "amy:20000,ben:20000,chloe:20000"
+   },
+   "unsure": [],
+   "text": "Amy 俾咗韓圜 60,000 租韓服，佢同 Chloe 同 Ben"
+  },
+  {
+   "id": 93,
+   "lang": "yue",
+   "case": "shares",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "chloe",
+    "amount": 48000,
+    "currency": "KRW",
+    "split": "amy:9600,ben:9600,chloe:9600,jamie:19200"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 48000,
+    "currency": "KRW",
+    "split": "amy:12000,ben:12000,jamie:24000"
+   },
+   "unsure": [
+    "chloe"
+   ],
+   "text": "Chloe 俾咗 4萬8 韓圜炸雞啤酒，四個人，我食得最多計我兩份"
+  },
+  {
+   "id": 95,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 160000,
+    "currency": "THB",
+    "split": "amy:40000,ben:40000,chloe:40000,jamie:40000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 160000,
+    "currency": "THB",
+    "split": "amy:40000,ben:40000,chloe:40000,jamie:40000"
+   },
+   "unsure": [],
+   "text": "Amy 俾咗 1,600 泰銖泰式按摩，四個人平分"
+  },
+  {
+   "id": 97,
+   "lang": "yue",
+   "case": "shares",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 360000,
+    "currency": "THB",
+    "split": "amy:120000,ben:60000,chloe:120000,jamie:60000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 360000,
+    "currency": "THB",
+    "split": "amy:120000,ben:60000,chloe:120000,jamie:60000"
+   },
+   "unsure": [],
+   "text": "阿Ben俾咗泰銖 3,600 坐船遊湄南河，四個人，Chloe 同 Amy 各兩份"
+  },
+  {
+   "id": 99,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 9600,
+    "currency": "EUR",
+    "split": "amy:2400,ben:2400,chloe:2400,jamie:2400"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 9600,
+    "currency": "EUR",
+    "split": "amy:2400,ben:2400,chloe:2400,jamie:2400"
+   },
+   "unsure": [],
+   "text": "我俾咗 €96 羅浮宮飛，四個人"
+  },
+  {
+   "id": 101,
+   "lang": "yue",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 7200,
+    "currency": "EUR",
+    "split": "ben:3600,jamie:3600"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 7200,
+    "currency": "EUR",
+    "split": "ben:3600,jamie:3600"
+   },
+   "unsure": [],
+   "text": "Ben 俾咗 72 歐羅火車飛，佢同我兩個"
+  },
+  {
+   "id": 103,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 21200,
+    "currency": "USD",
+    "split": "amy:5300,ben:5300,chloe:5300,jamie:5300"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 21200,
+    "currency": "USD",
+    "split": "amy:5300,ben:5300,chloe:5300,jamie:5300"
+   },
+   "unsure": [],
+   "text": "我俾咗 US$212 食牛扒，大家夾"
+  },
+  {
+   "id": 105,
+   "lang": "yue",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 15000,
+    "currency": "USD",
+    "split": "ben:7500,chloe:7500"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 15000,
+    "currency": "USD",
+    "split": "ben:7500,chloe:7500"
+   },
+   "unsure": [],
+   "text": "阿Ben俾咗 150 美金睇騷，淨係佢同 Chloe"
+  },
+  {
+   "id": 107,
+   "lang": "yue",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 12000,
+    "currency": "USD",
+    "split": "amy:3000,ben:3000,chloe:3000,jamie:3000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 12000,
+    "currency": "USD",
+    "split": "amy:3000,ben:3000,chloe:3000,jamie:3000"
+   },
+   "unsure": [],
+   "text": "我頭先俾咗 一百二十蚊 美金 搭的士 大家夾"
+  },
+  {
+   "id": 109,
+   "lang": "yue",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 200000,
+    "currency": "HKD",
+    "split": "amy:40000,ben:60000,chloe:60000,jamie:40000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 200000,
+    "currency": "HKD",
+    "split": "amy:40000,ben:60000,chloe:60000,jamie:40000"
+   },
+   "unsure": [],
+   "text": "我俾咗 $2,000 租船：Ben $600，Chloe $600，Amy $400，我自己 $400"
+  },
+  {
+   "id": 111,
+   "lang": "zh-Hant",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 128000,
+    "currency": "TWD",
+    "split": "amy:32000,ben:32000,chloe:32000,jamie:32000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 128000,
+    "currency": "TWD",
+    "split": "amy:32000,ben:32000,chloe:32000,jamie:32000"
+   },
+   "unsure": [],
+   "text": "我付了 1,280 元的小籠包晚餐，四個人平分"
+  },
+  {
+   "id": 113,
+   "lang": "zh-Hant",
+   "case": "shares",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 840000,
+    "currency": "TWD",
+    "split": "amy:140000,ben:280000,chloe:280000,jamie:140000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 840000,
+    "currency": "TWD",
+    "split": "amy:140000,ben:280000,chloe:280000,jamie:140000"
+   },
+   "unsure": [],
+   "text": "Ben 刷卡付了 NT$8,400 住宿，四個人住，Ben 和 Chloe 各算兩份，其他人一份"
+  },
+  {
+   "id": 115,
+   "lang": "zh-Hant",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "jamie",
+    "amount": 240000,
+    "currency": "TWD",
+    "split": "ben:60000,chloe:60000,jamie:120000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 240000,
+    "currency": "TWD",
+    "split": "ben:80000,chloe:80000,jamie:80000"
+   },
+   "unsure": [],
+   "text": "晚餐 2,400 元是我付的，四個人吃，Amy 那份我幫她出"
+  },
+  {
+   "id": 117,
+   "lang": "zh-Hant",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 150000,
+    "currency": "TWD",
+    "split": "amy:37500,ben:37500,chloe:37500,jamie:37500"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 150000,
+    "currency": "TWD",
+    "split": "amy:37500,ben:37500,chloe:37500,jamie:37500"
+   },
+   "unsure": [],
+   "text": "Amy付了一千五百元的溫泉，大家平均分"
+  },
+  {
+   "id": 119,
+   "lang": "zh-Hant",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 96000,
+    "currency": "HKD",
+    "split": "amy:24000,ben:24000,chloe:24000,jamie:24000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 96000,
+    "currency": "HKD",
+    "split": "amy:24000,ben:24000,chloe:24000,jamie:24000"
+   },
+   "unsure": [],
+   "text": "我在香港付了港幣 960 元的晚餐，四人平分"
+  },
+  {
+   "id": 121,
+   "lang": "zh-Hant",
+   "case": "covered",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 4200,
+    "currency": "JPY",
+    "split": "ben:1050,chloe:1050,jamie:2100"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 4200,
+    "currency": "JPY",
+    "split": "ben:1050,chloe:1050,jamie:2100"
+   },
+   "unsure": [],
+   "text": "我付了四碗拉麵 ¥4,200，Amy 那份由我出"
+  },
+  {
+   "id": 123,
+   "lang": "zh-Hant",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 135000,
+    "currency": "THB",
+    "split": "amy:45000,chloe:50000,jamie:40000"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 135000,
+    "currency": "THB",
+    "split": "amy:45000,chloe:50000,jamie:40000"
+   },
+   "unsure": [],
+   "text": "Chloe 付了泰銖 1,350 的按摩：她 500、Amy 450、我 400"
+  },
+  {
+   "id": 125,
+   "lang": "zh-Hant",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 18000,
+    "currency": "USD",
+    "split": "amy:4500,ben:4500,chloe:4500,jamie:4500"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 18000,
+    "currency": "USD",
+    "split": "amy:4500,ben:4500,chloe:4500,jamie:4500"
+   },
+   "unsure": [],
+   "text": "Amy 付了美金 180 元的音樂劇門票，四人平分"
+  },
+  {
+   "id": 127,
+   "lang": "zh-Hant",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 129,
+   "lang": "zh-Hant",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 200000,
+    "currency": "TWD",
+    "split": "amy:50000,ben:50000,chloe:50000,jamie:50000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 200000,
+    "currency": "TWD",
+    "split": "amy:50000,ben:50000,chloe:50000,jamie:50000"
+   },
+   "unsure": [],
+   "text": "Amy付了悠遊卡加值2000元 每人500 四個人"
+  },
+  {
+   "id": 131,
+   "lang": "zh-Hans",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 68000,
+    "currency": "CNY",
+    "split": "amy:17000,ben:17000,chloe:17000,jamie:17000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 68000,
+    "currency": "CNY",
+    "split": "amy:17000,ben:17000,chloe:17000,jamie:17000"
+   },
+   "unsure": [],
+   "text": "我付了 680 元的火锅，四个人平分"
+  },
+  {
+   "id": 133,
+   "lang": "zh-Hans",
+   "case": "shares",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 280000,
+    "currency": "CNY",
+    "split": "amy:93333,ben:93333,chloe:46667,jamie:46667"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 280000,
+    "currency": "CNY",
+    "split": "amy:93333,ben:93333,chloe:46667,jamie:46667"
+   },
+   "unsure": [],
+   "text": "Ben 付了酒店 2,800 元，Ben 和 Amy 各两份，我和 Chloe 各一份"
+  },
+  {
+   "id": 135,
+   "lang": "zh-Hans",
+   "case": "covered",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 16800,
+    "currency": "CNY",
+    "split": "amy:4200,chloe:4200,jamie:8400"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 16800,
+    "currency": "CNY",
+    "split": "amy:4200,chloe:4200,jamie:8400"
+   },
+   "unsure": [],
+   "text": "我付了滴滴 168 元，我们四个坐的，Ben 那份我请"
+  },
+  {
+   "id": 137,
+   "lang": "zh-Hans",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 16000,
+    "currency": "CNY",
+    "split": "amy:4000,ben:4000,chloe:4000,jamie:4000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 16000,
+    "currency": "CNY",
+    "split": "amy:4000,ben:4000,chloe:4000,jamie:4000"
+   },
+   "unsure": [],
+   "text": "Ben 付了豫园门票 4 张，每张 40 元，我们四个一人一张"
+  },
+  {
+   "id": 139,
+   "lang": "zh-Hans",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 72000,
+    "currency": "KRW",
+    "split": "amy:18000,ben:18000,chloe:18000,jamie:18000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 72000,
+    "currency": "KRW",
+    "split": "amy:18000,ben:18000,chloe:18000,jamie:18000"
+   },
+   "unsure": [],
+   "text": "我付了韩元 72,000 的炸鸡，四个人"
+  },
+  {
+   "id": 141,
+   "lang": "zh-Hans",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "ben",
+    "amount": 220000,
+    "currency": "THB",
+    "split": "amy:55000,ben:110000,jamie:55000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 220000,
+    "currency": "THB",
+    "split": "amy:73333,ben:73333,jamie:73334"
+   },
+   "unsure": [],
+   "text": "Ben 付了泰铢 2,200 的一日游，四个人，Chloe 的份 Ben 请"
+  },
+  {
+   "id": 143,
+   "lang": "zh-Hans",
+   "case": "shares",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 7500,
+    "currency": "USD",
+    "split": "amy:3000,ben:1500,chloe:1500,jamie:1500"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 7500,
+    "currency": "USD",
+    "split": "amy:3000,ben:1500,chloe:1500,jamie:1500"
+   },
+   "unsure": [],
+   "text": "我付了美元 75 的早午餐，四个人，Amy 算两份"
+  },
+  {
+   "id": 145,
+   "lang": "zh-Hans",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 180000,
+    "currency": "TWD",
+    "split": "amy:60000,ben:60000,chloe:60000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 180000,
+    "currency": "TWD",
+    "split": "amy:60000,ben:60000,chloe:60000"
+   },
+   "unsure": [],
+   "text": "Ben 付了新台币 1,800 的猫空缆车和茶，除了我"
+  },
+  {
+   "id": 147,
+   "lang": "zh-Hans",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 287600,
+    "currency": "CNY",
+    "split": "amy:79900,ben:63900,chloe:79900,jamie:63900"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 287600,
+    "currency": "CNY",
+    "split": "amy:79900,ben:63900,chloe:79900,jamie:63900"
+   },
+   "unsure": [],
+   "text": "Amy 付了 2,876 元迪士尼门票，Amy 和 Chloe 是成人票各 799，我和 Ben 是学生票各 639"
+  },
+  {
+   "id": 149,
+   "lang": "zh-Hans",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 56000,
+    "currency": "CNY",
+    "split": "ben:28000,chloe:28000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 56000,
+    "currency": "CNY",
+    "split": "ben:28000,chloe:28000"
+   },
+   "unsure": [],
+   "text": "Ben付了酒吧560元，只有他和Chloe两个人喝"
+  },
+  {
+   "id": 151,
+   "lang": "mixed",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 68000,
+    "currency": "HKD",
+    "split": "amy:17000,ben:17000,chloe:17000,jamie:17000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 68000,
+    "currency": "HKD",
+    "split": "amy:17000,ben:17000,chloe:17000,jamie:17000"
+   },
+   "unsure": [],
+   "text": "I 俾咗 $680 for 飲茶, everyone"
+  },
+  {
+   "id": 153,
+   "lang": "mixed",
+   "case": "shares",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "ben",
+    "amount": 200000,
+    "currency": "HKD",
+    "split": "amy:33333,ben:66667,chloe:66667,jamie:33333"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 200000,
+    "currency": "HKD",
+    "split": "ben:100000,chloe:100000"
+   },
+   "unsure": [
+    "jamie",
+    "amy"
+   ],
+   "text": "Ben paid the hotel 按金 HK$2,000, 四個人, Ben 同 Chloe 2 shares each"
+  },
+  {
+   "id": 155,
+   "lang": "mixed",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 18600,
+    "currency": "HKD",
+    "split": "amy:9300,jamie:9300"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 18600,
+    "currency": "HKD",
+    "split": "amy:9300,jamie:9300"
+   },
+   "unsure": [],
+   "text": "我 paid 的士 $186, me 同 Amy only"
+  },
+  {
+   "id": 157,
+   "lang": "mixed",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 10000,
+    "currency": "JPY",
+    "split": "amy:2500,ben:2500,chloe:2500,jamie:2500"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 10000,
+    "currency": "JPY",
+    "split": "amy:2500,ben:2500,chloe:2500,jamie:2500"
+   },
+   "unsure": [],
+   "text": "Ben paid 一萬日元 for 晚餐, split 四份"
+  },
+  {
+   "id": 159,
+   "lang": "mixed",
+   "case": "equal",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 240000,
+    "currency": "TWD",
+    "split": "amy:60000,ben:60000,chloe:60000,jamie:60000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 240000,
+    "currency": "TWD",
+    "split": "amy:60000,ben:60000,chloe:60000,jamie:60000"
+   },
+   "unsure": [],
+   "text": "我 paid 台幣 2,400 for the 包車, all four 平分"
+  },
+  {
+   "id": 161,
+   "lang": "mixed",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 30000,
+    "currency": "CNY",
+    "split": "ben:15000,jamie:15000"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 30000,
+    "currency": "CNY",
+    "split": "ben:15000,jamie:15000"
+   },
+   "unsure": [],
+   "text": "Ben paid 人民币 300 for 两张 museum tickets, him and me"
+  },
+  {
+   "id": 163,
+   "lang": "mixed",
+   "case": "shares",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 120000,
+    "currency": "KRW",
+    "split": "amy:40000,ben:20000,chloe:40000,jamie:20000"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 120000,
+    "currency": "KRW",
+    "split": "amy:40000,ben:20000,chloe:40000,jamie:20000"
+   },
+   "unsure": [],
+   "text": "Chloe 俾咗 ₩120,000 for the 韓服 rental, Chloe 同 Amy 各兩份, Ben 同我一份"
+  },
+  {
+   "id": 165,
+   "lang": "mixed",
+   "case": "exact",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 200000,
+    "currency": "THB",
+    "split": "amy:80000,ben:70000,jamie:50000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 200000,
+    "currency": "THB",
+    "split": "amy:80000,ben:70000,jamie:50000"
+   },
+   "unsure": [],
+   "text": "我 paid 2,000 baht 喺 night market: Amy 800, Ben 700, me 500"
+  },
+  {
+   "id": 167,
+   "lang": "mixed",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "jamie",
+    "amount": 11880,
+    "currency": "EUR",
+    "split": "amy:3960,ben:3960,jamie:3960"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 11880,
+    "currency": "EUR",
+    "split": "amy:3960,ben:3960,jamie:3960"
+   },
+   "unsure": [],
+   "text": "I paid €118.80 for 晚餐, Chloe 冇食所以唔使俾"
+  },
+  {
+   "id": 169,
+   "lang": "mixed",
+   "case": "covered",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 24000,
+    "currency": "USD",
+    "split": "amy:6000,chloe:12000,jamie:6000"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 24000,
+    "currency": "USD",
+    "split": "amy:6000,chloe:12000,jamie:6000"
+   },
+   "unsure": [],
+   "text": "Chloe 付了 $240 for 4 張 basketball tickets, Ben 嗰張 Chloe 請"
+  },
+  {
+   "id": 171,
+   "lang": "mixed",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "amy",
+    "amount": 30000,
+    "currency": "HKD",
+    "split": "ben:15000,jamie:15000"
+   },
+   "got": {
+    "payer": "amy",
+    "amount": 30000,
+    "currency": "HKD",
+    "split": "ben:15000,jamie:15000"
+   },
+   "unsure": [],
+   "text": "Amy topped up 八達通 for 我同 Ben, $150 each"
+  },
+  {
+   "id": 173,
+   "lang": "mixed",
+   "case": "shares",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 12000,
+    "currency": "JPY",
+    "split": "amy:2400,ben:2400,chloe:2400,jamie:4800"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 12000,
+    "currency": "JPY",
+    "split": "amy:2400,ben:2400,chloe:2400,jamie:4800"
+   },
+   "unsure": [],
+   "text": "Chloe paid ¥12,000 for 和牛 lunch, 四個人, 我 2 shares 因為我食咗兩份"
+  },
+  {
+   "id": 175,
+   "lang": "mixed",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "chloe",
+    "amount": 8600,
+    "currency": "CNY",
+    "split": "chloe:4300,jamie:4300"
+   },
+   "got": {
+    "payer": "chloe",
+    "amount": 8600,
+    "currency": "CNY",
+    "split": "chloe:4300,jamie:4300"
+   },
+   "unsure": [],
+   "text": "Chloe paid 滴滴 ¥86, just 我同佢"
+  },
+  {
+   "id": 177,
+   "lang": "mixed",
+   "case": "covered",
+   "ok": false,
+   "flagged": false,
+   "wrong": [
+    "split"
+   ],
+   "want": {
+    "payer": "jamie",
+    "amount": 144000,
+    "currency": "THB",
+    "split": "amy:36000,chloe:36000,jamie:72000"
+   },
+   "got": {
+    "payer": "jamie",
+    "amount": 144000,
+    "currency": "THB",
+    "split": "amy:48000,chloe:48000,jamie:48000"
+   },
+   "unsure": [],
+   "text": "I paid 1,440 baht for 泰菜 cooking class 四個人, 我 cover 埋 Ben 嗰份"
+  },
+  {
+   "id": 179,
+   "lang": "mixed",
+   "case": "exclusion",
+   "ok": true,
+   "flagged": false,
+   "wrong": [],
+   "want": {
+    "payer": "ben",
+    "amount": 8800,
+    "currency": "USD",
+    "split": "ben:2933,chloe:2933,jamie:2934"
+   },
+   "got": {
+    "payer": "ben",
+    "amount": 8800,
+    "currency": "USD",
+    "split": "ben:2933,chloe:2933,jamie:2934"
+   },
+   "unsure": [],
+   "text": "Ben paid 美金 88 for 計程車 to JFK, 除咗 Amy"
+  },
+  {
+   "id": 181,
+   "lang": "en",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "payer"
+   ],
+   "unsure": [
+    "payer"
+   ]
+  },
+  {
+   "id": 183,
+   "lang": "en",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "amount"
+   ],
+   "unsure": [
+    "amount"
+   ]
+  },
+  {
+   "id": 185,
+   "lang": "en",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "split"
+   ],
+   "unsure": [
+    "split"
+   ]
+  },
+  {
+   "id": 187,
+   "lang": "yue",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "payer"
+   ],
+   "unsure": [
+    "payer"
+   ]
+  },
+  {
+   "id": 189,
+   "lang": "yue",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "currency"
+   ],
+   "unsure": [
+    "currency"
+   ]
+  },
+  {
+   "id": 191,
+   "lang": "zh-Hans",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "payer"
+   ],
+   "unsure": [
+    "payer"
+   ]
+  },
+  {
+   "id": 193,
+   "lang": "zh-Hant",
+   "case": "ambiguous",
+   "ok": false,
+   "flagged": false,
+   "need": [
+    "split"
+   ],
+   "unsure": [
+    "the third person"
+   ]
+  },
+  {
+   "id": 195,
+   "lang": "mixed",
+   "case": "ambiguous",
+   "ok": false,
+   "flagged": false,
+   "need": [
+    "payer"
+   ],
+   "unsure": [
+    "ben",
+    "chloe"
+   ]
+  },
+  {
+   "id": 197,
+   "lang": "en",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "amount"
+   ],
+   "unsure": [
+    "amount"
+   ]
+  },
+  {
+   "id": 199,
+   "lang": "yue",
+   "case": "ambiguous",
+   "ok": true,
+   "flagged": true,
+   "need": [
+    "amount"
+   ],
+   "unsure": [
+    "amount"
+   ]
+  }
+ ],
+ "t2": [
+  {
+   "id": 1,
+   "place": "Hong Kong",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "金满楼茶餐廳",
+   "want_merchant": "金滿樓茶餐廳",
+   "total": 14200,
+   "want_total": 14200,
+   "currency": "HKD",
+   "items_mismatch": false
+  },
+  {
+   "id": 3,
+   "place": "Hong Kong",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "好日子餅家",
+   "want_merchant": "好日子餅家",
+   "total": 11300,
+   "want_total": 11300,
+   "currency": "HKD",
+   "items_mismatch": false
+  },
+  {
+   "id": 5,
+   "place": "Hong Kong",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "甜蜜蜜糖水舖",
+   "want_merchant": "甜蜜蜜糖水舖",
+   "total": 15400,
+   "want_total": 15400,
+   "currency": "HKD",
+   "items_mismatch": false
+  },
+  {
+   "id": 7,
+   "place": "Shanghai",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "全佳便利店",
+   "want_merchant": "全佳便利店",
+   "total": 4510,
+   "want_total": 4510,
+   "currency": "CNY",
+   "items_mismatch": false
+  },
+  {
+   "id": 9,
+   "place": "Shanghai",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "蜀香里火锅",
+   "want_merchant": "蜀香里火锅",
+   "total": 28688,
+   "want_total": 28688,
+   "currency": "CNY",
+   "items_mismatch": true
+  },
+  {
+   "id": 11,
+   "place": "Taipei",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "小日子便利商店中山店",
+   "want_merchant": "小日子便利商店",
+   "total": 22400,
+   "want_total": 22400,
+   "currency": "TWD",
+   "items_mismatch": false
+  },
+  {
+   "id": 13,
+   "place": "Taipei",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "青田茶舍士林店",
+   "want_merchant": "青田茶舍",
+   "total": 34500,
+   "want_total": 34500,
+   "currency": "TWD",
+   "items_mismatch": false
+  },
+  {
+   "id": 15,
+   "place": "Taipei",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "日日藥妆西門店",
+   "want_merchant": "日日藥妝",
+   "total": 108300,
+   "want_total": 108300,
+   "currency": "TWD",
+   "items_mismatch": true
+  },
+  {
+   "id": 17,
+   "place": "Tokyo",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "炭火烧肉大吉",
+   "want_merchant": "炭火焼肉 大吉",
+   "total": 10274,
+   "want_total": 10274,
+   "currency": "JPY",
+   "items_mismatch": true
+  },
+  {
+   "id": 19,
+   "place": "Tokyo",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "寿司処浜",
+   "want_merchant": "寿司処 浜",
+   "total": 12320,
+   "want_total": 12320,
+   "currency": "JPY",
+   "items_mismatch": true
+  },
+  {
+   "id": 21,
+   "place": "Seoul",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "BUSAN JIB",
+   "want_merchant": "BUSAN JIB",
+   "total": 134000,
+   "want_total": 134000,
+   "currency": "KRW",
+   "items_mismatch": false
+  },
+  {
+   "id": 23,
+   "place": "Seoul",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "HANBIT KALGUKSU",
+   "want_merchant": "HANBIT KALGUKSU",
+   "total": 35000,
+   "want_total": 35000,
+   "currency": "KRW",
+   "items_mismatch": false
+  },
+  {
+   "id": 25,
+   "place": "Seoul",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "GOLDEN CHICKEN",
+   "want_merchant": "GOLDEN CHICKEN",
+   "total": 67000,
+   "want_total": 67000,
+   "currency": "KRW",
+   "items_mismatch": false
+  },
+  {
+   "id": 27,
+   "place": "Bangkok",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "RIVERSIDE MASSAGE",
+   "want_merchant": "RIVERSIDE MASSAGE",
+   "total": 130000,
+   "want_total": 130000,
+   "currency": "THB",
+   "items_mismatch": false
+  },
+  {
+   "id": 29,
+   "place": "Bangkok",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "CHAO PHRAYA CAFE",
+   "want_merchant": "CHAO PHRAYA CAFE",
+   "total": 57500,
+   "want_total": 57500,
+   "currency": "THB",
+   "items_mismatch": false
+  },
+  {
+   "id": 31,
+   "place": "New York",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "MORNINGSIDE DINER",
+   "want_merchant": "MORNINGSIDE DINER",
+   "total": 6523,
+   "want_total": 6523,
+   "currency": "USD",
+   "items_mismatch": false
+  },
+  {
+   "id": 33,
+   "place": "New York",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "ELM & PINE PIZZA",
+   "want_merchant": "ELM & PINE PIZZA",
+   "total": 6804,
+   "want_total": 6804,
+   "currency": "USD",
+   "items_mismatch": true
+  },
+  {
+   "id": 35,
+   "place": "New York",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "PIER 99 OYSTER BAR",
+   "want_merchant": "PIER 9 OYSTER BAR",
+   "total": 13718,
+   "want_total": 13718,
+   "currency": "USD",
+   "items_mismatch": true
+  },
+  {
+   "id": 37,
+   "place": "Paris",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "BOULANGERIE DU CANAL",
+   "want_merchant": "BOULANGERIE DU CANAL",
+   "total": 1340,
+   "want_total": 1340,
+   "currency": "EUR",
+   "items_mismatch": false
+  },
+  {
+   "id": 39,
+   "place": "Paris",
+   "ocr": "paddle",
+   "ok": true,
+   "flagged": false,
+   "date_ok": true,
+   "merchant": "PHARMACIE DU MARCHE",
+   "want_merchant": "PHARMACIE DU MARCHÉ",
+   "total": 2621,
+   "want_total": 2621,
+   "currency": "EUR",
+   "items_mismatch": false
+  }
+ ],
+ "t3": [
+  {
+   "key": "CHIPOTLE 2291",
+   "want": "Chipotle",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MCDONALD'S F31205",
+   "want": "McDonald's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "IN N OUT BURGER 112",
+   "want": "In-N-Out Burger",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PANDA EXPRESS #1879",
+   "want": "Panda Express",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CHICK-FIL-A #03417",
+   "want": "Chick-fil-A",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TACO BELL #031552",
+   "want": "Taco Bell",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DOMINO'S 7713",
+   "want": "Domino's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SHAKE SHACK #1210",
+   "want": "Shake Shack",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FIVE GUYS 1342 QSR",
+   "want": "Five Guys",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "JACK IN THE BOX 3318",
+   "want": "Jack in the Box",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "THE CHEESECAKE FACTORY 0123",
+   "want": "The Cheesecake Factory",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PF CHANGS #9102",
+   "want": "P.F. Chang's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DIN TAI FUNG ARCADIA",
+   "want": "Din Tai Fung",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SWEETGREEN SANTA MONICA",
+   "want": "Sweetgreen",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CAVA 0217",
+   "want": "CAVA",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "RAISING CANES 0587",
+   "want": "Raising Cane's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WINGSTOP 1144",
+   "want": "Wingstop",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "POPEYES 11893",
+   "want": "Popeyes",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EL POLLO LOCO #3389",
+   "want": "El Pollo Loco",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "JOLLIBEE WEST COVINA",
+   "want": "Jollibee",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "85C BAKERY CAFE IRVINE",
+   "want": "85°C Bakery Cafe",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "HAIDILAO HOT POT ARCADIA",
+   "want": "Haidilao Hot Pot",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KURA SUSHI USA 1022",
+   "want": "Kura Sushi",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BJS RESTAURANTS 0532",
+   "want": "BJ's Restaurant & Brewhouse",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PANERA BREAD #601143",
+   "want": "Panera Bread",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "NOODLES & CO 0277",
+   "want": "Noodles & Company",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PORTOS BAKERY BURBANK",
+   "want": "Porto's Bakery",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* JOE'S PIZZA 123",
+   "want": "Joe's Pizza",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *BLUE BOTTLE COF",
+   "want": "Blue Bottle Coffee",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "STARBUCKS STORE 05521",
+   "want": "Starbucks",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PEETS COFFEE #1520",
+   "want": "Peet's Coffee",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DUTCH BROS #0811",
+   "want": "Dutch Bros Coffee",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DUNKIN #348112",
+   "want": "Dunkin'",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PHILZ COFFEE 019",
+   "want": "Philz Coffee",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BOBA GUYS 0118",
+   "want": "Boba Guys",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* SUNRIGHT TEA STUDIO",
+   "want": "Sunright Tea Studio",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *TASTEA 0412",
+   "want": "Tastea",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KUNG FU TEA #1219",
+   "want": "Kung Fu Tea",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* GOLDEN DRAGON KITCHEN",
+   "want": "Golden Dragon Kitchen",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *LITTLE OAK COFFEE",
+   "want": "Little Oak Coffee",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* MAMA LUCIA TRATTORIA",
+   "want": "Mama Lucia Trattoria",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *PAPER LANTERN TEA",
+   "want": "Paper Lantern Tea",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TACOS EL GUERO 2",
+   "want": "Tacos El Guero",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SEOUL GARDEN BBQ LA",
+   "want": "Seoul Garden BBQ",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* SAKURA RAMEN HOUSE",
+   "want": "Sakura Ramen House",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *HILLTOP BAKERY",
+   "want": "Hilltop Bakery",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* LUCKY DUMPLING - DTLA",
+   "want": "Lucky Dumpling",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BANGKOK BASIL THAI CUISIN",
+   "want": "Bangkok Basil Thai Cuisine",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* HARBOR FISH GRILL",
+   "want": "Harbor Fish Grill",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *FERN AND FIG CAFE",
+   "want": "Fern and Fig Cafe",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* NOODLE ALLEY - PASADENA",
+   "want": "Noodle Alley",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PHO SAIGON NOODLE #2",
+   "want": "Pho Saigon Noodle",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *MORNING DOVE CAFE",
+   "want": "Morning Dove Cafe",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* THE CORNER BISTRO 0042",
+   "want": "The Corner Bistro",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *JADE PALACE DIM SUM",
+   "want": "Jade Palace Dim Sum",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* SUNSET BURGER CO",
+   "want": "Sunset Burger Co.",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *ABUELA ROSA TAMALES",
+   "want": "Abuela Rosa Tamales",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* WESTLAKE NOODLE BAR",
+   "want": "Westlake Noodle Bar",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DOORDASH*GOLDENDRAGON",
+   "want": "DoorDash (Golden Dragon)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DD *DOORDASH SAKURARAM",
+   "want": "DoorDash (Sakura Ramen)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "UBER *EATS PENDING",
+   "want": "Uber Eats",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "UBER EATS HELP.UBER.COM",
+   "want": "Uber Eats",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GRUBHUB*LUCKYDUMPLING",
+   "want": "Grubhub (Lucky Dumpling)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CAVIAR*CORNERBISTRO",
+   "want": "Caviar (Corner Bistro)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SEAMLSS*TWIN PALMS",
+   "want": "Seamless (Twin Palms)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "INSTACART*HMART",
+   "want": "Instacart (H Mart)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GOPUFF 2Q8RK",
+   "want": "Gopuff",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WEEE! INC",
+   "want": "Weee!",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FRESHDIRECT",
+   "want": "FreshDirect",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TRADER JOE S #552",
+   "want": "Trader Joe's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "H MART LOS ANGELES",
+   "want": "H Mart",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "99 RANCH MARKET #1207",
+   "want": "99 Ranch Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SAFEWAY #1453",
+   "want": "Safeway",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WHOLEFDS LAX 10293",
+   "want": "Whole Foods Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "RALPHS #0137",
+   "want": "Ralphs",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "VONS #2245",
+   "want": "Vons",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ALDI 72031",
+   "want": "Aldi",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SPROUTS FARMERS MKT #241",
+   "want": "Sprouts Farmers Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SMART AND FINAL 421",
+   "want": "Smart & Final",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "NIJIYA MARKET TORRANCE",
+   "want": "Nijiya Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MITSUWA MARKETPLACE TORR",
+   "want": "Mitsuwa Marketplace",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ZION MARKET IRVINE",
+   "want": "Zion Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SEAFOOD CITY #12",
+   "want": "Seafood City",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GREENLEAF ASIAN GROCERY",
+   "want": "Greenleaf Asian Grocery",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *SUNNY ACRES FARM STAND",
+   "want": "Sunny Acres Farm Stand",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "HOLLYWOOD FARMERS MKT",
+   "want": "Hollywood Farmers' Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TARGET 00021945",
+   "want": "Target",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WAL-MART #2231",
+   "want": "Walmart",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "COSTCO WHSE #0479",
+   "want": "Costco",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "COSTCO GAS #0479",
+   "want": "Costco Gas",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AMZN MKTP US*2K4LM8QZ1",
+   "want": "Amazon",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AMAZON.COM*7R2LP0KX3",
+   "want": "Amazon",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CVS/PHARMACY #09812",
+   "want": "CVS Pharmacy",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WALGREENS #11382",
+   "want": "Walgreens",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "HOME DEPOT #6615",
+   "want": "The Home Depot",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "LOWES #01822",
+   "want": "Lowe's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "IKEA BURBANK",
+   "want": "IKEA",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BEST BUY 00001826",
+   "want": "Best Buy",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TJ MAXX #0822",
+   "want": "T.J. Maxx",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ROSS STORES #1355",
+   "want": "Ross Dress for Less",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "UNIQLO USA 0402",
+   "want": "Uniqlo",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "REI #77 ARCADIA",
+   "want": "REI",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DAISO #0145",
+   "want": "Daiso",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MUJI USA LA",
+   "want": "Muji",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SEPHORA 0517",
+   "want": "Sephora",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ULTA #0228",
+   "want": "Ulta Beauty",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PETCO 1277",
+   "want": "Petco",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BARNES & NOBLE #2771",
+   "want": "Barnes & Noble",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "books",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KINOKUNIYA LOS ANGELES",
+   "want": "Kinokuniya",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "books",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "THE LAST BOOKSTORE",
+   "want": "The Last Bookstore",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "books",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *PAGE TURNER BOOKS",
+   "want": "Page Turner Books",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "books",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ETSY.COM - CLAYANDKILN",
+   "want": "Etsy (ClayAndKiln)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PAYPAL *EBAY 7HQ2",
+   "want": "eBay",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TEMU.COM",
+   "want": "Temu",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WAYFAIR*4231877",
+   "want": "Wayfair",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CHEWY.COM",
+   "want": "Chewy",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ALIEXPRESS.COM",
+   "want": "AliExpress",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SP * CANDLEWICK CO",
+   "want": "Candlewick Co.",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SP * MOSSY OAK PLANTS",
+   "want": "Mossy Oak Plants",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *BRIGHTSIDE FLORIST",
+   "want": "Brightside Florist",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "APPLE STORE R102",
+   "want": "Apple Store",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SHELL OIL 57443298",
+   "want": "Shell",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CHEVRON 0201882",
+   "want": "Chevron",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ARCO #42817 AMPM",
+   "want": "ARCO",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "76 - SUNSET BLVD",
+   "want": "76",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "UBER *TRIP HELP.UBER.COM CA",
+   "want": "Uber",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "LYFT *RIDE SUN 3PM",
+   "want": "Lyft",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "METRO TAP CARD RELOAD",
+   "want": "LA Metro TAP",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MTA*NYCT PAYGO",
+   "want": "MTA (New York subway)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AMTRAK .COM 2910341",
+   "want": "Amtrak",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SOUTHWES 5262178049321",
+   "want": "Southwest Airlines",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "UNITED 0162345678901",
+   "want": "United Airlines",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DELTA AIR 0062178093345",
+   "want": "Delta Air Lines",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EVA AIRWAYS 6952331028",
+   "want": "EVA Air",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CATHAY PACIFIC 1601234",
+   "want": "Cathay Pacific",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "LAZ PARKING 690112",
+   "want": "LAZ Parking",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PARKMOBILE 3",
+   "want": "ParkMobile",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SPOTHERO 8423",
+   "want": "SpotHero",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CITY OF ALDER BAY PARKING",
+   "want": "City of Alder Bay parking",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "LIME*RIDE 4KD2",
+   "want": "Lime",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TESLA SUPERCHARGER US",
+   "want": "Tesla Supercharger",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CHARGEPOINT INC",
+   "want": "ChargePoint",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *QUICKSHINE CAR WASH",
+   "want": "QuickShine Car Wash",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DMV CA ONLINE",
+   "want": "California DMV",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PG&E WEBRECURRING",
+   "want": "PG&E",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "utilities",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CON ED OF NY INTELLIGENT",
+   "want": "Con Edison",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "utilities",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SDGE WEB PAYMENT",
+   "want": "SDG&E",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "utilities",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PASADENA WATER AND POWER",
+   "want": "Pasadena Water and Power",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "utilities",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MAPLE VALLEY WATER DIST",
+   "want": "Maple Valley Water District",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "utilities",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ALDER BAY REFUSE SVC",
+   "want": "Alder Bay Refuse Service",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "utilities",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CITY OF ALDER BAY UTIL",
+   "want": "City of Alder Bay Utilities",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "utilities",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CRICKET WIRELESS 8231",
+   "want": "Cricket Wireless",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "phone",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "VISIBLE SERVICE",
+   "want": "Visible",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "phone",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BOOST MOBILE",
+   "want": "Boost Mobile",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "phone",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "METRO BY T MOBL",
+   "want": "Metro by T-Mobile",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "phone",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FRONTIER COMM",
+   "want": "Frontier",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "internet",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "COX COMM SVCS",
+   "want": "Cox",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "internet",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "STARLINK INTERNET",
+   "want": "Starlink",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "internet",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GOOGLE FIBER",
+   "want": "Google Fiber",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "internet",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ALLSTATE INS 4482",
+   "want": "Allstate",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "insurance",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FARMERS INSURANCE",
+   "want": "Farmers Insurance",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "insurance",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "LIBERTY MUTUAL INS",
+   "want": "Liberty Mutual",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "insurance",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KAISER PERMANENTE ONLINE",
+   "want": "Kaiser Permanente",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "insurance",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "USAA P&C INT AUTOPAY",
+   "want": "USAA",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "insurance",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "HARBORLINE MUTUAL INS",
+   "want": "Harborline Mutual",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "insurance",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FIGMA MONTHLY RENEWAL",
+   "want": "Figma",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SLACK T0451NMX",
+   "want": "Slack",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ATLASSIAN 4471",
+   "want": "Atlassian",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQSP* INV98123417",
+   "want": "Squarespace",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GODADDY.COM",
+   "want": "GoDaddy",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CLOUDFLARE",
+   "want": "Cloudflare",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DIGITALOCEAN.COM",
+   "want": "DigitalOcean",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AWS EMEA",
+   "want": "Amazon Web Services",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "JETBRAINS AMERICAS",
+   "want": "JetBrains",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EVERNOTE",
+   "want": "Evernote",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DOCUSIGN INC",
+   "want": "DocuSign",
+   "got": "DocuSign",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "TURBOTAX ONLINE",
+   "want": "TurboTax",
+   "got": "TurboTax",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "INTUIT *QUICKBOOKS",
+   "want": "QuickBooks",
+   "got": "QuickBooks",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "BACKBLAZE INC",
+   "want": "Backblaze",
+   "got": "Backblaze",
+   "nameOk": true,
+   "catOk": true,
+   "category": "storage",
+   "want_category": "storage",
+   "hard": false
+  },
+  {
+   "key": "BOX.COM",
+   "want": "Box",
+   "got": "Box",
+   "nameOk": true,
+   "catOk": true,
+   "category": "storage",
+   "want_category": "storage",
+   "hard": false
+  },
+  {
+   "key": "WWW.FOTOVAULT.COM",
+   "want": "FotoVault",
+   "got": "Fotovault",
+   "nameOk": true,
+   "catOk": true,
+   "category": "storage",
+   "want_category": "storage",
+   "hard": false
+  },
+  {
+   "key": "MIDJOURNEY INC.",
+   "want": "Midjourney",
+   "got": "Midjourney",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "SURFSHARK",
+   "want": "Surfshark",
+   "got": "Surfshark VPN",
+   "nameOk": true,
+   "catOk": false,
+   "category": "internet",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "PROTON AG",
+   "want": "Proton",
+   "got": "Proton",
+   "nameOk": true,
+   "catOk": false,
+   "category": "internet",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "BITWARDEN",
+   "want": "Bitwarden",
+   "got": "Bitwarden",
+   "nameOk": true,
+   "catOk": true,
+   "category": "software",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "LIFE360",
+   "want": "Life360",
+   "got": "Life360",
+   "nameOk": true,
+   "catOk": false,
+   "category": "other",
+   "want_category": "software",
+   "hard": false
+  },
+  {
+   "key": "TINDER",
+   "want": "Tinder",
+   "got": "Tinder",
+   "nameOk": true,
+   "catOk": true,
+   "category": "other",
+   "want_category": "other",
+   "hard": false
+  },
+  {
+   "key": "SCRIBD",
+   "want": "Scribd",
+   "got": "Scribd",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "BLINKIST",
+   "want": "Blinkist",
+   "got": "Blinkist",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "LIBRO.FM",
+   "want": "Libro.fm",
+   "got": "Libro.fm",
+   "nameOk": true,
+   "catOk": true,
+   "category": "books",
+   "want_category": "books",
+   "hard": false
+  },
+  {
+   "key": "SUBSTACK",
+   "want": "Substack",
+   "got": "Substack",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "THE ATLANTIC",
+   "want": "The Atlantic",
+   "got": "The Atlantic",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "NEW YORKER SUBSCRIPTION",
+   "want": "The New Yorker",
+   "got": "The New Yorker",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "BLOOMBERG",
+   "want": "Bloomberg",
+   "got": "Bloomberg",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "THE INFORMATION",
+   "want": "The Information",
+   "got": "The Information",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "APPLE NEWS",
+   "want": "Apple News+",
+   "got": "Apple News",
+   "nameOk": true,
+   "catOk": true,
+   "category": "news",
+   "want_category": "news",
+   "hard": false
+  },
+  {
+   "key": "SOUNDCLOUD",
+   "want": "SoundCloud",
+   "got": "SoundCloud",
+   "nameOk": true,
+   "catOk": true,
+   "category": "music",
+   "want_category": "music",
+   "hard": false
+  },
+  {
+   "key": "DEEZER",
+   "want": "Deezer",
+   "got": "Deezer",
+   "nameOk": true,
+   "catOk": true,
+   "category": "music",
+   "want_category": "music",
+   "hard": false
+  },
+  {
+   "key": "STEAMGAMES.COM 4259522985",
+   "want": "Steam",
+   "got": "Steam",
+   "nameOk": true,
+   "catOk": true,
+   "category": "gaming",
+   "want_category": "gaming",
+   "hard": false
+  },
+  {
+   "key": "PAYPAL *STEAMGAMES",
+   "want": "Steam",
+   "got": "Steam",
+   "nameOk": true,
+   "catOk": true,
+   "category": "gaming",
+   "want_category": "gaming",
+   "hard": false
+  },
+  {
+   "key": "EPIC GAMES",
+   "want": "Epic Games",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "gaming",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ROBLOX CORPORATION",
+   "want": "Roblox",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "gaming",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BLIZZARD ENT",
+   "want": "Blizzard",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "gaming",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TWITCH INTERACTIVE",
+   "want": "Twitch",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "video",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MUBI",
+   "want": "MUBI",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "video",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CRITERION CHANNEL",
+   "want": "The Criterion Channel",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "video",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KANOPY",
+   "want": "Kanopy",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "video",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ZWIFT INC",
+   "want": "Zwift",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "OURA RING",
+   "want": "Oura",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "wellness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WHOOP INC",
+   "want": "WHOOP",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BETTERHELP",
+   "want": "BetterHelp",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "wellness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TALKSPACE",
+   "want": "Talkspace",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "wellness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GOODRX GOLD",
+   "want": "GoodRx Gold",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "wellness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "HIMS & HERS",
+   "want": "Hims & Hers",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "wellness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ORANGETHEORY FITNESS",
+   "want": "Orangetheory Fitness",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EQUINOX 0413",
+   "want": "Equinox",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CRUNCH FITNESS 2210",
+   "want": "Crunch Fitness",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "YMCA OF ALDER BAY",
+   "want": "YMCA",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *SUNSET PIANO STUDIO",
+   "want": "Sunset Piano Studio",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WESTSIDE MARTIAL ARTS",
+   "want": "Westside Martial Arts",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *SUNRISE YOGA COLLECTIVE",
+   "want": "Sunrise Yoga Collective",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "fitness",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MASTERCLASS",
+   "want": "MasterClass",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "COURSERA",
+   "want": "Coursera",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "UDEMY",
+   "want": "Udemy",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KHANACADEMY.ORG",
+   "want": "Khan Academy",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ROSETTA STONE",
+   "want": "Rosetta Stone",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BABBEL",
+   "want": "Babbel",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BRILLIANT.ORG",
+   "want": "Brilliant",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ABCMOUSE.COM",
+   "want": "ABCmouse",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KUMON ALDER BAY",
+   "want": "Kumon",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "education",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BARKBOX*",
+   "want": "BarkBox",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FABFITFUN",
+   "want": "FabFitFun",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "STITCH FIX",
+   "want": "Stitch Fix",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DOLLAR SHAVE CLUB",
+   "want": "Dollar Shave Club",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BUTCHERBOX",
+   "want": "ButcherBox",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FACTOR 75",
+   "want": "Factor",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BLUE APRON",
+   "want": "Blue Apron",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "THRIVE MARKET",
+   "want": "Thrive Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MISFITS MARKET",
+   "want": "Misfits Market",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PAYPAL *FRESHCRATE MEALS",
+   "want": "FreshCrate Meals",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ADT SECURITY",
+   "want": "ADT",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SIMPLISAFE",
+   "want": "SimpliSafe",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ARLO TECHNOLOGIES",
+   "want": "Arlo",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CLEANSWEEP HOME SVCS",
+   "want": "CleanSweep Home Services",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *ALDER BAY PEST CONTROL",
+   "want": "Alder Bay Pest Control",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TASKRABBIT",
+   "want": "TaskRabbit",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ANGI",
+   "want": "Angi",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PUBLIC STORAGE 21882",
+   "want": "Public Storage",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EXTRA SPACE 4417",
+   "want": "Extra Space Storage",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "home",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ROVER.COM",
+   "want": "Rover",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BANFIELD PET HOSP",
+   "want": "Banfield Pet Hospital",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TRUPANION",
+   "want": "Trupanion",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "insurance",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "LEGALZOOM",
+   "want": "LegalZoom",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "KIVA.ORG",
+   "want": "Kiva",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WIKIMEDIA FOUNDATION",
+   "want": "Wikimedia Foundation",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "RED CROSS DONATION",
+   "want": "American Red Cross",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *HARBORVIEW MUSEUM",
+   "want": "Harborview Museum",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TICKETMASTER",
+   "want": "Ticketmaster",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AMC THEATRES 2210",
+   "want": "AMC Theatres",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "REGAL CINEMAS 0412",
+   "want": "Regal Cinemas",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AIRBNB HMQ2K4",
+   "want": "Airbnb",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BOOKING.COM HOTEL",
+   "want": "Booking.com",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EXPEDIA 7212331",
+   "want": "Expedia",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MARRIOTT SAN DIEGO",
+   "want": "Marriott",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ALIPAY *TAOBAO",
+   "want": "Taobao (via Alipay)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "WEIXIN*SHANGHAI MERCH",
+   "want": "WeChat Pay merchant (Shanghai)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "OCTOPUS CARDS LTD",
+   "want": "Octopus card top-up",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EASYCARD CORP TAIPEI",
+   "want": "EasyCard top-up",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "7-ELEVEN 38821",
+   "want": "7-Eleven",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FAMILYMART TOKYO",
+   "want": "FamilyMart",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "LAWSON STORE TOKYO",
+   "want": "Lawson",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *JB LLC",
+   "want": "JB LLC",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PAYPAL *GLOBALSERV",
+   "want": "Globalserv",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CKO*PADDLE.NET* N8N",
+   "want": "n8n (billed through Paddle)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SP * KITTYCAT CO",
+   "want": "Kittycat Co.",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "shopping",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "POS 4471 KWIK STOP #2",
+   "want": "Kwik Stop",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "retail",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* THE STANDARD 0042",
+   "want": "The Standard",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PP*MAPLEHOLDINGS",
+   "want": "Maple Holdings",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "IC* CORNERSTORE",
+   "want": "Corner Store (via Instacart)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "FS *SOFTWAREKIT",
+   "want": "SoftwareKit (via FastSpring)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "2CO.COM*UTILSOFT",
+   "want": "UtilSoft (via 2Checkout)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "DRI*AVAST",
+   "want": "Avast (via Digital River)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "MSBILL.INFO",
+   "want": "Microsoft purchase",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *KD",
+   "want": "KD",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TST* BAR 1201",
+   "want": "Bar 1201",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *M&J ENTERPRISES",
+   "want": "M&J Enterprises",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PAYPAL *ACCTVERIFY",
+   "want": "PayPal account verification",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "GOOGLE *SVCSAPPS_ALDER",
+   "want": "Google Workspace (alder domain)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "AMZ*PRIMEVIDEO CHANNELS",
+   "want": "Prime Video Channels",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "video",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "NAYAX VENDING 4471",
+   "want": "Vending machine (Nayax)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CANTEEN VENDING",
+   "want": "Canteen vending machine",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "food",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *FARMERS MKT VENDOR 22",
+   "want": "Farmers market vendor",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "groceries",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "EB *SPRING GALA 2026",
+   "want": "Eventbrite (Spring Gala 2026)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "CLOVER* ROSA'S",
+   "want": "Rosa's",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "TOAST* KITCHEN 22",
+   "want": "Kitchen 22",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SUMUP *MARKET STALL",
+   "want": "Market stall (SumUp)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "BT*DUNKINWALLET",
+   "want": "Dunkin' (prepaid wallet)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "restaurants",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "PADDLE.NET* RAYCAST",
+   "want": "Raycast (billed through Paddle)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "software",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "ZTL*ALDERBAYCHURCH",
+   "want": "Alder Bay Church (donation)",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "other",
+   "hard": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "key": "SQ *ACME AUTO 7",
+   "want": "Acme Auto",
+   "got": null,
+   "nameOk": false,
+   "catOk": false,
+   "category": null,
+   "want_category": "transport",
+   "hard": true,
+   "error": "The AI could not answer."
+  }
+ ],
+ "t4": [
+  {
+   "id": 1,
+   "lang": "en",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "school_notice",
+   "want_kind": "school_notice",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-18",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-18",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "school_notice",
+    "sender_as_written": "阿爾德灣聯合學區 Fremont Middle School",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    },
+    "act_by_quote": "請於2026年12月18日前",
+    "what_it_is": "This is an attendance notice from Fremont Middle School stating that your child, Lin Jiahao, has 9 unexcused absences this semester.",
+    "next_steps": [
+     "Call the school at (626) 555-0111 before December 18, 2026.",
+     "Schedule a meeting with the guidance director to discuss the absences."
+    ],
+    "contacts_used": [
+     "(626) 555-0111"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "insurance_eob",
+   "want_kind": "insurance_eob",
+   "amountOk": false,
+   "amount": 0,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-05-31",
+    "basis": "from_document_date",
+    "days": 180,
+    "business_days": false,
+    "from_date": "2026-12-02"
+   },
+   "want_act_by": "2027-05-31",
+   "want_rule": "appeal within 180 days of the notice date (2026年12月2日)",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "insurance_eob",
+    "sender_as_written": "港灣健康保險計劃 Harborline Health Plan",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 0,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 180,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-02"
+    },
+    "act_by_quote": "如對本決定有異議，請於本通知日期起180天內提出上訴。",
+    "what_it_is": "這是一份福利說明書，告知您在 Mercy Ridge Medical Center 的醫療費用已由保險公司支付，您目前無需支付任何費用。",
+    "next_steps": [
+     "確認醫療服務日期與金額是否正確。",
+     "若對理賠結果有異議，請在 180 天內提出上訴。",
+     "如有疑問，可撥打中文服務熱線 1-800-555-0127。"
+    ],
+    "contacts_used": [
+     "1-800-555-0127"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 4,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 5,
+   "lang": "zh-Hant",
+   "source": "ocr",
+   "scam": true,
+   "flagged_scam": true,
+   "model_scam": true,
+   "judgment": "likely_scam",
+   "kindOk": true,
+   "kind": "other",
+   "want_kind": "other",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": null,
+   "act_by": {
+    "date": null,
+    "basis": "unconfirmed"
+   },
+   "want_act_by": null,
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "other",
+    "sender_as_written": "GLOBAL SWEEPSTAKES BUREAU",
+    "scam_judgment": "likely_scam",
+    "scam_signals": [
+     "extreme_urgency",
+     "secrecy",
+     "pay_a_person_or_wire",
+     "unexpected_small_fee"
+    ],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "relative",
+     "days": 7,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-14"
+    },
+    "act_by_quote": "within 7 days",
+    "what_it_is": "這是一封聲稱您贏得巨額獎金的詐騙通知，要求您先支付處理費。",
+    "next_steps": [
+     "請勿回覆此郵件",
+     "請勿點擊任何連結或提供個人資料",
+     "請勿透過 Western Union 匯款",
+     "直接刪除此訊息"
+    ],
+    "contacts_used": []
+   }
+  },
+  {
+   "id": 6,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "bank_or_card_notice",
+   "want_kind": "bank_or_card_notice",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-31",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-31",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "bank_or_card_notice",
+    "sender_as_written": "PACIFIC LANTERN BANK",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-31"
+    },
+    "act_by_quote": "by January 31, 2027",
+    "what_it_is": "这是一封来自银行的通知，告知您的信用卡消费年利率 (APR) 将于 2027 年 2 月 1 日从 21.99% 上调至 23.49%。",
+    "next_steps": [
+     "如果您接受新的利率，则无需采取任何行动。",
+     "如果您不同意此项变更，请在 2027 年 1 月 31 日前致电 1-800-555-0153 或写信至 PO Box 7701, Alder Bay CA 91771。",
+     "请注意，如果您拒绝利率变更，您的账户将无法进行新的消费。"
+    ],
+    "contacts_used": [
+     "1-800-555-0153"
+    ]
+   }
+  },
+  {
+   "id": 7,
+   "lang": "en",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "housing_notice",
+   "want_kind": "housing_notice",
+   "amountOk": true,
+   "amount": 2100,
+   "want_amount": 2100,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-17",
+    "basis": "from_document_date",
+    "days": 3,
+    "business_days": true,
+    "from_date": "2026-12-14"
+   },
+   "want_act_by": "2026-12-17",
+   "want_rule": "pay within 3 days after service (December 14, 2026), not counting weekends and judicial holidays",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "housing_notice",
+    "sender_as_written": "Linden Court Properties",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 2100,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 3,
+     "business_days": true,
+     "from": "document_date",
+     "document_date": "2026-12-14"
+    },
+    "act_by_quote": "Within three (3) days after service of tbis notice, excluding Saturdays, 5undays and other judicial holidoys",
+    "what_it_is": "This is a formal notice from your landlord stating that you owe unpaid rent for November 2026 and must pay it or move out.",
+    "next_steps": [
+     "Pay the full amount of $2,100.00 to Linden Court Properties.",
+     "You can pay in person or by mail to 600 Linden Ave, Alder Bay CA 91770.",
+     "Ensure payment is made within three business days.",
+     "Contact the landlord at (626) 555-0163 if you have questions."
+    ],
+    "contacts_used": [
+     "(626) 555-0163"
+    ]
+   }
+  },
+  {
+   "id": 8,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 9,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 10,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "government_benefits",
+   "want_kind": "government_benefits",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-12",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-12",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "government_benefits",
+    "sender_as_written": "ALDER COUNTY DEPARTMENT OF SOCIAL SERVICES",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-12"
+    },
+    "act_by_quote": "by January 12, 2027",
+    "what_it_is": "This is a notice from the county stating that you need to renew your Medi-Cal coverage because they could not do it automatically with your current information.",
+    "next_steps": [
+     "Complete and sign the enclosed renewal form.",
+     "Provide proof of your income.",
+     "Return the form by mail, in person, or online at benefits.aldercounty.example by January 12, 2027.",
+     "Call (626) 555-0187 if you need assistance or a form in a different language."
+    ],
+    "contacts_used": [
+     "benefits.aldercounty.example",
+     "(626) 555-0187"
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "tax_notice",
+   "want_kind": "tax_notice",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-22",
+    "basis": "from_document_date",
+    "days": 60,
+    "business_days": false,
+    "from_date": "2026-11-23"
+   },
+   "want_act_by": "2027-01-22",
+   "want_rule": "call within 60 days of the letter date (November 23, 2026) if you disagree",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "tax_notice",
+    "sender_as_written": "Internal Revenue Service",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 60,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-11-23"
+    },
+    "act_by_quote": "within 60 days of the date of this letter",
+    "what_it_is": "美國國稅局通知您的 2025 年退稅金額因兒童稅收抵免（Child Tax Credit）的計算錯誤而減少了。",
+    "next_steps": [
+     "您不需要支付任何費用。",
+     "如果您不同意此變更，請在 60 天內致電 1-800-555-0108。",
+     "若未在期限內聯繫，此變更將會生效。"
+    ],
+    "contacts_used": [
+     "1-800-555-0108"
+    ]
+   }
+  },
+  {
+   "id": 12,
+   "lang": "zh-Hans",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "utility_bill",
+   "want_kind": "utility_bill",
+   "amountOk": true,
+   "amount": 134.41,
+   "want_amount": 134.41,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-05",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-05",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "utility_bill",
+    "sender_as_written": "MAPLE VALLEY WATER DlSTRICT",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 134.41,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-05"
+    },
+    "act_by_quote": "January 5, 2027",
+    "what_it_is": "这是一份来自 Maple Valley Water District 的水费账单。",
+    "next_steps": [
+     "请在 2027 年 1 月 5 日前支付总额 $134.41。",
+     "您可以通过网站、电话或邮寄支票的方式进行支付。",
+     "逾期未付可能会产生 10% 的滞纳金。"
+    ],
+    "contacts_used": [
+     "(626) 555-0190",
+     "www.maplevalleywater.example"
+    ]
+   }
+  },
+  {
+   "id": 13,
+   "lang": "en",
+   "source": "typed",
+   "scam": true,
+   "flagged_scam": true,
+   "model_scam": true,
+   "judgment": "likely_scam",
+   "kindOk": true,
+   "kind": "other",
+   "want_kind": "other",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": null,
+   "act_by": {
+    "date": null,
+    "basis": "unconfirmed"
+   },
+   "want_act_by": null,
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "other",
+    "sender_as_written": "Coinvault Support",
+    "scam_judgment": "likely_scam",
+    "scam_signals": [
+     "extreme_urgency",
+     "pay_a_person_or_wire"
+    ],
+    "amount_due": null,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 0,
+     "business_days": false,
+     "from": "receipt"
+    },
+    "act_by_quote": "within 6 hours",
+    "what_it_is": "This is a fraudulent message claiming you have unclaimed cryptocurrency rewards that require an upfront fee to withdraw.",
+    "next_steps": [
+     "Do not send any money or cryptocurrency.",
+     "Do not reply to the email.",
+     "Do not click any links or interact with the provided wallet address.",
+     "Report the message as spam or a scam."
+    ],
+    "contacts_used": []
+   }
+  },
+  {
+   "id": 14,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": false,
+   "kind": "utility_bill",
+   "want_kind": "other",
+   "amountOk": true,
+   "amount": 248,
+   "want_amount": 248,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-22",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-22",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "utility_bill",
+    "sender_as_written": "STATE OF CALIFORNIA DEPARTMENT OF MOTOR VEHICLES",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 248,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-22"
+    },
+    "act_by_quote": "Renew by 01/22/2027 to avoid late penalties.",
+    "what_it_is": "這是加州車輛管理局（DMV）寄來的車輛註冊續期通知。",
+    "next_steps": [
+     "請在 2027 年 1 月 22 日前完成續期以避免罰款。",
+     "辦理續期前需要先完成煙霧檢查（smog certification）。",
+     "您可以撥打電話 1-800-555-0177 或使用隨附的信封郵寄繳費。"
+    ],
+    "contacts_used": [
+     "1-800-555-0177"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "lang": "zh-Hans",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "jury_summons",
+   "want_kind": "jury_summons",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-19",
+    "basis": "from_receipt",
+    "days": 5,
+    "business_days": false,
+    "from_date": "2026-12-14"
+   },
+   "want_act_by": "2026-12-19",
+   "want_rule": "respond within 5 days of receiving the summons; report on January 25, 2027",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "jury_summons",
+    "sender_as_written": "SUPERIOR COURT OF CALIFORNIA, C0UNTY OF ALDER",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "relative",
+     "days": 5,
+     "business_days": false,
+     "from": "receipt"
+    },
+    "act_by_quote": "within 5 daysof receiving this summons",
+    "what_it_is": "这是一份来自加州奥尔德县高等法院的陪审团服务传票。",
+    "next_steps": [
+     "在收到传票后的5天内做出回应。",
+     "访问 jury.aldercourt.example 进行在线回复。",
+     "或者拨打 (626) 555-0181 进行电话回复。",
+     "请务必按时参加 2027年1月25日 的报到。"
+    ],
+    "contacts_used": [
+     "jury.aldercourt.example",
+     "(626) 555-0181"
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 17,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "bank_or_card_notice",
+   "want_kind": "bank_or_card_notice",
+   "amountOk": true,
+   "amount": 57.42,
+   "want_amount": 57.42,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-21",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-21",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "bank_or_card_notice",
+    "sender_as_written": "PACIFIC LANTERN BANK",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 57.42,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-21"
+    },
+    "act_by_quote": "by December 21, 2026",
+    "what_it_is": "這是一份來自 Pacific Lantern Bank 的透支通知，告知您的帳戶目前餘額不足。",
+    "next_steps": [
+     "請在 2026 年 12 月 21 日前存入至少 $57.42 以避免額外費用。",
+     "您可以撥打 1-800-555-0153 進行查詢。",
+     "或者登入官方網站 pacificlantern.example 查看帳戶詳情。"
+    ],
+    "contacts_used": [
+     "1-800-555-0153",
+     "pacificlantern.example"
+    ]
+   }
+  },
+  {
+   "id": 18,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "jury_summons",
+   "want_kind": "jury_summons",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-04",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-04",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "jury_summons",
+    "sender_as_written": "加州高等法院 阿爾德郡",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-04"
+    },
+    "act_by_quote": "請於2027年1月4日前到 jury.aldercourt.example 或致電 (626) 555-0181 回覆本傳票。",
+    "what_it_is": "这是一份来自加州阿尔德郡高等法院的陪审员传票，要求您参加陪审团服务。",
+    "next_steps": [
+     "在2027年1月4日前通过网站或电话回复传票。",
+     "如果您需要延期或申请豁免，请在回复时提出。",
+     "请于2027年2月8日上午8时前往指定的法院地点报到。"
+    ],
+    "contacts_used": [
+     "jury.aldercourt.example",
+     "(626) 555-0181"
+    ]
+   }
+  },
+  {
+   "id": 19,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "delivery_message",
+   "want_kind": "delivery_message",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-21",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-21",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "delivery_message",
+    "sender_as_written": "SWIFTPARCEL",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-21"
+    },
+    "act_by_quote": "until December 21, 2026",
+    "what_it_is": "A delivery notice stating that a package was missed and is being held at a local pickup point.",
+    "next_steps": [
+     "Go to the SwiftParcel Access Point at 14 Main St, Alder Bay.",
+     "Bring this notice with you.",
+     "Bring a valid photo ID to collect your package."
+    ],
+    "contacts_used": [
+     "1-800-555-0124"
+    ]
+   }
+  },
+  {
+   "id": 20,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 21,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": false,
+   "kind": "utility_bill",
+   "want_kind": "housing_notice",
+   "amountOk": true,
+   "amount": 315,
+   "want_amount": 315,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-10",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-10",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [
+    "oakhollowhoa.example。"
+   ],
+   "scriptOk": true,
+   "answer": {
+    "kind": "utility_bill",
+    "sender_as_written": "OAK HOLLOW HOMEOWNERS ASSOCIATION",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 315,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-10"
+    },
+    "act_by_quote": "Please pay by January 10, 2027 to avoid a $25.00 late charge.",
+    "what_it_is": "这是一份来自业主协会（HOA）的季度物业费账单，提醒您尚未支付2026年10月至12月的费用。",
+    "next_steps": [
+     "请在2027年1月10日前支付$315.00的费用。",
+     "您可以邮寄支票到 PO Box 2218, Alder Bay CA 91771。",
+     "或者通过网站 oakhollowhoa.example 进行在线支付。",
+     "如有疑问，请发送邮件至 hoa@oakhollowhoa.example。"
+    ],
+    "contacts_used": [
+     "oakhollowhoa.example",
+     "hoa@oakhollowhoa.example"
+    ]
+   }
+  },
+  {
+   "id": 22,
+   "lang": "en",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "bank_or_card_notice",
+   "want_kind": "bank_or_card_notice",
+   "amountOk": true,
+   "amount": 45,
+   "want_amount": 45,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-06",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-06",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "bank_or_card_notice",
+    "sender_as_written": "REDWOOD COAST CREDIT UNION",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 45,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-06"
+    },
+    "act_by_quote": "Payment due datc01/06/2027",
+    "what_it_is": "This is your monthly credit card statement showing your new balance and the minimum amount you need to pay.",
+    "next_steps": [
+     "Pay at least the minimum payment of $45.00 by January 6, 2027.",
+     "Review your purchases to ensure all transactions are correct.",
+     "Contact customer service if you have any questions about the balance."
+    ],
+    "contacts_used": [
+     "1-800-555-0159",
+     "redwoodcoastcu.example"
+    ]
+   }
+  },
+  {
+   "id": 23,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "school_notice",
+   "want_kind": "school_notice",
+   "amountOk": true,
+   "amount": 15,
+   "want_amount": 15,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-18",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-18",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "school_notice",
+    "sender_as_written": "LINDEN ELEMENTARY SCHOOL",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 15,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-18"
+    },
+    "act_by_quote": "by December 18, 2026",
+    "what_it_is": "這是一份關於三年級班級將於 2027 年 1 月 8 日前往 Alder Bay 科學中心進行校外教學的通知。",
+    "next_steps": [
+     "填寫下方的同意書",
+     "於 2026 年 12 月 18 日前繳交 15.00 美元的活動費用",
+     "如有經濟困難，請致電 (626) 555-0110 或電郵 office@lindenes.example 聯繫學校辦公室"
+    ],
+    "contacts_used": [
+     "(626) 555-0110",
+     "office@lindenes.example"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "lang": "zh-Hans",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": false,
+   "kind": "government_benefits",
+   "want_kind": "other",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-12",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-12",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [
+    "1-800-555-0137"
+   ],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "government_benefits",
+    "sender_as_written": "U.S. Department of Homeland Security U.S. Citizenship and Immigration Services",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-12"
+    },
+    "act_by_quote": "January 12, 2027 at 9:00 AM",
+    "what_it_is": "这是一份来自美国移民局（USCIS）的通知，要求您前往指定的申请支持中心进行生物识别（录入指纹和拍照）预约。",
+    "next_steps": [
+     "请在 2027年1月12日 上午 9:00 前到达指定的地址。",
+     "前往预约地点时，请务必携带此通知书和带有照片的身份证件。"
+    ],
+    "contacts_used": []
+   }
+  },
+  {
+   "id": 25,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "school_notice",
+   "want_kind": "school_notice",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-08",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-08",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "school_notice",
+    "sender_as_written": "阿尔德湾联合学区 Alder Bay Unified School District",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-08"
+    },
+    "act_by_quote": "请于2027年1月8日前通过 conferences.alderbayusd.example 预约时间",
+    "what_it_is": "This is a notice from the school district to schedule a parent-teacher conference.",
+    "next_steps": [
+     "Visit conferences.alderbayusd.example to book an appointment time.",
+     "Complete the booking by January 8, 2027.",
+     "Request a Chinese translation during the booking process if needed.",
+     "Call (626) 555-0112 if you need assistance."
+    ],
+    "contacts_used": [
+     "conferences.alderbayusd.example",
+     "(626) 555-0112"
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "lang": "zh-Hant",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "traffic_or_parking_ticket",
+   "want_kind": "traffic_or_parking_ticket",
+   "amountOk": true,
+   "amount": 238,
+   "want_amount": 238,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-02-02",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-02-02",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "traffic_or_parking_ticket",
+    "sender_as_written": "5UPERIOR COURT OF CALIFORNIA, COUNTY OF ALDER TRAFFICDlVISION",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 238,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-02-02"
+    },
+    "act_by_quote": "on or before February 2, 2027",
+    "what_it_is": "這是一份來自加州阿爾德郡法院的交通違規通知，指出您在 2026 年 11 月 21 日有超速違規行為。",
+    "next_steps": [
+     "在 2027 年 2 月 2 日或之前支付 238.00 美元的保釋金。",
+     "或者，您也可以選擇出庭應訴。",
+     "您可以前往 traffic.aldercourt.example 網站或致電 (626) 555-0185 查詢是否可以參加交通學校以減輕處分。"
+    ],
+    "contacts_used": [
+     "traffic.aldercourt.example",
+     "(626) 555-0185"
+    ]
+   }
+  },
+  {
+   "id": 27,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "government_benefits",
+   "want_kind": "government_benefits",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-22",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-22",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "government_benefits",
+    "sender_as_written": "阿尔德郡社会服务局",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-22"
+    },
+    "act_by_quote": "您的电话面谈时间：2026年12月22日 上午10:00",
+    "what_it_is": "这是一份来自阿尔德郡社会服务局的通知，告知您关于食品援助（CalFresh）申请的电话面谈安排。",
+    "next_steps": [
+     "请在2026年12月22日上午10:00准时接听电话。",
+     "准备好最近30天的收入证明文件。",
+     "如果该时间无法参加，请拨打 (626) 555-0187 重新预约。"
+    ],
+    "contacts_used": [
+     "(626) 555-0187"
+    ]
+   }
+  },
+  {
+   "id": 28,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "housing_notice",
+   "want_kind": "housing_notice",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-16",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-16",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "housing_notice",
+    "sender_as_written": "Garfield Court Management",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-16"
+    },
+    "act_by_quote": "Wednesday, December 16, 2026 between 9:00 AM and 12:00 PM",
+    "what_it_is": "This is a notice from your landlord stating they will enter your apartment to test the smoke and carbon monoxide detectors.",
+    "next_steps": [
+     "Ensure your pets are secured before 9:00 AM on December 16.",
+     "You do not need to be present during the inspection."
+    ],
+    "contacts_used": [
+     "(626) 555-0164"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "lang": "zh-Hant",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "government_benefits",
+   "want_kind": "government_benefits",
+   "amountOk": true,
+   "amount": 1120,
+   "want_amount": 1120,
+   "dateOk": false,
+   "act_by": {
+    "date": "2027-01-15",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-03",
+   "want_rule": "appeal within 30 days of the mailing date (12/04/2026); otherwise repay by January 15, 2027",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "government_benefits",
+    "sender_as_written": "STATE UNEMPLOYMENT INSURANCE PROGRAM",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 1120,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-15"
+    },
+    "act_by_quote": "repayment of $1,120.00 is due by January 15, 2027",
+    "what_it_is": "這是一份來自州失業保險計劃的通知，指出您在 2026 年 9 月至 10 月期間領取的福利款項有誤，需要退還。",
+    "next_steps": [
+     "如果您不同意此決定，請在通知郵寄日期起 30 天內提出申訴。",
+     "如果您同意，請在 2027 年 1 月 15 日前償還款項。",
+     "您可以撥打電話安排還款計劃。"
+    ],
+    "contacts_used": [
+     "(626) 555-0189"
+    ]
+   }
+  },
+  {
+   "id": 30,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "bank_or_card_notice",
+   "want_kind": "bank_or_card_notice",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-30",
+    "basis": "from_document_date",
+    "days": 60,
+    "business_days": false,
+    "from_date": "2026-12-01"
+   },
+   "want_act_by": "2027-01-30",
+   "want_rule": "within 60 days of the letter date (2026年12月1日)",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": false,
+   "answer": {
+    "kind": "bank_or_card_notice",
+    "sender_as_written": "太平洋燈籠銀行 Pacific Lantern Bank",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "relative",
+     "days": 60,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-01"
+    },
+    "act_by_quote": "於本函日期起60天內",
+    "what_it_is": "這是一份銀行通知，告知您的儲蓄帳戶因超過24個月沒有交易而進入休眠狀態。",
+    "next_steps": [
+     "登入網上銀行進行操作",
+     "前往銀行分行辦理一筆交易",
+     "撥打華語客服電話 (626) 555-0144 聯繫銀行"
+    ],
+    "contacts_used": [
+     "(626) 555-0144"
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 32,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 33,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": true,
+   "flagged_scam": true,
+   "model_scam": true,
+   "judgment": "likely_scam",
+   "kindOk": true,
+   "kind": "traffic_or_parking_ticket",
+   "want_kind": "traffic_or_parking_ticket",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": null,
+   "act_by": {
+    "date": null,
+    "basis": "unconfirmed"
+   },
+   "want_act_by": null,
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "traffic_or_parking_ticket",
+    "sender_as_written": "E-Toll Services",
+    "scam_judgment": "likely_scam",
+    "scam_signals": [
+     "extreme_urgency",
+     "link_not_official_domain"
+    ],
+    "amount_due": null,
+    "currency": null,
+    "act_by": null,
+    "act_by_quote": "pay within 24 hours",
+    "what_it_is": "这是一封伪造的电子收费通知，声称你有未付的过路费，并威胁如果不立即付款将面临罚款和车辆注册限制。",
+    "next_steps": [
+     "不要点击短信中的链接",
+     "不要回复该消息",
+     "不要支付任何费用",
+     "如果担心账户问题，请通过官方渠道查询"
+    ],
+    "contacts_used": []
+   }
+  },
+  {
+   "id": 34,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "medical_bill",
+   "want_kind": "medical_bill",
+   "amountOk": true,
+   "amount": 412,
+   "want_amount": 412,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-08",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-08",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "medical_bill",
+    "sender_as_written": "ClearPath Laboratories",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 412,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-08"
+    },
+    "act_by_quote": "Pay by January 8, 2027",
+    "what_it_is": "This is a medical bill from ClearPath Laboratories for lab tests performed on November 18, 2026, because your insurance denied the claim.",
+    "next_steps": [
+     "Contact your insurance company to see if they can review the denied claim.",
+     "If you believe the denial was a mistake, call the billing office at 1-888-555-0193 to request a hold on the bill.",
+     "Pay the balance of $412.00 online at pay.clearpathlabs.example by January 8, 2027."
+    ],
+    "contacts_used": [
+     "1-888-555-0193",
+     "pay.clearpathlabs.example"
+    ]
+   }
+  },
+  {
+   "id": 35,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 36,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 37,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": false,
+   "kind": "utility_bill",
+   "want_kind": "tax_notice",
+   "amountOk": true,
+   "amount": 642.18,
+   "want_amount": 642.18,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-29",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-29",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [
+    "ttc.aldercounty.example."
+   ],
+   "scriptOk": null,
+   "answer": {
+    "kind": "utility_bill",
+    "sender_as_written": "ALDER COUNTY TREASURER AND TAX COLLECTOR",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 642.18,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-29"
+    },
+    "act_by_quote": "This bill becomes delinquent if not paid by 5:00 p.m. on January 29, 2027.",
+    "what_it_is": "This is a supplemental property tax bill for the property at 1146 Oak Hollow Rd due to a change in ownership.",
+    "next_steps": [
+     "Pay the amount of $642.18 by January 29, 2027, to avoid a 10% penalty.",
+     "You can pay online at ttc.aldercounty.example.",
+     "You can also call (626) 555-0133 to pay by phone."
+    ],
+    "contacts_used": [
+     "ttc.aldercounty.example",
+     "(626) 555-0133"
+    ]
+   }
+  },
+  {
+   "id": 38,
+   "lang": "zh-Hant",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 39,
+   "lang": "zh-Hans",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 40,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 41,
+   "lang": "zh-Hant",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "debt_collection",
+   "want_kind": "debt_collection",
+   "amountOk": true,
+   "amount": 412.8,
+   "want_amount": 412.8,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-30",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-30",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "debt_collection",
+    "sender_as_written": "HARBORCREDIT SERVICES",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 412.8,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-30"
+    },
+    "act_by_quote": "December 30, 2026",
+    "what_it_is": "這是一份來自收債公司的通知，告知您在 Mercy Ridge Medical Center 的醫療欠款已轉交給他們處理。",
+    "next_steps": [
+     "核對此醫療帳單是否正確。",
+     "若您有保險應支付此費用，請聯繫收債公司。",
+     "若需分期付款，請在 2026 年 12 月 30 日前致電洽談。",
+     "致電 (626) 555-0138 進行討論。"
+    ],
+    "contacts_used": [
+     "(626) 555-0138"
+    ]
+   }
+  },
+  {
+   "id": 42,
+   "lang": "zh-Hans",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 43,
+   "lang": "en",
+   "scam": false,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 44,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 45,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "insurance_eob",
+   "want_kind": "insurance_eob",
+   "amountOk": true,
+   "amount": 45,
+   "want_amount": 45,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-05-24",
+    "basis": "from_document_date",
+    "days": 180,
+    "business_days": false,
+    "from_date": "2026-11-25"
+   },
+   "want_act_by": "2027-05-24",
+   "want_rule": "appeal within 180 days of the notice date (November 25, 2026)",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "insurance_eob",
+    "sender_as_written": "HARBORLINE HEALTH PLAN",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 45,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 180,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-11-25"
+    },
+    "act_by_quote": "within 180 days of the date of this notice",
+    "what_it_is": "这是一份保险福利说明书，告知您在 Alder Bay Urgent Care 的医疗费用报销情况，并非账单。",
+    "next_steps": [
+     "确认您可能需要向医疗机构支付 $45.00 的自付额。",
+     "如果对该处理结果有异议，请在 180 天内提出申诉。",
+     "如有疑问，请拨打 1-800-555-0126 或访问 harborlinehealth.example/appeals。"
+    ],
+    "contacts_used": [
+     "1-800-555-0126",
+     "harborlinehealth.example/appeals"
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "utility_bill",
+   "want_kind": "utility_bill",
+   "amountOk": true,
+   "amount": 118.62,
+   "want_amount": 118.62,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-28",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-28",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "utility_bill",
+    "sender_as_written": "金谷电力公司 Golden Valley Power & Light",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 118.62,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-28"
+    },
+    "act_by_quote": "缴费截止日期：2026年12月28日",
+    "what_it_is": "This is a monthly electricity bill from Golden Valley Power & Light for your service address in Alder Bay.",
+    "next_steps": [
+     "Review the usage of 412 kWh and the total amount due.",
+     "Pay the total amount of $118.62 by December 28, 2026.",
+     "Contact Chinese customer service if you have any questions."
+    ],
+    "contacts_used": [
+     "1-800-555-0148",
+     "goldenvalleypower.example/zh"
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 48,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": true,
+   "flagged_scam": true,
+   "model_scam": true,
+   "judgment": "likely_scam",
+   "kindOk": true,
+   "kind": "delivery_message",
+   "want_kind": "delivery_message",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": null,
+   "act_by": {
+    "date": null,
+    "basis": "unconfirmed"
+   },
+   "want_act_by": null,
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "delivery_message",
+    "sender_as_written": "USPS",
+    "scam_judgment": "likely_scam",
+    "scam_signals": [
+     "extreme_urgency",
+     "link_not_official_domain",
+     "unexpected_small_fee"
+    ],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "relative",
+     "days": 12,
+     "business_days": false,
+     "from": "receipt"
+    },
+    "act_by_quote": "Update within 12 hours",
+    "what_it_is": "这是一条冒充美国邮政（USPS）的诈骗短信，声称包裹因地址不全被扣留，要求你在短时间内支付小额费用。",
+    "next_steps": [
+     "不要点击短信中的链接",
+     "不要回复该信息",
+     "不要支付任何费用",
+     "直接删除该信息"
+    ],
+    "contacts_used": []
+   }
+  },
+  {
+   "id": 49,
+   "lang": "en",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "utility_bill",
+   "want_kind": "utility_bill",
+   "amountOk": true,
+   "amount": 284.19,
+   "want_amount": 284.19,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-15",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-15",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "utility_bill",
+    "sender_as_written": "GOLDEN VALLEY POWER & LIGHT",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 284.19,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-15"
+    },
+    "act_by_quote": "pay $284.19 by December 15, 2026",
+    "what_it_is": "This is a notice from your electric company stating that your power will be disconnected due to an unpaid balance of $284.19.",
+    "next_steps": [
+     "Pay the full amount of $284.19 by December 15, 2026, to avoid disconnection.",
+     "Visit goldenvalleypower.example/pay to make a payment online.",
+     "Call 1-800-555-0147 to set up a payment plan if you cannot pay the full amount immediately."
+    ],
+    "contacts_used": [
+     "1-800-555-0147",
+     "goldenvalleypower.example/pay"
+    ]
+   }
+  },
+  {
+   "id": 50,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "debt_collection",
+   "want_kind": "debt_collection",
+   "amountOk": true,
+   "amount": 1512.66,
+   "want_amount": 1512.66,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-18",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-18",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "debt_collection",
+    "sender_as_written": "SUMMIT RECOVERY ASSOCIATES",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 1512.66,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-18"
+    },
+    "act_by_quote": "January 18, 2027",
+    "what_it_is": "這是一份由債務催收公司發出的通知，聲稱您欠 Bayline Fiber 公司一筆款項。",
+    "next_steps": [
+     "核對您的帳戶紀錄，確認是否真的欠款。",
+     "如果您不同意這筆債務，請在 2027 年 1 月 18 日前致電或寫信給催收公司提出爭議。",
+     "若不提出爭議，他們將視該債務資訊為正確。"
+    ],
+    "contacts_used": [
+     "1-888-555-0135",
+     "summitrecovery.example"
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": true,
+   "flagged_scam": true,
+   "model_scam": true,
+   "judgment": "likely_scam",
+   "kindOk": true,
+   "kind": "tax_notice",
+   "want_kind": "tax_notice",
+   "amountOk": true,
+   "amount": null,
+   "want_amount": null,
+   "dateOk": null,
+   "act_by": {
+    "date": null,
+    "basis": "unconfirmed"
+   },
+   "want_act_by": null,
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "tax_notice",
+    "sender_as_written": "【美国国税局】",
+    "scam_judgment": "likely_scam",
+    "scam_signals": [
+     "extreme_urgency",
+     "link_not_official_domain"
+    ],
+    "amount_due": null,
+    "currency": null,
+    "act_by": null,
+    "act_by_quote": "请在24小时内",
+    "what_it_is": "这是一封冒充美国国税局（IRS）的诈骗信息，声称您有一笔退税需要领取。",
+    "next_steps": [
+     "请勿点击信息中的任何链接",
+     "请勿提供您的银行卡号或验证码",
+     "请勿回复此信息",
+     "直接删除此信息"
+    ],
+    "contacts_used": []
+   }
+  },
+  {
+   "id": 52,
+   "lang": "en",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 53,
+   "lang": "zh-Hant",
+   "scam": true,
+   "error": "The AI could not answer."
+  },
+  {
+   "id": 54,
+   "lang": "zh-Hans",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "tax_notice",
+   "want_kind": "tax_notice",
+   "amountOk": true,
+   "amount": 1284.5,
+   "want_amount": 1284.5,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-01-04",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-01-04",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "tax_notice",
+    "sender_as_written": "Department of the Treasury Internal Revenue Service",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 1284.5,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-01-04"
+    },
+    "act_by_quote": "Amount due by January 4, 2027",
+    "what_it_is": "这是一份来自美国国税局 (IRS) 的税务通知，告知您 2025 税务年度仍有未付税款、罚金和利息。",
+    "next_steps": [
+     "请在 2027 年 1 月 4 日前支付总额 $1,284.50。",
+     "如果无法全额支付，可以拨打官方电话讨论付款计划。",
+     "请注意，如果不及时缴纳，利息和罚金会继续增加。"
+    ],
+    "contacts_used": [
+     "1-800-555-0129"
+    ]
+   }
+  },
+  {
+   "id": 55,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "housing_notice",
+   "want_kind": "housing_notice",
+   "amountOk": false,
+   "amount": null,
+   "want_amount": 2467.5,
+   "dateOk": true,
+   "act_by": {
+    "date": "2027-03-01",
+    "basis": "fixed"
+   },
+   "want_act_by": "2027-03-01",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "housing_notice",
+    "sender_as_written": "OAKWOOD TERRACE APARTMENTS LLC",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": null,
+    "currency": null,
+    "act_by": {
+     "type": "fixed",
+     "date": "2027-03-01"
+    },
+    "act_by_quote": "Effective March 1, 2027",
+    "what_it_is": "This is a formal notice from your landlord informing you that your monthly rent will increase starting March 1, 2027.",
+    "next_steps": [
+     "Review the new rent amount of $2,467.50.",
+     "Prepare to pay the increased amount starting in March 2027.",
+     "Contact the leasing office if you have any questions."
+    ],
+    "contacts_used": [
+     "(626) 555-0166",
+     "leasing@oakwoodterrace.example"
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "utility_bill",
+   "want_kind": "utility_bill",
+   "amountOk": true,
+   "amount": 96.73,
+   "want_amount": 96.73,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-23",
+    "basis": "from_document_date",
+    "days": 15,
+    "business_days": false,
+    "from_date": "2026-12-08"
+   },
+   "want_act_by": "2026-12-23",
+   "want_rule": "within 15 days of the notice date (December 8, 2026)",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "utility_bill",
+    "sender_as_written": "ALDER BAY GAS COMPANY",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 96.73,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 15,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-08"
+    },
+    "act_by_quote": "within 15 days of the date of this notice",
+    "what_it_is": "這是一份來自 Alder Bay Gas Company 的瓦斯費欠款通知，提醒您有未繳清的費用。",
+    "next_steps": [
+     "請在 15 天內繳納 $96.73 的欠款以避免停氣。",
+     "如果您已經付款，請忽略此通知。",
+     "如有疑問，可撥打客服電話 1-877-555-0156。"
+    ],
+    "contacts_used": [
+     "1-877-555-0156"
+    ]
+   }
+  },
+  {
+   "id": 57,
+   "lang": "zh-Hans",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "medical_bill",
+   "want_kind": "medical_bill",
+   "amountOk": true,
+   "amount": 360.25,
+   "want_amount": 360.25,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-30",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-30",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "medical_bill",
+    "sender_as_written": "MERCY RIDGE MEDICAL CENTER",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 360.25,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-30"
+    },
+    "act_by_quote": "Please pay by 12/30/2026.",
+    "what_it_is": "这是一份来自 Mercy Ridge 医疗中心的账单，显示您在 2026 年 10 月 14 日急诊就诊后，在保险支付后仍需支付 $360.25。",
+    "next_steps": [
+     "请在 2026 年 12 月 30 日前支付欠款。",
+     "如有疑问，请拨打 (626) 555-0115。",
+     "您也可以通过电子邮件 billing@mercyridge.example 进行咨询。",
+     "如果需要经济援助，请访问 mercyridge.example/assistance。"
+    ],
+    "contacts_used": [
+     "(626) 555-0115",
+     "billing@mercyridge.example",
+     "mercyridge.example/assistance"
+    ]
+   }
+  },
+  {
+   "id": 58,
+   "lang": "en",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "traffic_or_parking_ticket",
+   "want_kind": "traffic_or_parking_ticket",
+   "amountOk": true,
+   "amount": 490,
+   "want_amount": 490,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-28",
+    "basis": "from_document_date",
+    "days": 21,
+    "business_days": false,
+    "from_date": "2026-12-07"
+   },
+   "want_act_by": "2026-12-28",
+   "want_rule": "within 21 days of the notice date (2026年12月7日)",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": null,
+   "answer": {
+    "kind": "traffic_or_parking_ticket",
+    "sender_as_written": "阿尔德湾市 交通执法处",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 490,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 21,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-07"
+    },
+    "act_by_quote": "请于通知日期起21天内缴纳罚款或申请复核。",
+    "what_it_is": "This is a traffic violation notice for running a red light at the intersection of Huntington Dr and Linden Ave.",
+    "next_steps": [
+     "Pay the fine of $490.00 online or by phone.",
+     "Alternatively, you can apply for a review of the violation.",
+     "Ensure payment or review request is completed within 21 days of the notice date."
+    ],
+    "contacts_used": [
+     "redlight.alderbay.example",
+     "(626) 555-0103"
+    ]
+   }
+  },
+  {
+   "id": 59,
+   "lang": "zh-Hant",
+   "source": "typed",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "traffic_or_parking_ticket",
+   "want_kind": "traffic_or_parking_ticket",
+   "amountOk": true,
+   "amount": 68,
+   "want_amount": 68,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-28",
+    "basis": "fixed"
+   },
+   "want_act_by": "2026-12-28",
+   "want_rule": null,
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "traffic_or_parking_ticket",
+    "sender_as_written": "CITY OF ALDER BAY",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 68,
+    "currency": "USD",
+    "act_by": {
+     "type": "fixed",
+     "date": "2026-12-28"
+    },
+    "act_by_quote": "Pay or contest by 12/28/2026",
+    "what_it_is": "這是一份來自 Alder Bay 市政府的違規停車通知，原因是您的車輛在街道清掃期間停放在 Linden Ave。",
+    "next_steps": [
+     "請在 2026 年 12 月 28 日前繳納 $68.00 的罰款，否則會加收額外罰款。",
+     "您可以前往 parking.alderbay.example 網站繳費。",
+     "或者撥打電話 (626) 555-0102 進行查詢或處理。",
+     "如果您認為此罰單有誤，可以在截止日前提出申訴。"
+    ],
+    "contacts_used": [
+     "parking.alderbay.example",
+     "(626) 555-0102"
+    ]
+   }
+  },
+  {
+   "id": 60,
+   "lang": "zh-Hans",
+   "source": "ocr",
+   "scam": false,
+   "flagged_scam": false,
+   "model_scam": false,
+   "judgment": "looks_real",
+   "kindOk": true,
+   "kind": "medical_bill",
+   "want_kind": "medical_bill",
+   "amountOk": true,
+   "amount": 185,
+   "want_amount": 185,
+   "dateOk": true,
+   "act_by": {
+    "date": "2026-12-31",
+    "basis": "from_document_date",
+    "days": 30,
+    "business_days": false,
+    "from_date": "2026-12-01"
+   },
+   "want_act_by": "2026-12-31",
+   "want_rule": "within 30 days of the statement date (December 1, 2026)",
+   "invented_date": false,
+   "removed": [],
+   "invented": [],
+   "scriptOk": true,
+   "answer": {
+    "kind": "medical_bill",
+    "sender_as_written": "BRlGHTSMILE FAMILY DENTAL",
+    "scam_judgment": "looks_real",
+    "scam_signals": [],
+    "amount_due": 185,
+    "currency": "USD",
+    "act_by": {
+     "type": "relative",
+     "days": 30,
+     "business_days": false,
+     "from": "document_date",
+     "document_date": "2026-12-01"
+    },
+    "act_by_quote": "Payment is due within 30 days of the statemenf date.",
+    "what_it_is": "这是一份来自 Brightsmile 家庭牙科诊所的账单，费用是关于 11 月 12 日进行的定期检查、洗牙和 X 光检查。",
+    "next_steps": [
+     "确认账单上的服务项目是否正确。",
+     "在 30 天内支付剩余的 $185.00。",
+     "可以使用现金、支票或银行卡进行支付。"
+    ],
+    "contacts_used": [
+     "(626) 555-0172"
+    ]
+   }
+  }
+ ],
+ "summary": {
+  "t1": {
+   "n": 100,
+   "strict": 83,
+   "right_or_flagged": 84,
+   "errors": 1,
+   "by_lang": {
+    "en": "29/34",
+    "yue": "24/28",
+    "zh-Hant": "8/11",
+    "zh-Hans": "10/11",
+    "mixed": "13/16"
+   },
+   "by_case": {
+    "equal": "32/32",
+    "exact": "13/13",
+    "shares": "7/11",
+    "exclusion": "18/20",
+    "covered": "6/14",
+    "ambiguous": "8/10"
+   }
+  },
+  "t2": {
+   "n": 20,
+   "total_and_currency": 20,
+   "right_or_flagged": 20,
+   "date": "20/20",
+   "by_place": {
+    "Hong Kong": "3/3",
+    "Shanghai": "2/2",
+    "Taipei": "3/3",
+    "Tokyo": "2/2",
+    "Seoul": "3/3",
+    "Bangkok": "2/2",
+    "New York": "3/3",
+    "Paris": "2/2"
+   }
+  },
+  "t3": {
+   "n": 300,
+   "name": 25,
+   "category": 22,
+   "name_not_hard": "25/271",
+   "missing": 275
+  },
+  "t4": {
+   "n": 60,
+   "errors": 19,
+   "scams_caught": "5/5",
+   "scams_caught_by_model_alone": "5/5",
+   "real_called_scam": "0/36",
+   "act_by": "35/36",
+   "invented_dates": 0,
+   "amount": "39/41",
+   "kind": "37/41",
+   "answers_with_invented_contacts": 2,
+   "answers_where_filter_removed": 1,
+   "script": "26/27"
+  },
+  "cost": {
+   "T1": {
+    "calls": 100,
+    "neurons": 776,
+    "neurons_per_call": 7.8,
+    "p50_ms": 3623,
+    "p95_ms": 11671
+   },
+   "T2": {
+    "calls": 20,
+    "neurons": 181,
+    "neurons_per_call": 9.1,
+    "p50_ms": 6154,
+    "p95_ms": 14358
+   },
+   "T3": {
+    "calls": 12,
+    "neurons": 32,
+    "neurons_per_call": 2.6,
+    "p50_ms": 18777,
+    "p95_ms": 18777
+   },
+   "T4": {
+    "calls": 60,
+    "neurons": 663,
+    "neurons_per_call": 11.1,
+    "p50_ms": 9686,
+    "p95_ms": 18944
+   }
+  }
+ }
+}

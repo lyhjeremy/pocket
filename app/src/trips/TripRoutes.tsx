@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
-import { balances, type Transfer } from '@pocket/shared';
+import { balances, viewKeyFor, type Transfer } from '@pocket/shared';
 import { useI18n } from '../i18n';
 import { go } from '../lib/router';
 import { getMe, setMe } from '../lib/store';
-import { money, dateShort, dateLong } from '../lib/format';
+import { money, dateShort, dateLong, todayLocal } from '../lib/format';
+import { Avatar, BalanceBar } from '../ui/people';
 import { settleInWorker } from '../lib/settle';
 import { call, type TripData, type Expense } from '../lib/api';
 import { PageHead, Skeleton, Notice, CopyField, Busy, errorText, Toast } from '../ui/bits';
@@ -59,11 +60,31 @@ function TripView({ st }: { st: TripState }) {
   const name = (id: string) => d.members.find((m) => m.id === id)?.name ?? '?';
   const anyForeign = live.some((e) => e.currency !== d.trip.settle_currency);
   const daysLeft = Math.round((Date.parse(d.trip.delete_on) - Date.now()) / 86400000);
+  const idx = (id: string) => d.members.findIndex((m) => m.id === id);
+  const maxAbs = Math.max(0, ...[...bal.values()].map(Math.abs));
+  const costs = live.filter((e) => e.kind !== 'transfer');
+  const spent = costs.reduce((a, e) => a + e.settle_minor, 0);
+  // Newest first, one heading per day.
+  const days = useMemo(() => {
+    const out: { date: string; list: Expense[] }[] = [];
+    for (const e of [...live].sort((a, b) => b.date.localeCompare(a.date) || b.created_at.localeCompare(a.created_at))) {
+      const last = out[out.length - 1];
+      if (last && last.date === e.date) last.list.push(e);
+      else out.push({ date: e.date, list: [e] });
+    }
+    return out;
+  }, [live]);
+  const cap = (x: string) => x.charAt(0).toLocaleUpperCase() + x.slice(1);
 
   return (
     <>
       <PageHead title={d.trip.name} back={{ href: '#/trips', label: t('nav.trips') }}>
         {d.trip.place && <p>{d.trip.place}</p>}
+        <p className="trip-stats">
+          <span><b>{money(spent, d.trip.settle_currency, lang)}</b> {t('trip.stat_spent')}</span>
+          <span><b>{costs.length}</b> {t('trip.stat_costs', { n: costs.length }).replace(/^\S+\s*/, '')}</span>
+          <span><b>{d.members.length}</b> {t('trip.stat_people', { n: d.members.length }).replace(/^\S+\s*/, '')}</span>
+        </p>
       </PageHead>
       {st.changedByOther && (
         <Notice kind="ok" role="status">
@@ -80,11 +101,13 @@ function TripView({ st }: { st: TripState }) {
           {d.members.map((m) => {
             const v = bal.get(m.id) ?? 0;
             return (
-              <div className="bal" key={m.id}>
+              <div className="bal bal--bar" key={m.id}>
+                <Avatar name={m.name} index={idx(m.id)} />
                 <span className="bal-name">
-                  {m.name}{' '}
+                  {m.name}
                   <small>{v > 0 ? t('trip.owed', { amount: '' }).trim() : v < 0 ? t('trip.owes', { amount: '' }).trim() : t('trip.even')}</small>
                 </span>
+                <BalanceBar value={v} max={maxAbs} />
                 <span className={`bal-amt ${v > 0 ? 'pos' : v < 0 ? 'neg' : ''}`}>{v === 0 ? money(0, d.trip.settle_currency, lang) : money(Math.abs(v), d.trip.settle_currency, lang)}</span>
               </div>
             );
@@ -98,19 +121,23 @@ function TripView({ st }: { st: TripState }) {
         <a className="btn" href={`#/trips/${d.trip.id}/menu`}>{t('trip.menu')}</a>
       </div>
 
-      <section className="sheet" aria-label={t('trip.add')}>
+      <section className="sheet" aria-label={t('trip.costs')}>
         {live.length === 0 ? (
           <p>{t('trip.empty')}</p>
         ) : (
-          <ul className="list">
-            {live.map((e) => (
+          days.map((g) => (
+            <div key={g.date}>
+              <h3 className="day-head">{dateShort(g.date, lang)}</h3>
+              <ul className="list">
+            {g.list.map((e) => (
               <li key={e.id}>
                 <a className="item" href={`#/trips/${d.trip.id}/e/${e.id}`}>
+                  <Avatar name={name(e.payer_id)} index={idx(e.payer_id)} size="sm" />
                   <span className="grow">
-                    <span className="item-title">{e.description}</span>
+                    <span className="item-title">{cap(e.description)}</span>
                     <br />
                     <span className="item-sub">
-                      {dateShort(e.date, lang)}, {e.kind === 'transfer' ? t('trip.transfer', { from: name(e.payer_id), to: name(e.split[0]?.member_id) }) : t('trip.paid_by', { name: name(e.payer_id) })}
+                      {e.kind === 'transfer' ? t('trip.transfer', { from: name(e.payer_id), to: name(e.split[0]?.member_id) }) : t('trip.paid_by', { name: name(e.payer_id) })}
                     </span>
                   </span>
                   <span className="item-amt">
@@ -125,7 +152,9 @@ function TripView({ st }: { st: TripState }) {
                 </a>
               </li>
             ))}
-          </ul>
+              </ul>
+            </div>
+          ))
         )}
       </section>
       {anyForeign && <p className="help" style={{ marginTop: 'var(--space-md)' }}>{t('trip.ecb_line')}</p>}
@@ -137,7 +166,23 @@ function Share({ st }: { st: TripState }) {
   const { t } = useI18n();
   const d = st.data!;
   const base = `${location.origin}${location.pathname}`;
-  const viewKey = sessionStorage.getItem(`pocket.view.${d.trip.id}`);
+  const [viewKey, setViewKey] = useState<string | null>(() => sessionStorage.getItem(`pocket.view.${d.trip.id}`));
+  // Any editor can make the view link from the edit link. Trips made before keys were linked this way fail the check and show no view link.
+  useEffect(() => {
+    if (viewKey || !st.canEdit || !st.key) return;
+    let live = true;
+    viewKeyFor(st.key).then(async (k) => {
+      try {
+        await call(`/api/trips/${d.trip.id}`, { key: k });
+        if (live) setViewKey(k);
+      } catch {
+        /* an older trip: its view link is only in the tab that made it */
+      }
+    });
+    return () => {
+      live = false;
+    };
+  }, [viewKey, st.canEdit, st.key, d.trip.id]);
   return (
     <>
       <PageHead title={t('share.title', { name: d.trip.name })} back={{ href: `#/trips/${d.trip.id}`, label: d.trip.name }} />
@@ -285,13 +330,13 @@ function Settle({ st }: { st: TripState }) {
         key: st.key,
         body: {
           kind: 'transfer',
-          date: new Date().toISOString().slice(0, 10),
+          date: todayLocal(),
           description: t('settle.pays', { from: name(x.from), to: name(x.to) }),
           payer_id: x.from,
           amount_minor: x.amount_minor,
           currency: cur,
           rate: '1',
-          rate_date: new Date().toISOString().slice(0, 10),
+          rate_date: todayLocal(),
           rate_source: 'same',
           settle_minor: x.amount_minor,
           split_mode: 'exact',
@@ -324,11 +369,13 @@ function Settle({ st }: { st: TripState }) {
           <div className="ledger-sheet">
             <ul className="list">
               {plan.map((x) => (
-                <li key={`${x.from}-${x.to}`} className="item">
-                  <span className="grow">
+                <li key={`${x.from}-${x.to}`} className="pay">
+                  <Avatar name={name(x.from)} index={d.members.findIndex((m) => m.id === x.from)} />
+                  <svg className="pay-arrow" viewBox="0 0 28 14" aria-hidden="true"><path d="M2 7h22M18 2l6 5-6 5" /></svg>
+                  <Avatar name={name(x.to)} index={d.members.findIndex((m) => m.id === x.to)} />
+                  <span className="pay-text">
                     <span className="item-title">{t('settle.pays', { from: name(x.from), to: name(x.to) })}</span>
-                    <br />
-                    <span className="bal-amt">{money(x.amount_minor, cur, lang)}</span>
+                    <b>{money(x.amount_minor, cur, lang)}</b>
                   </span>
                   {st.canEdit && (
                     <Busy busy={busy === `${x.from}-${x.to}`} className="btn btn--small" onClick={() => markPaid(x)}>{t('settle.mark')}</Busy>
@@ -342,6 +389,7 @@ function Settle({ st }: { st: TripState }) {
       {plan && plan.length > 0 && (
         <div className="stack">
           <p className="help">{t('settle.fewest')}</p>
+          {d.expenses.some((e) => !e.deleted_at && e.currency !== cur) && <p className="help">{t('trip.ecb_line')}</p>}
           {err && <Notice kind="danger" role="alert">{err}</Notice>}
           <button className="btn" onClick={async () => { await navigator.clipboard?.writeText(summary).catch(() => {}); setToast(t('common.copied')); }}>{t('settle.summary')}</button>
         </div>

@@ -10,7 +10,7 @@ export function watch(page: Page) {
   page.on('pageerror', (e) => errors.push(String(e)));
   page.on('request', (r: Request) => {
     const u = new URL(r.url());
-    const ok = ['localhost:5174', '127.0.0.1:8788'].includes(u.host) || u.protocol === 'data:' || u.protocol === 'blob:';
+    const ok = [`localhost:${process.env.E2E_WEB_PORT || 5174}`, `127.0.0.1:${process.env.E2E_API_PORT || 8788}`].includes(u.host) || u.protocol === 'data:' || u.protocol === 'blob:';
     if (!ok) outside.push(r.url());
   });
   return {

@@ -37,3 +37,12 @@ export function parseTripHash(hash: string): { kind: 'edit' | 'view'; id: string
   if (!m) return null;
   return { kind: m[1] === 't' ? 'edit' : 'view', id: m[2], key: m[3] };
 }
+
+/**
+ * The view key that goes with an edit key. Anyone who can edit a trip can make its view link, and a view key
+ * cannot be turned back into the edit key.
+ */
+export async function viewKeyFor(editKey: string): Promise<string> {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`pocket-view:${editKey}`));
+  return base64url(new Uint8Array(buf));
+}

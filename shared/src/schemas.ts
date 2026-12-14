@@ -14,6 +14,8 @@ export const LIMITS = {
   sentence: 300,
   ocrText: 4000,
   docText: 6000,
+  // Masking swaps numbers for placeholders such as [CARD_1], so the text sent can be longer than what was typed.
+  docTextMasked: 9000,
   nameLen: 40,
   memberName: 24,
   description: 120,
@@ -106,7 +108,7 @@ export const t3OutputSchema = z.object({
     z.object({
       key: z.string(),
       name: z.string(),
-      category: z.string(),
+      category: z.string().transform((x) => ((SUB_CATEGORIES as readonly string[]).includes(x) ? x : 'other')),
       confidence: z.enum(['high', 'medium', 'low']),
     }),
   ),
@@ -165,7 +167,7 @@ export const nameMerchantsReq = z.object({
 });
 
 export const explainReq = z.object({
-  text: z.string().trim().min(1).max(LIMITS.docText),
+  text: z.string().trim().min(1).max(LIMITS.docTextMasked),
   receipt_date: isoDate,
   lang,
 });

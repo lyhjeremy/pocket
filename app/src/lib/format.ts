@@ -1,4 +1,4 @@
-// Amounts and dates through Intl, never hand-built.
+// Amounts and dates through Intl, never hand-built. Currency symbols are the full ones (NT$, HK$), so other dollars never read as US dollars.
 import { minorToNumber, exponent, isCurrency } from '@pocket/shared';
 import type { Lang } from '@pocket/shared';
 
@@ -14,7 +14,7 @@ export function money(minor: number, currency: string, lang: Lang, opts: { signe
   return new Intl.NumberFormat(LOCALE[lang], {
     style: 'currency',
     currency,
-    currencyDisplay: 'narrowSymbol',
+    currencyDisplay: 'symbol',
     minimumFractionDigits: e,
     maximumFractionDigits: e,
     signDisplay: opts.signed ? 'exceptZero' : 'auto',
@@ -23,7 +23,7 @@ export function money(minor: number, currency: string, lang: Lang, opts: { signe
 
 export function moneyMajor(amount: number, currency: string, lang: Lang): string {
   try {
-    return new Intl.NumberFormat(LOCALE[lang], { style: 'currency', currency, currencyDisplay: 'narrowSymbol' }).format(amount);
+    return new Intl.NumberFormat(LOCALE[lang], { style: 'currency', currency, currencyDisplay: 'symbol' }).format(amount);
   } catch {
     return `${amount} ${currency}`;
   }

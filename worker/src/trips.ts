@@ -1,6 +1,6 @@
 // Trips, members and expenses in D1 (specs/trip-split.md).
 import {
-  createTripSchema, patchTripSchema, expenseInputSchema, computeShares, randomId, randomKey, sha256Hex, constantTimeEqual, isEcb, LIMITS,
+  createTripSchema, patchTripSchema, expenseInputSchema, computeShares, randomId, randomKey, viewKeyFor, sha256Hex, constantTimeEqual, isEcb, LIMITS,
   type ExpenseInput,
 } from '@pocket/shared';
 import { HttpError, type Env } from './env';
@@ -107,7 +107,9 @@ function checkMembers(members: { id: string; name: string }[]): void {
   const names = new Set<string>();
   for (const m of members) {
     if (ids.has(m.id)) throw new HttpError(400, 'duplicate_member_id');
-    const n = m.name.trim().toLowerCase();
+    // Compare names the way a person reads them: full-width letters, invisible characters and case do not make a new name.
+    const n = m.name.normalize('NFKC').replace(/\p{Cf}/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    if (!n) throw new HttpError(400, 'invalid', 'A name is empty.');
     if (names.has(n)) throw new HttpError(400, 'duplicate_member_name', 'Two members have the same name.');
     ids.add(m.id);
     names.add(n);
@@ -121,7 +123,7 @@ export async function createTrip(env: Env, body: unknown) {
   checkMembers(t.members);
   const id = randomId(16);
   const editKey = randomKey();
-  const viewKey = randomKey();
+  const viewKey = await viewKeyFor(editKey);
   const now = nowIso();
   const stmts = [
     env.DB.prepare('INSERT INTO trips (id, name, place, settle_currency, default_currency, edit_key_hash, view_key_hash, created_at, last_changed_at, version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1)').bind(
@@ -165,7 +167,9 @@ export async function patchTrip(env: Env, req: Request, id: string, body: unknow
     stmts.push(env.DB.prepare('DELETE FROM members WHERE trip_id = ?').bind(id));
     b.members.forEach((m, i) => stmts.push(env.DB.prepare('INSERT INTO members (trip_id, id, name, aliases, ord) VALUES (?, ?, ?, ?, ?)').bind(id, m.id, m.name, JSON.stringify(m.aliases), i)));
   }
-  stmts.push(await touch(env, id));
+  // Claim the version first, so two edits made from the same version cannot both succeed.
+  const claim = await env.DB.prepare('UPDATE trips SET version = version + 1, last_changed_at = ? WHERE id = ? AND version = ?').bind(nowIso(), id, b.version).run();
+  if (!claim.meta.changes) throw new HttpError(409, 'conflict', 'Someone else changed this trip.');
   await env.DB.batch(stmts);
   return { ok: true };
 }
@@ -173,7 +177,7 @@ export async function patchTrip(env: Env, req: Request, id: string, body: unknow
 export async function rotateKeys(env: Env, req: Request, id: string) {
   await authTrip(env, req, id, 'edit');
   const editKey = randomKey();
-  const viewKey = randomKey();
+  const viewKey = await viewKeyFor(editKey);
   await env.DB.batch([
     env.DB.prepare('UPDATE trips SET edit_key_hash = ?, view_key_hash = ? WHERE id = ?').bind(await sha256Hex(editKey), await sha256Hex(viewKey), id),
     await touch(env, id),
@@ -183,7 +187,8 @@ export async function rotateKeys(env: Env, req: Request, id: string) {
 
 export async function deleteTrip(env: Env, req: Request, id: string, body: unknown) {
   const { trip } = await authTrip(env, req, id, 'edit');
-  const name = (body as { confirm_name?: string })?.confirm_name ?? '';
+  const raw = (body as { confirm_name?: unknown } | null)?.confirm_name;
+  const name = typeof raw === 'string' ? raw : '';
   if (name.trim() !== trip.name) throw new HttpError(400, 'confirm_name', 'Type the trip name to delete it.');
   await env.DB.batch([
     env.DB.prepare('DELETE FROM expenses WHERE trip_id = ?').bind(id),
@@ -225,6 +230,7 @@ async function validateExpense(env: Env, trip: TripRow, members: MemberRow[], e:
   if (res.settle_minor !== e.settle_minor) throw new HttpError(400, 'settle_mismatch');
   const want = new Map(res.shares_minor.map((s) => [s.member_id, s.settle_minor]));
   const got = new Map(e.shares_minor.map((s) => [s.member_id, s.settle_minor]));
+  if (got.size !== e.shares_minor.length || new Set(e.split.map((s) => s.member_id)).size !== e.split.length) throw new HttpError(400, 'duplicate_member');
   if (want.size !== got.size || [...want].some(([k, v]) => got.get(k) !== v)) throw new HttpError(400, 'shares_mismatch');
 }
 

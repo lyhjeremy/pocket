@@ -147,7 +147,11 @@ export interface FindOptions {
   lookup: (key: string) => ServiceEntry | null;
   dataStart?: string;
   dataEnd?: string;
+  /** Merchant keys the AI named as bills (utilities, phone, internet, insurance). */
+  billKeys?: Set<string>;
 }
+
+const BILL_WORDS = /\b(?:WTR|WATER|PWR|POWER|ELECTRIC|EDISON|PG&E|PGE|GAS CO|SOCALGAS|UTIL(?:ITY|ITIES)?|SEWER|TRASH|REFUSE|DWP|INTERNET|COMCAST|XFINITY|SPECTRUM|COX COMM|FRONTIER|VERIZON|AT&T|T-MOBILE|TMOBILE|MINT MOBILE|INSURANCE|INS PREM|GEICO|STATE FARM|PROGRESSIVE|ALLSTATE)\b/;
 
 export interface FindResult {
   subscriptions: Subscription[];
@@ -207,7 +211,8 @@ export function findSubscriptions(rows: StatementRow[], opts: FindOptions): Find
       for (const rule of CADENCES) {
         const valid = buildChains(cluster, rule).filter((ch) => chainValid(ch, rule, dataEnd));
         const cover = valid.reduce((s, ch) => s + ch.length, 0);
-        if (cover > bestCover) {
+        // On a tie, the cadence that explains the charges with fewer series wins (weekly, not four monthly series).
+        if (cover > bestCover || (cover === bestCover && cover > 0 && valid.length < bestChains.length)) {
           bestCover = cover;
           bestChains = valid;
           bestRule = rule;
@@ -216,6 +221,29 @@ export function findSubscriptions(rows: StatementRow[], opts: FindOptions): Find
       for (const ch of bestChains) {
         ch.forEach((c) => used.add(c));
         series.push({ rule: bestRule!, items: ch, steps: [] });
+      }
+    }
+
+    // 1b. Charges left over, clustered within 3% (a plan billed in another currency), tried the same way.
+    const rest = list.filter((c) => !used.has(c) && c.amount >= 150).sort((a, b) => a.amount - b.amount);
+    const near: C[][] = [];
+    for (const c of rest) {
+      const last = near[near.length - 1];
+      if (last && c.amount <= last[0].amount * 1.03) last.push(c);
+      else near.push([c]);
+    }
+    for (const raw of near) {
+      if (raw.length < 2 || new Set(raw.map((c) => c.amount)).size < 2) continue;
+      // Only when these charges are most of what the merchant charges: a gas station's similar fill-ups are not a plan.
+      if (raw.length < 0.8 * list.filter((c) => c.amount >= 150).length) continue;
+      const cluster = [...raw].sort((a, b) => a.day - b.day);
+      for (const rule of CADENCES) {
+        const valid = buildChains(cluster, rule).filter((ch) => chainValid(ch, rule, dataEnd));
+        if (valid.length === 1 && valid[0].length === cluster.length) {
+          valid[0].forEach((c) => used.add(c));
+          series.push({ rule, items: valid[0], steps: [] });
+          break;
+        }
       }
     }
 
@@ -259,8 +287,10 @@ export function findSubscriptions(rows: StatementRow[], opts: FindOptions): Find
       }
     }
 
-    // 4. Varying monthly bills (utilities): the whole group forms one monthly chain.
-    if (series.length === 0 && list.length >= 4) {
+    // 4. Varying monthly bills (utilities, phone, insurance): the whole group forms one monthly chain.
+    // Only for known bills, or merchants whose name or AI category marks a bill, so a monthly grocery run is not a subscription.
+    const billLike = svc?.kind === 'bill' || opts.billKeys?.has(list[0].key) || BILL_WORDS.test(list[0].key);
+    if (series.length === 0 && list.length >= 4 && billLike) {
       const rule = RULE.monthly;
       const chains = buildChains(list, rule).filter((ch) => chainValid(ch, rule, dataEnd));
       const top = chains.sort((a, b) => b.length - a.length)[0];
@@ -293,7 +323,8 @@ export function findSubscriptions(rows: StatementRow[], opts: FindOptions): Find
       const first = items[0];
       const rule = s.rule;
       const next = Math.round(last.day + rule.days);
-      const active = dataEnd - last.day <= rule.days * 1.5;
+      // Still active until 1.5 periods have passed after the next expected charge.
+      const active = dataEnd - last.day <= rule.days * 2.5;
       const flags: Flag[] = [];
       for (const st of s.steps) {
         const rise = st.to - st.from;
@@ -318,7 +349,8 @@ export function findSubscriptions(rows: StatementRow[], opts: FindOptions): Find
         group,
         key,
         service_id: svc?.id ?? null,
-        kind: svc?.kind ?? 'subscription',
+        // A known service says what it is; otherwise the AI's category marks a bill.
+        kind: svc?.kind ?? (opts.billKeys?.has(key) ? 'bill' : 'subscription'),
         cadence: rule.cadence,
         charges: items.map((c) => ({ date: c.date, amount_minor: c.amount, description: c.description })),
         refunds,

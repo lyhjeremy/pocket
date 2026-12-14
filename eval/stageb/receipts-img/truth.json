@@ -1,0 +1,588 @@
+[
+ {
+  "id": 1,
+  "file": "r01_clean.png",
+  "place": "Hong Kong",
+  "condition": "clean",
+  "merchant": "金滿樓茶餐廳",
+  "merchant_alts": [
+   "金滿樓",
+   "Kam Moon Lau"
+  ],
+  "total": 142.0,
+  "currency": "HKD",
+  "date": "2026-11-18",
+  "printed": "金滿樓茶餐廳\n九龍深水埗福華街 212 號\n電話 2555 0143\n枱號 7    人數 2\n------------------------\n凍檸茶 x2  $36.00\n餐蛋麵 x1  $38.00\n西多士 x1  $32.00\n火腿通粉 x1  $36.00\n------------------------\n總數  $142.00\n現金  $200.00\n找續  $58.00\n2026-11-18 08:42\n多謝惠顧"
+ },
+ {
+  "id": 2,
+  "file": "r02_photo.png",
+  "place": "Hong Kong",
+  "condition": "photo",
+  "merchant": "海逸軒酒家",
+  "merchant_alts": [
+   "海逸軒"
+  ],
+  "total": 413.6,
+  "currency": "HKD",
+  "date": "2026-11-19",
+  "printed": "海逸軒酒家\n銅鑼灣軒尼詩道 488 號 3 樓\n枱號 21   人數 4\n日期 19/11/2026  時間 12:58\n------------------------\n蝦餃皇 x2  104.00\n燒賣皇 x2  96.00\n叉燒包 x1  36.00\n豉汁蒸鳳爪 x1  38.00\n腸粉 x1  42.00\n茶位 每位 x4  60.00\n------------------------\n小計  376.00\n加一服務費  37.60\n總計 HKD  413.60\nVISA ****4417\n簽賬金額  HK$413.60\n謝謝光臨 歡迎再來"
+ },
+ {
+  "id": 3,
+  "file": "r03_clean.png",
+  "place": "Hong Kong",
+  "condition": "clean",
+  "merchant": "好日子餅家",
+  "merchant_alts": [
+   "好日子"
+  ],
+  "total": 113.0,
+  "currency": "HKD",
+  "date": "2026-11-20",
+  "printed": "好日子餅家\n旺角花園街 63 號地下\n------------------------\n蛋撻 6件  57.00\n菠蘿包 4件  32.00\n老婆餅 2件  24.00\n------------------------\n合計  113.00\n八達通付款  113.00\n八達通餘額  152.30\n交易時間 2026/11/20 16:07\n機號 03 收據 004812"
+ },
+ {
+  "id": 4,
+  "file": "r04_photo.png",
+  "place": "Hong Kong",
+  "condition": "photo",
+  "merchant": "西貢海景海鮮酒家",
+  "merchant_alts": [
+   "西貢海景",
+   "海景海鮮"
+  ],
+  "total": 1469.6,
+  "currency": "HKD",
+  "date": "2026-11-21",
+  "printed": "西貢海景海鮮酒家\n西貢海旁街 18 號\n單號 S-20981   4位\n------------------------\n椒鹽瀨尿蝦  328.00\n清蒸東星斑  596.00\n蒜蓉蒸扇貝 4隻  176.00\n揚州炒飯  98.00\n白飯 x2  24.00\n啤酒 x3  114.00\n------------------------\n小計  1,336.00\n服務費 10%  133.60\n總數  HK$1,469.60\nMASTER ****8820  1,469.60\n21-11-2026 20:31\n多謝光臨"
+ },
+ {
+  "id": 5,
+  "file": "r05_clean.png",
+  "place": "Hong Kong",
+  "condition": "clean",
+  "merchant": "甜蜜蜜糖水舖",
+  "merchant_alts": [
+   "甜蜜蜜"
+  ],
+  "total": 154.0,
+  "currency": "HKD",
+  "date": "2026-11-22",
+  "printed": "甜蜜蜜糖水舖\n佐敦廟街 99 號\n------------------------\n楊枝甘露 x2  $84.00\n芒果班戟 x1  $36.00\n雙皮奶 x1  $34.00\n------------------------\n總計  $154.00\n收現金  $500.00\n找贖  $346.00\n2026年11月22日 22:15"
+ },
+ {
+  "id": 6,
+  "file": "r06_photo.png",
+  "place": "Shanghai",
+  "condition": "photo",
+  "merchant": "老弄堂本帮菜",
+  "merchant_alts": [
+   "老弄堂"
+  ],
+  "total": 347.0,
+  "currency": "CNY",
+  "date": "2026-10-09",
+  "printed": "老弄堂本帮菜\n上海市黄浦区复兴中路 1288 号\n桌号 A6  人数 3\n单号 20261009-0315\n------------------------\n红烧肉 x1  ¥88.00\n油爆虾 x1  ¥128.00\n腌笃鲜 x1  ¥98.00\n葱油拌面 x2  ¥44.00\n米饭 x3  ¥9.00\n------------------------\n合计  ¥367.00\n满减优惠  -¥20.00\n实收  ¥347.00\n微信支付\n2026-10-09 18:47\n谢谢惠顾"
+ },
+ {
+  "id": 7,
+  "file": "r07_clean.png",
+  "place": "Shanghai",
+  "condition": "clean",
+  "merchant": "全佳便利店",
+  "merchant_alts": [
+   "全佳便利"
+  ],
+  "total": 45.1,
+  "currency": "CNY",
+  "date": "2026-10-10",
+  "printed": "全佳便利店\n南京西路店 门店 0217\n收银员 03  流水号 18842\n------------------------\n农夫山泉 550ml 4  10.00\n饭团 金枪鱼 2  15.80\n酸奶 1  6.80\n口香糖 1  12.50\n------------------------\n件数 8\n应付  45.10\n支付宝  45.10\n2026/10/10 09:12:44\n欢迎再次光临"
+ },
+ {
+  "id": 8,
+  "file": "r08_photo.png",
+  "place": "Shanghai",
+  "condition": "photo",
+  "merchant": "静心茶室",
+  "merchant_alts": [
+   "静心"
+  ],
+  "total": 332.2,
+  "currency": "CNY",
+  "date": "2026-10-11",
+  "printed": "静心茶室\n豫园老街 27 号二楼\n包间 3   4位\n------------------------\n茶位费 每位 x4  60.00\n凤凰单丛 一壶 x1  168.00\n桂花糕 x2  56.00\n瓜子 x1  18.00\n------------------------\n小计  302.00\n服务费 10%  30.20\n合计  ¥332.20\n银联卡 6222****5521\n2026-10-11 15:20"
+ },
+ {
+  "id": 9,
+  "file": "r09_clean.png",
+  "place": "Shanghai",
+  "condition": "clean",
+  "merchant": "蜀香里火锅",
+  "merchant_alts": [
+   "蜀香里"
+  ],
+  "total": 286.88,
+  "currency": "CNY",
+  "date": "2026-10-12",
+  "printed": "蜀香里火锅\n徐汇区漕溪北路 398 号\n台号 15   就餐人数 4\n------------------------\n鸳鸯锅底 x1  68.00\n肥牛卷 x2  116.00\n毛肚 x1  48.00\n虾滑 x1  42.00\n宽粉 x2  24.00\n酸梅汤 扎 x1  28.00\n------------------------\n消费合计  326.00\n会员88折  -39.12\n实付金额  286.88\n支付方式 微信\n2026年10月12日 20:05"
+ },
+ {
+  "id": 10,
+  "file": "r10_photo.png",
+  "place": "Shanghai",
+  "condition": "photo",
+  "merchant": "梧桐咖啡",
+  "merchant_alts": [
+   "梧桐"
+  ],
+  "total": 64.0,
+  "currency": "CNY",
+  "date": "2026-10-13",
+  "printed": "梧桐咖啡\n武康路 105 号\n------------------------\n拿铁 大杯 x2  ¥64.00\n------------------------\n合计  ¥64.00\n现金  ¥100.00\n找零  ¥36.00\n2026-10-13 10:31"
+ },
+ {
+  "id": 11,
+  "file": "r11_clean.png",
+  "place": "Taipei",
+  "condition": "clean",
+  "merchant": "小日子便利商店",
+  "merchant_alts": [
+   "小日子便利",
+   "小日子"
+  ],
+  "total": 224.0,
+  "currency": "TWD",
+  "date": "2026-11-20",
+  "printed": "電子發票證明聯\n115年11-12月\nAB-55018273\n2026-11-20 07:58:12\n隨機碼 4821   總計 224\n賣方 55501234\n------------------------\n小日子便利商店 中山店\n台北市中山區南京東路一段 52 號\n御飯糰 鮪魚 x2  70TX\n茶裏王 綠茶 x2  50TX\n茶葉蛋 x3  39TX\n關東煮 x1  65TX\n------------------------\n總計  $224\n現金  $500\n找零  $276"
+ },
+ {
+  "id": 12,
+  "file": "r12_photo.png",
+  "place": "Taipei",
+  "condition": "photo",
+  "merchant": "老張牛肉麵",
+  "merchant_alts": [
+   "老張"
+  ],
+  "total": 1070.0,
+  "currency": "TWD",
+  "date": "2026-11-21",
+  "printed": "老張牛肉麵\n台北市大安區永康街 18 號\n收據\n------------------------\n紅燒牛肉麵 x2  520\n清燉牛肉麵 x1  280\n燙青菜 x2  120\n滷味拼盤 x1  150\n------------------------\n合計  NT$1,070\n115/11/21 12:40\n謝謝光臨"
+ },
+ {
+  "id": 13,
+  "file": "r13_clean.png",
+  "place": "Taipei",
+  "condition": "clean",
+  "merchant": "青田茶舍",
+  "merchant_alts": [
+   "青田"
+  ],
+  "total": 345.0,
+  "currency": "TWD",
+  "date": "2026-11-22",
+  "printed": "青田茶舍 士林店\n單號 0388\n------------------------\n珍珠奶茶 大 x4  260\n芋頭鮮奶 中 x1  75\n加珍珠 x1  10\n------------------------\n小計  345\n悠遊卡  345\n卡片餘額  212\n2026/11/22 21:03"
+ },
+ {
+  "id": 14,
+  "file": "r14_photo.png",
+  "place": "Taipei",
+  "condition": "photo",
+  "merchant": "鹿鳴小館",
+  "merchant_alts": [
+   "鹿鳴"
+  ],
+  "total": 1694.0,
+  "currency": "TWD",
+  "date": "2026-11-23",
+  "printed": "鹿鳴小館\n信義區松壽路 66 號 2F\n桌號 12   4人\n------------------------\n三杯雞  380\n蒼蠅頭  260\n炒水蓮  220\n鳳梨蝦球  420\n白飯 x4  80\n台灣啤酒 x2  180\n------------------------\n小計  1,540\n服務費10%  154\n應收  NT$1,694\n信用卡 VISA  1,694\n2026-11-23 19:52"
+ },
+ {
+  "id": 15,
+  "file": "r15_clean.png",
+  "place": "Taipei",
+  "condition": "clean",
+  "merchant": "日日藥妝",
+  "merchant_alts": [
+   "日日"
+  ],
+  "total": 1083.0,
+  "currency": "TWD",
+  "date": "2026-11-24",
+  "printed": "日日藥妝 西門店\n電子發票證明聯\n115年11-12月\nCK-55094417\n2026-11-24 15:16:40\n------------------------\n面膜 10入 x2  598\n防曬乳 50ml x1  450\n喉糖 x3  135\n------------------------\n小計  1,183\n滿千折百  -100\n總計  1,083\n信用卡  1,083"
+ },
+ {
+  "id": 16,
+  "file": "r16_photo.png",
+  "place": "Tokyo",
+  "condition": "photo",
+  "merchant": "麺屋 青空 新宿店",
+  "merchant_alts": [
+   "麺屋青空",
+   "青空"
+  ],
+  "total": 4340,
+  "currency": "JPY",
+  "date": "2026-11-03",
+  "printed": "麺屋 青空 新宿店\n東京都新宿区西新宿 1-5-12\nTEL 03-5550-0161\n------------------------\n醤油ラーメン x3  ¥2,940\n味玉 x2  ¥300\n餃子 x1  ¥450\n瓶ビール x1  ¥650\n------------------------\n合計  ¥4,340\n(内消費税10%  ¥394)\nお預り  ¥10,000\nお釣り  ¥5,660\n2026年11月03日(火) 20:14"
+ },
+ {
+  "id": 17,
+  "file": "r17_clean.png",
+  "place": "Tokyo",
+  "condition": "clean",
+  "merchant": "炭火焼肉 大吉",
+  "merchant_alts": [
+   "大吉"
+  ],
+  "total": 10274,
+  "currency": "JPY",
+  "date": "2026-11-04",
+  "printed": "炭火焼肉 大吉\n渋谷区道玄坂 2-9-3\n卓番 8   3名\n------------------------\n上タン塩 x2  3,360\nカルビ x2  2,560\nハラミ x1  1,380\nライス x3  900\nウーロン茶 x3  1,140\n------------------------\n小計  ¥9,340\n消費税(10%)  ¥934\n合計  ¥10,274\nクレジット  ¥10,274\nVISA ************3307\n2026/11/04 21:38"
+ },
+ {
+  "id": 18,
+  "file": "r18_photo.png",
+  "place": "Tokyo",
+  "condition": "photo",
+  "merchant": "喫茶 月光",
+  "merchant_alts": [
+   "月光"
+  ],
+  "total": 2560,
+  "currency": "JPY",
+  "date": "2026-11-05",
+  "printed": "喫茶 月光\n台東区浅草 1-30-8\n------------------------\nブレンドコーヒー x2  ¥1,100\nナポリタン x1  ¥980\nプリン x1  ¥480\n------------------------\n合計  ¥2,560\n(税込  )\n内消費税  ¥232\n交通系IC  ¥2,560\n2026年11月5日 15:02"
+ },
+ {
+  "id": 19,
+  "file": "r19_clean.png",
+  "place": "Tokyo",
+  "condition": "clean",
+  "merchant": "寿司処 浜",
+  "merchant_alts": [
+   "寿司処浜",
+   "浜"
+  ],
+  "total": 12320,
+  "currency": "JPY",
+  "date": "2026-11-06",
+  "printed": "領収書\n寿司処 浜\n中央区築地 4-11-2\n------------------------\nおまかせ握り x2  7,600\n穴子 x2  1,200\n赤だし x2  600\n日本酒 一合 x2  1,800\n------------------------\n小計  11,200\n消費税 10%  1,120\n合計  ¥12,320\nお預り  ¥15,000\nお釣り  ¥2,680\n2026.11.06 19:45"
+ },
+ {
+  "id": 20,
+  "file": "r20_photo.png",
+  "place": "Tokyo",
+  "condition": "photo",
+  "merchant": "さくら薬局 上野店",
+  "merchant_alts": [
+   "さくら薬局",
+   "薬局"
+  ],
+  "total": 2886,
+  "currency": "JPY",
+  "date": "2026-11-07",
+  "printed": "さくら薬局 上野店\nTEL 03-5550-0188\n2026年11月07日 10:21\n------------------------\n目薬  ¥1,078\n湿布 7枚  ¥858\nのど飴 x2 ※  ¥648\n緑茶 500ml x2 ※  ¥302\n------------------------\n合計  ¥2,886\n(10%対象  ¥1,936)\n(8%対象  ¥950)\n※は軽減税率対象\n現金  ¥5,000\nお釣り  ¥2,114"
+ },
+ {
+  "id": 21,
+  "file": "r21_clean.png",
+  "place": "Seoul",
+  "condition": "clean",
+  "merchant": "BUSAN JIB",
+  "merchant_alts": [
+   "부산집",
+   "Busan Jib"
+  ],
+  "total": 134000,
+  "currency": "KRW",
+  "date": "2026-10-21",
+  "printed": "BUSAN JIB\n부산집\n서울 마포구 연남로 23\n사업자번호 555-01-23456\n------------------------\n한우 등심 x2  78,000\n돼지갈비 x2  36,000\n공기밥 x3  3,000\n된장찌개 x1  7,000\n소주 x2  10,000\n------------------------\n합계  134,000\n부가세 포함\n신용카드  134,000\n승인번호 30115528\n2026-10-21 19:42"
+ },
+ {
+  "id": 22,
+  "file": "r22_photo.png",
+  "place": "Seoul",
+  "condition": "photo",
+  "merchant": "CAFE NOEUL",
+  "merchant_alts": [
+   "카페 노을",
+   "Cafe Noeul",
+   "Noeul"
+  ],
+  "total": 20500,
+  "currency": "KRW",
+  "date": "2026-10-22",
+  "printed": "CAFE NOEUL\n카페 노을\n서울 종로구 삼청로 77\n------------------------\n아메리카노 x2  9,000\n카페라떼 x1  5,000\n크로플 x1  6,500\n------------------------\n공급가액  18,636\n부가세  1,864\n합계  20,500\n카드  20,500\n2026.10.22 14:03"
+ },
+ {
+  "id": 23,
+  "file": "r23_clean.png",
+  "place": "Seoul",
+  "condition": "clean",
+  "merchant": "HANBIT KALGUKSU",
+  "merchant_alts": [
+   "한빛칼국수",
+   "Hanbit Kalguksu",
+   "Hanbit"
+  ],
+  "total": 35000,
+  "currency": "KRW",
+  "date": "2026-10-23",
+  "printed": "HANBIT KALGUKSU\n한빛칼국수\n중구 명동8길 14\n------------------------\n칼국수 x3  27,000\n만두 x1  8,000\n------------------------\n합계금액  35,000원\n받은금액  50,000원\n거스름돈  15,000원\n2026/10/23 12:17"
+ },
+ {
+  "id": 24,
+  "file": "r24_photo.png",
+  "place": "Seoul",
+  "condition": "photo",
+  "merchant": "DAILY MART",
+  "merchant_alts": [
+   "데일리마트",
+   "Daily Mart"
+  ],
+  "total": 14700,
+  "currency": "KRW",
+  "date": "2026-10-24",
+  "printed": "DAILY MART\n데일리마트\n홍대입구역점\nPOS 02  No.0461\n------------------------\n생수 2L x2  3,600\n삼각김밥 x3  4,500\n바나나우유 x2  3,400\n컵라면 x2  3,200\n------------------------\n총 구매액  14,700\n결제금액  14,700\nT-money  14,700\n2026-10-24 23:51"
+ },
+ {
+  "id": 25,
+  "file": "r25_clean.png",
+  "place": "Seoul",
+  "condition": "clean",
+  "merchant": "GOLDEN CHICKEN",
+  "merchant_alts": [
+   "골든치킨",
+   "Golden Chicken"
+  ],
+  "total": 67000,
+  "currency": "KRW",
+  "date": "2026-10-25",
+  "printed": "GOLDEN CHICKEN\n골든치킨\n강남구 테헤란로 8길 5\n테이블 6\n------------------------\n후라이드 치킨 x1  21,000\n양념 치킨 x1  22,000\n치즈볼 x1  6,000\n생맥주 500cc x4  18,000\n------------------------\n합계  67,000\n할인  0\n청구금액  67,000\n카드 VISA  67,000\n2026-10-25 21:09"
+ },
+ {
+  "id": 26,
+  "file": "r26_photo.png",
+  "place": "Bangkok",
+  "condition": "photo",
+  "merchant": "BAAN SUAN THAI KITCHEN",
+  "merchant_alts": [
+   "Baan Suan",
+   "บ้านสวน"
+  ],
+  "total": 1483.02,
+  "currency": "THB",
+  "date": "2026-11-21",
+  "printed": "BAAN SUAN THAI KITCHEN\nบ้านสวน ครัวไทย\nSukhumvit Soi 31, Bangkok\nTAX ID 0105555012345\nTable 9   Pax 4\n------------------------\nTom Yum Goong x1  280.00\nPad Thai x2  320.00\nGreen Curry x1  220.00\nSticky Rice x2  80.00\nSingha x3  360.00\n------------------------\nSubtotal  1,260.00\nService 10%  126.00\nVAT 7%  97.02\nTOTAL  1,483.02\nCASH  2,000.00\nCHANGE  516.98\n21/11/2569 20:15"
+ },
+ {
+  "id": 27,
+  "file": "r27_clean.png",
+  "place": "Bangkok",
+  "condition": "clean",
+  "merchant": "RIVERSIDE MASSAGE",
+  "merchant_alts": [
+   "Riverside Massage",
+   "ริเวอร์ไซด์"
+  ],
+  "total": 1300.0,
+  "currency": "THB",
+  "date": "2026-11-22",
+  "printed": "RIVERSIDE MASSAGE\nนวดแผนไทย ริเวอร์ไซด์\nCharoen Krung Rd.\n------------------------\nThai Massage 60 min x2  800.00\nFoot Massage 30 min x2  500.00\n------------------------\nTOTAL  THB 1,300.00\nPAID CASH  1,300.00\nDate 22/11/2026 17:40\nขอบคุณค่ะ Thank you"
+ },
+ {
+  "id": 28,
+  "file": "r28_photo.png",
+  "place": "Bangkok",
+  "condition": "photo",
+  "merchant": "SIAM NOODLE HOUSE",
+  "merchant_alts": [
+   "Siam Noodle",
+   "สยาม"
+  ],
+  "total": 430.0,
+  "currency": "THB",
+  "date": "2026-11-23",
+  "printed": "SIAM NOODLE HOUSE\nร้านก๋วยเตี๋ยวสยาม\n------------------------\nก๋วยเตี๋ยวเรือ x4  240\nลูกชิ้นทอด x1  50\nชาไทยเย็น x4  140\n------------------------\nรวม TOTAL  430\nรับเงิน  1,000\nเงินทอน  570\n23/11/2569 12:05"
+ },
+ {
+  "id": 29,
+  "file": "r29_clean.png",
+  "place": "Bangkok",
+  "condition": "clean",
+  "merchant": "CHAO PHRAYA CAFE",
+  "merchant_alts": [
+   "Chao Phraya Cafe"
+  ],
+  "total": 575.0,
+  "currency": "THB",
+  "date": "2026-11-24",
+  "printed": "CHAO PHRAYA CAFE\nTha Tien Pier\nRECEIPT/TAX INVOICE (ABB)\n------------------------\nIced Americano x2  190.00\nCoconut Cake x1  145.00\nMango Smoothie x2  240.00\n------------------------\nTOTAL (VAT incl.)  575.00\nVATABLE  537.38\nVAT 7%  37.62\nPromptPay QR  575.00\n24-11-2026 10:48"
+ },
+ {
+  "id": 30,
+  "file": "r30_photo.png",
+  "place": "Bangkok",
+  "condition": "photo",
+  "merchant": "LUMPINI MART",
+  "merchant_alts": [
+   "Lumpini Mart",
+   "ลุมพินี"
+  ],
+  "total": 672.0,
+  "currency": "THB",
+  "date": "2026-11-25",
+  "printed": "LUMPINI MART\nลุมพินี มาร์ท สาขา 015\nPOS 3  RCPT 0099821\n------------------------\nDrinking Water 1.5L x4  56.00\nSunscreen SPF50 x1  289.00\nDried Mango x2  198.00\nMosquito Spray x1  129.00\n------------------------\n8 ITEMS\nTOTAL  672.00\nVISA  672.00\n**** **** **** 2290\n25/11/2026 19:31"
+ },
+ {
+  "id": 31,
+  "file": "r31_clean.png",
+  "place": "New York",
+  "condition": "clean",
+  "merchant": "MORNINGSIDE DINER",
+  "merchant_alts": [
+   "Morningside Diner"
+  ],
+  "total": 65.23,
+  "currency": "USD",
+  "date": "2026-12-05",
+  "printed": "MORNINGSIDE DINER\n2871 Broadway, New York NY\n(212) 555-0172\nServer: T   Table 14   Guests 3\n------------------------------\n2 2 Eggs Any Style  23.90\n1 Pancake Stack  12.50\n3 Coffee  9.75\n1 OJ Large  5.50\n------------------------------\nSubtotal  51.65\nSales Tax  4.58\nTotal  56.23\nVISA XXXXXXXXXXXX6614\nAUTH 05519C\nTip  9.00\nTOTAL  65.23\n12/05/2026 10:22 AM\nCUSTOMER COPY"
+ },
+ {
+  "id": 32,
+  "file": "r32_photo.png",
+  "place": "New York",
+  "condition": "photo",
+  "merchant": "HUDSON CORNER DELI",
+  "merchant_alts": [
+   "Hudson Corner Deli",
+   "Hudson Corner"
+  ],
+  "total": 20.9,
+  "currency": "USD",
+  "date": "2026-12-06",
+  "printed": "HUDSON CORNER DELI\n411 Hudson St\n------------------------------\nTurkey Club  11.50\nBagel w/ Cream Cheese  3.75\nIced Coffee  3.95\n------------------------------\nSUBTOTAL  19.20\nTAX 8.875%  1.70\nTOTAL  20.90\nCASH  40.00\nCHANGE  19.10\n12/06/26 1:14 PM  #0047"
+ },
+ {
+  "id": 33,
+  "file": "r33_clean.png",
+  "place": "New York",
+  "condition": "clean",
+  "merchant": "ELM & PINE PIZZA",
+  "merchant_alts": [
+   "Elm & Pine Pizza",
+   "Elm and Pine"
+  ],
+  "total": 68.04,
+  "currency": "USD",
+  "date": "2026-12-07",
+  "printed": "ELM & PINE PIZZA\n88 Elm Pl, Brooklyn NY\nORDER #213  PICKUP\n------------------------------\nLarge Cheese Pie  24.00\nLarge Pepperoni Pie  28.00\nGarlic Knots (6)  6.50\n2L Soda  3.99\n------------------------------\nSubtotal  62.49\nTax  5.55\nTotal  68.04\nMC Contactless  68.04\nDec 7, 2026 7:48 PM"
+ },
+ {
+  "id": 34,
+  "file": "r34_photo.png",
+  "place": "New York",
+  "condition": "photo",
+  "merchant": "GREENLEAF PHARMACY",
+  "merchant_alts": [
+   "Greenleaf Pharmacy",
+   "Greenleaf"
+  ],
+  "total": 47.98,
+  "currency": "USD",
+  "date": "2026-12-08",
+  "printed": "GREENLEAF PHARMACY #0312\n1450 3rd Ave New York NY\n------------------------------\nSunscreen SPF 50 T  12.99\nPhone Charger T  19.99\nIbuprofen 100ct  9.49\nBottled Water 2pk  2.58\n------------------------------\nSUBTOTAL  45.05\nT = TAXABLE  TAX  2.93\nTOTAL  47.98\nVISA DEBIT  47.98\n************3381\n12/08/2026 18:02\nREWARDS: YOU SAVED 0.00"
+ },
+ {
+  "id": 35,
+  "file": "r35_clean.png",
+  "place": "New York",
+  "condition": "clean",
+  "merchant": "PIER 9 OYSTER BAR",
+  "merchant_alts": [
+   "Pier 9 Oyster Bar",
+   "Pier 9"
+  ],
+  "total": 137.18,
+  "currency": "USD",
+  "date": "2026-12-09",
+  "printed": "PIER 9 OYSTER BAR\nPier 9, South St, New York\nCheck 5521   Table 3   Guests 2\n------------------------------\n1 Dozen Oysters  42.00\n2 Clam Chowder  22.00\n1 Lobster Roll  34.00\n2 Glass Muscadet  28.00\n------------------------------\nSubtotal  126.00\nTax  11.18\nAmount Due  137.18\nSuggested gratuity:\n  18% = 22.68  Total 159.86\n  20% = 25.20  Total 162.38\n  22% = 27.72  Total 164.90\n12/09/2026 8:57 PM\nThank you!"
+ },
+ {
+  "id": 36,
+  "file": "r36_photo.png",
+  "place": "Paris",
+  "condition": "photo",
+  "merchant": "CAFÉ DES TILLEULS",
+  "merchant_alts": [
+   "Café des Tilleuls",
+   "Cafe des Tilleuls",
+   "Tilleuls"
+  ],
+  "total": 18.7,
+  "currency": "EUR",
+  "date": "2026-11-12",
+  "printed": "CAFÉ DES TILLEULS\n14 rue des Martyrs 75009 Paris\nTable 4   Couverts 2\n------------------------------\n2 Café crème  8,40\n2 Croissant  3,80\n1 Jus d'orange pressé  6,50\n------------------------------\nTOTAL TTC  18,70 EUR\ndont TVA 10%  1,70\nESPECES  50,00\nRENDU  31,30\n12/11/2026 09:14\nMerci de votre visite"
+ },
+ {
+  "id": 37,
+  "file": "r37_clean.png",
+  "place": "Paris",
+  "condition": "clean",
+  "merchant": "BOULANGERIE DU CANAL",
+  "merchant_alts": [
+   "Boulangerie du Canal"
+  ],
+  "total": 13.4,
+  "currency": "EUR",
+  "date": "2026-11-13",
+  "printed": "BOULANGERIE DU CANAL\n52 quai de Valmy 75010 Paris\n------------------------------\n2 x Baguette tradition  2,60\n4 x Pain au chocolat  6,00\n1 x Tarte aux fraises  4,80\n------------------------------\nTOTAL  13,40 €\nCB SANS CONTACT  13,40\n13/11/26 07:52"
+ },
+ {
+  "id": 38,
+  "file": "r38_photo.png",
+  "place": "Paris",
+  "condition": "photo",
+  "merchant": "BRASSERIE LE QUAI",
+  "merchant_alts": [
+   "Brasserie Le Quai",
+   "Le Quai"
+  ],
+  "total": 91.4,
+  "currency": "EUR",
+  "date": "2026-11-14",
+  "printed": "BRASSERIE LE QUAI\n3 quai Saint-Michel 75005 Paris\nTable 11   Couverts 3   Serveur: Luc\n------------------------------\n2 Menu du jour  43,00\n1 Steak frites  24,00\n1 Carafe de vin rouge 50cl  16,00\n3 Café  8,40\n------------------------------\nTOTAL TTC  91,40\nTVA 10% incluse  8,31\nService compris\nCB VISA  91,40\n14/11/2026 20:41\nTICKET 0412"
+ },
+ {
+  "id": 39,
+  "file": "r39_clean.png",
+  "place": "Paris",
+  "condition": "clean",
+  "merchant": "PHARMACIE DU MARCHÉ",
+  "merchant_alts": [
+   "Pharmacie du Marché",
+   "Pharmacie du Marche"
+  ],
+  "total": 26.21,
+  "currency": "EUR",
+  "date": "2026-11-15",
+  "printed": "PHARMACIE DU MARCHÉ\n8 rue Cler 75007 Paris\n------------------------------\n2 Doliprane 1000mg  4,36\n1 Pansements  4,95\n1 Crème solaire  16,90\n------------------------------\nTotal TTC  26,21\nCB  26,21\n**** **** **** 7710\n15/11/2026 11:26"
+ },
+ {
+  "id": 40,
+  "file": "r40_photo.png",
+  "place": "Paris",
+  "condition": "photo",
+  "merchant": "SUPERETTE DU MARCHÉ",
+  "merchant_alts": [
+   "Superette du Marché",
+   "Superette du Marche"
+  ],
+  "total": 20.62,
+  "currency": "EUR",
+  "date": "2026-11-16",
+  "printed": "SUPERETTE DU MARCHÉ\n120 rue Oberkampf 75011\nCaisse 2  Ticket 7781\n------------------------------\n3 Eau minérale 1,5L  2,67\n1 Fromage comté 200g  5,40\n1 Vin Côtes du Rhône  8,95\n2 Chips  3,50\n1 Sac  0,10\n------------------------------\n8 ARTICLES\nA PAYER  20,62\nESPECES  30,00\nRENDU  9,38\n16.11.2026 18:22"
+ }
+]

@@ -50,7 +50,11 @@ export function ExpenseForm({
   const [mode, setMode] = useState<Mode>(existing?.split_mode ?? draft?.split_mode ?? 'equal');
   const initialSplit: { member_id: string; weight?: number; amount_minor?: number }[] = existing?.split ?? draft?.split ?? members.map((m) => ({ member_id: m.id, weight: 1 }));
   const [included, setIncluded] = useState<Set<string>>(new Set(initialSplit.map((s) => s.member_id)));
-  const [weights, setWeights] = useState<Record<string, number>>(Object.fromEntries(initialSplit.map((s) => [s.member_id, s.weight ?? 1])));
+  // Weights are kept as typed, so a field can be cleared and retyped; they are read as 1 to 99.
+  const [weights, setWeights] = useState<Record<string, string>>(Object.fromEntries(initialSplit.map((s) => [s.member_id, String(s.weight ?? 1)])));
+  const weightOf = (id: string) => Math.max(1, Math.min(99, parseInt(weights[id] ?? '1', 10) || 1));
+  // The version the form was filled from. A background reload must not move it, or a stale form could overwrite a newer change.
+  const [baseVersion] = useState(existing?.version);
   const [exact, setExact] = useState<Record<string, string>>(
     Object.fromEntries(initialSplit.filter((s) => s.amount_minor !== undefined).map((s) => [s.member_id, minorToDecimal(s.amount_minor!, existing?.currency ?? draft?.currency ?? trip.default_currency)])),
   );
@@ -90,7 +94,7 @@ export function ExpenseForm({
   const split = useMemo((): { member_id: string; weight?: number; amount_minor?: number }[] => {
     const ids = order.filter((id) => included.has(id));
     if (mode === 'equal') return ids.map((id) => ({ member_id: id, weight: 1 }));
-    if (mode === 'shares') return ids.map((id) => ({ member_id: id, weight: Math.max(1, weights[id] ?? 1) }));
+    if (mode === 'shares') return ids.map((id) => ({ member_id: id, weight: weightOf(id) }));
     return ids.map((id) => ({ member_id: id, amount_minor: decimalToMinor(exact[id] || '0', currency) ?? -1 }));
   }, [order, included, mode, weights, exact, currency]);
 
@@ -130,7 +134,7 @@ export function ExpenseForm({
       split,
       shares_minor: shares.shares_minor,
       source: existing ? existing.source : source,
-      version: existing?.version,
+      version: baseVersion,
     };
     try {
       const out = existing
@@ -237,7 +241,7 @@ export function ExpenseForm({
                   <span className="item-title">{m.name}</span>
                 </label>
                 {on && mode === 'shares' && (
-                  <input className="input num" style={{ width: 80 }} type="number" min={1} max={99} aria-label={`${m.name}: ${t('review.shares_of', { n: weights[m.id] ?? 1 })}`} value={weights[m.id] ?? 1} onChange={(e) => setWeights({ ...weights, [m.id]: Math.max(1, Math.min(99, Number(e.target.value) || 1)) })} />
+                  <input className="input num" style={{ width: 80 }} type="text" inputMode="numeric" aria-label={`${m.name}: ${t('review.shares_of', { n: weightOf(m.id) })}`} value={weights[m.id] ?? '1'} onChange={(e) => setWeights({ ...weights, [m.id]: e.target.value.replace(/\D/g, '').slice(0, 2).replace(/^0+$/, '1') })} onBlur={() => setWeights({ ...weights, [m.id]: String(weightOf(m.id)) })} />
                 )}
                 {on && mode === 'exact' && (
                   <input className="input num" style={{ width: 120 }} inputMode="decimal" aria-label={`${m.name} ${currency}`} value={exact[m.id] ?? ''} onChange={(e) => setExact({ ...exact, [m.id]: e.target.value })} />

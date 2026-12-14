@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Pocket: how it was built and tested</title>
+    <meta name="description" content="A trip splitter, a subscription finder and a paperwork helper that use a small open model to read and plain code to check. How it works, what was measured, and where it fails." />
+    <meta property="og:title" content="Pocket: how it was built and tested" />
+    <meta property="og:description" content="A small open model reads; code checks every amount, date, phone number and link." />
+    <meta property="og:image" content="/pocket/overview/img/og.jpg" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f7f3e6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1b2029" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='6' width='26' height='22' rx='7' fill='%23f2d94a'/%3E%3Cpath d='M3 13h26' stroke='%2318202b' stroke-width='2.5'/%3E%3C/svg%3E" />
+    <link rel="preload" href="/pocket/fonts/chillax-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./overview.css" />
+  </head>
+  <body>
+    <header class="ov-bar">
+      <div class="ov-bar-inner">
+        <a class="wordmark" href="/pocket/">Pocket</a>
+        <span class="ov-crumb">Project write-up</span>
+        <a class="btn btn--primary btn--small ov-open" href="/pocket/">Open the app</a>
+      </div>
+    </header>
+
+    <main class="ov">
+      <section class="ov-hero">
+        <p class="ov-kicker">Portfolio project, December 2026</p>
+        <h1>Pocket: three money chores, read by a small model and checked by code</h1>
+        <p class="ov-lede">
+          Pocket splits trip costs, finds the subscriptions in a bank statement, and explains letters and bills, in English and Chinese.
+          A 26-billion-parameter open model reads what people type, photograph or upload. Ordinary code then checks every amount, date,
+          phone number and link against the original before anyone sees it.
+        </p>
+        <div class="ov-facts">
+          <div><b>84%</b><span>trip sentences read right or flagged for a check (stage B, 100 sentences)</span></div>
+          <div><b>91%</b><span>of 300 bank descriptors named right, in batches of 25</span></div>
+          <div><b>0</b><span>of 41 letter answers showed a phone number or link that is not in the letter</span></div>
+          <div><b>87</b><span>problems found by four edge-case testing agents, all fixed and covered by tests</span></div>
+        </div>
+        <figure class="ov-shot ov-shot--wide">
+          <picture>
+            <source srcset="/pocket/overview/img/home-dark.jpg" media="(prefers-color-scheme: dark)" />
+            <img src="/pocket/overview/img/home-light.jpg" alt="Pocket's home screen: three tools, a trip, subscriptions and paperwork, beside a drawing of a receipt, a bank statement and a letter." width="1280" height="800" />
+          </picture>
+        </figure>
+      </section>
+
+      <nav class="ov-toc" aria-label="On this page">
+        <a href="#what">What it does</a>
+        <a href="#how">The model reads, code decides</a>
+        <a href="#model">Choosing the model</a>
+        <a href="#eval">Stage B results</a>
+        <a href="#testing">Edge-case testing</a>
+        <a href="#cost">Cost and limits</a>
+        <a href="#gaps">What it cannot show</a>
+      </nav>
+
+      <section id="what" class="ov-sec">
+        <h2>What it does</h2>
+        <div class="ov-tools">
+          <article>
+            <h3>Split a trip</h3>
+            <p>
+              Type "Amy paid 18,400 yen for the hotel, split between Amy, Ben and me" and Pocket fills in a cost form for a person to check.
+              Foreign amounts convert at the European Central Bank rate for that day. Settle-up finds the fewest payments that clear every balance.
+              Friends join with a link; nobody signs up.
+            </p>
+          </article>
+          <article>
+            <h3>Find subscriptions</h3>
+            <p>
+              Drop in CSV or PDF statements from any bank. Pocket reads them in the browser, finds charges that repeat, and flags price rises,
+              trials that turned into charges, the same service billed twice, and services that look cancelled. Only merchant names it does not
+              recognize leave the device, with dates, amounts and long numbers removed first.
+            </p>
+          </article>
+          <article>
+            <h3>Understand paperwork</h3>
+            <p>
+              Paste a letter, or photograph it. Pocket says what it is, what to pay and by when, and whether it looks like a scam. Card, account and
+              Social Security numbers are masked in the browser before the text is sent.
+            </p>
+          </article>
+        </div>
+        <div class="ov-pair">
+          <figure class="ov-shot">
+            <picture>
+              <source srcset="/pocket/overview/img/trip-dark.jpg" media="(prefers-color-scheme: dark)" />
+              <img src="/pocket/overview/img/trip-light.jpg" alt="A Tokyo trip: four people with balance bars, and costs grouped by day." width="390" height="844" loading="lazy" />
+            </picture>
+            <figcaption>Trip balances, with the costs grouped by day.</figcaption>
+          </figure>
+          <figure class="ov-shot">
+            <picture>
+              <source srcset="/pocket/overview/img/paper-dark.jpg" media="(prefers-color-scheme: dark)" />
+              <img src="/pocket/overview/img/paper-light.jpg" alt="A water shut-off notice ready to explain. The account number is marked to be hidden before anything is sent." width="390" height="844" loading="lazy" />
+            </picture>
+            <figcaption>A made-up water shut-off notice, with the account number marked to be hidden.</figcaption>
+          </figure>
+          <figure class="ov-shot">
+            <picture>
+              <source srcset="/pocket/overview/img/subs-dark.jpg" media="(prefers-color-scheme: dark)" />
+              <img src="/pocket/overview/img/subs-light.jpg" alt="Subscriptions found in a sample statement, with monthly and yearly totals and flags." width="390" height="844" loading="lazy" />
+            </picture>
+            <figcaption>Subscriptions found in the sample statement.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="how" class="ov-sec">
+        <h2>The model reads, code decides</h2>
+        <p>
+          A language model is good at reading messy text and bad at being trusted with money. So in Pocket the model only proposes.
+          Every field it returns goes through a schema, and every fact that matters goes through a check that does not use the model.
+        </p>
+        <figure class="ov-diagram">
+          <svg viewBox="0 0 960 250" role="img" aria-labelledby="dg-t">
+            <title id="dg-t">The browser masks and reads; the Worker asks the model; code checks the answer; the person confirms.</title>
+            <g class="dg-box"><rect x="10" y="40" width="200" height="150" rx="16" /><text x="110" y="78">In the browser</text><text class="dg-small" x="110" y="108">OCR on device</text><text class="dg-small" x="110" y="132">mask card, SSN,</text><text class="dg-small" x="110" y="152">account numbers</text></g>
+            <g class="dg-box"><rect x="255" y="40" width="200" height="150" rx="16" /><text x="355" y="78">Worker</text><text class="dg-small" x="355" y="108">masks again,</text><text class="dg-small" x="355" y="132">rate limits,</text><text class="dg-small" x="355" y="152">daily budget</text></g>
+            <g class="dg-box dg-box--model"><rect x="500" y="40" width="200" height="150" rx="16" /><text x="600" y="78">Gemma 4 26B</text><text class="dg-small" x="600" y="108">reads and proposes</text><text class="dg-small" x="600" y="132">JSON only,</text><text class="dg-small" x="600" y="152">thinking off</text></g>
+            <g class="dg-box dg-box--code"><rect x="745" y="40" width="205" height="150" rx="16" /><text x="847" y="78">Code checks</text><text class="dg-small" x="847" y="108">amounts and dates in text?</text><text class="dg-small" x="847" y="132">contacts in the letter?</text><text class="dg-small" x="847" y="152">shares sum to total?</text></g>
+            <g class="dg-arrow"><path d="M214 115h36M244 109l6 6-6 6" /><path d="M459 115h36M489 109l6 6-6 6" /><path d="M704 115h36M734 109l6 6-6 6" /></g>
+            <text class="dg-small dg-foot" x="480" y="232">The person sees highlighted fields and confirms before anything is saved.</text>
+          </svg>
+        </figure>
+        <ul class="ov-list">
+          <li><b>Trip sentences.</b> The model returns payer, amount, currency and split. Code resolves names against the trip's members, converts money in integer minor units, recomputes every share on the server, and marks a field unsure when the model's answer cannot be checked, for example "$640" read as yen on a Tokyo trip.</li>
+          <li><b>Settle-up.</b> No model at all. An exact search over subsets of people finds the fewest payments; 3,000 random trips matched a brute-force answer, and 20 people take 9 ms.</li>
+          <li><b>Subscriptions.</b> Code finds the repeating charges. The model only names merchants it does not recognize, and its category can turn a charge into a bill but cannot invent one.</li>
+          <li><b>Paperwork.</b> The model writes the explanation. Code removes any sentence with a phone number, link or amount that is not in the letter, recomputes the deadline from the letter's own words, and runs fixed scam rules (gift cards, wire transfers, threats of arrest, requests for codes) that can raise a warning the model missed.</li>
+        </ul>
+      </section>
+
+      <section id="model" class="ov-sec">
+        <h2>Choosing the model</h2>
+        <p>
+          The plan named Qwen3-30B and Llama 3.1 8B; neither was still in the Workers AI catalog when the build started. Stage A ran the
+          seed sets through the five text models that were left. Gemma 4 26B A4B was the only one above 90% on trip sentences, so it took all
+          three slots. With thinking left on, one merchant name cost 550 output tokens and 19 seconds; with thinking off, 31 tokens and 1.2 seconds.
+        </p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Model</th><th>Trip sentences</th><th>Receipts</th><th>Letters: scam call</th><th>p95 time</th></tr></thead>
+            <tbody>
+              <tr class="is-pick"><td>Gemma 4 26B A4B</td><td>28 of 30</td><td>3 of 3</td><td>23 of 24</td><td>12.3 s</td></tr>
+              <tr><td>GLM-4.7-Flash</td><td>21 of 30</td><td>3 of 3</td><td>24 of 24</td><td>14.3 s</td></tr>
+              <tr><td>Mistral Small 3.1</td><td>22 of 30</td><td>3 of 3</td><td>not run</td><td>2.7 s</td></tr>
+              <tr><td>Llama 3.3 70B</td><td>1 of 30</td><td>2 of 3</td><td>0 of 8</td><td>4.2 s</td></tr>
+              <tr><td>Qwen 3.8 27B</td><td>7 of 15</td><td>0 of 3</td><td>4 of 4</td><td>80.8 s</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="ov-note">Stage A, seed sets only. Llama failed on format: it left the payer blank when a sentence said "I". The costlier models ran a smaller share to save the daily allowance.</p>
+      </section>
+
+      <section id="eval" class="ov-sec">
+        <h2>Stage B results</h2>
+        <p>
+          Stage B used larger sets written for this project and frozen by hash before the run: 200 trip sentences in English, Cantonese,
+          Traditional and Simplified Chinese and mixed language; 40 receipts read by the on-device OCR; 300 bank descriptors; 60 letters, 20 of
+          them scams; and 20 statement files in eight bank layouts. To fit one day's free allowance, every second sentence and receipt was run. Gemma 4 26B A4B was the only model; the runner-up comparison was cut for time.
+        </p>
+        <div class="ov-bars" role="list"><div class="ov-bar-row" role="listitem"><span class="lab">Trip sentences: right, or the wrong field flagged</span><span class="track"><span class="fill" style="width:84.0%"></span></span><span class="val">84 of 100</span></div><div class="ov-bar-row" role="listitem"><span class="lab">Trip sentences: all four fields right</span><span class="track"><span class="fill" style="width:83.0%"></span></span><span class="val">83 of 100</span></div><div class="ov-bar-row" role="listitem"><span class="lab">Receipts: total and currency</span><span class="track"><span class="fill" style="width:100.0%"></span></span><span class="val">20 of 20</span></div><div class="ov-bar-row" role="listitem"><span class="lab">Merchant names</span><span class="track"><span class="fill" style="width:91.3%"></span></span><span class="val">274 of 300</span></div><div class="ov-bar-row" role="listitem"><span class="lab">Scam letters caught</span><span class="track"><span class="fill" style="width:100.0%"></span></span><span class="val">5 of 5</span></div><div class="ov-bar-row is-bad" role="listitem"><span class="lab">Real letters called a scam</span><span class="track"><span class="fill" style="width:0.0%"></span></span><span class="val">0 of 36</span></div><div class="ov-bar-row" role="listitem"><span class="lab">Act-by date right</span><span class="track"><span class="fill" style="width:97.2%"></span></span><span class="val">35 of 36</span></div><div class="ov-bar-row" role="listitem"><span class="lab">Amount due right</span><span class="track"><span class="fill" style="width:95.1%"></span></span><span class="val">39 of 41</span></div><div class="ov-bar-row" role="listitem"><span class="lab">Planted subscriptions found (code only)</span><span class="track"><span class="fill" style="width:99.3%"></span></span><span class="val">134 of 135</span></div></div>
+        <p>Payer, amount and currency were right in all 100 sentences; every miss was in the split. The model read most sentences where one person covers another's share as an even split. After the run I added a code check that highlights the split whenever a sentence talks about covering, treating or uneven shares. Replayed on the saved answers, it flags 12 of the 13 misses that had gone unflagged, and it also highlights 12 splits that were already right, which costs the person a glance. Receipts were right on all 20 totals, currencies and dates. Merchant names: one batch of 25 was lost to a Worker restart during the run. Letters: none of the 36 real letters was called a scam, and no answer showed a phone number or link that is not in the letter (the scorer flagged two, both the letter's own web address with a full stop attached). Subscriptions need no model, so the code alone was scored on the 20 statements.</p>
+        <h3>Where it failed</h3>
+        <ul class="ov-list"><li>Covering someone's share ("Chloe 嗰份我包", "I'm covering Amy's share"): 6 of 14 right before the new check.</li><li>Uneven shares ("我同 Ben 各兩份", "Amy pays half a share"): 7 of 11 right, across all languages.</li><li>The model sometimes put a person's name where its list of unsure fields expects a field name. Code now reads that as an unsure split.</li><li>19 of the 60 letters got no answer: first a 20-second time limit I had set too short for long letters, then the free allowance ran out. Only 5 of the 20 scam letters were among the 41 answered, so the scam result rests on 5 letters.</li><li>The Worker's neuron estimate is too low, as the cost section explains.</li></ul>
+      </section>
+
+      <section id="testing" class="ov-sec">
+        <h2>Edge-case testing</h2>
+        <p>
+          Four testing agents each took one area (the trip splitter, subscriptions, paperwork, and the API) and tried to break it. Each bug became a
+          failing test first, then a fix. They found 87 problems. A few that would have cost someone money or privacy:
+        </p>
+        <ul class="ov-list">
+          <li>An exact split converted to another currency could give one person a negative share. Shares now come from a largest-remainder split of the converted total.</li>
+          <li>Opening an edit form, letting the page refresh in the background, then saving could silently overwrite a friend's newer change. The form now keeps the version it was filled from.</li>
+          <li>CSV exports wrote names such as <code>=HYPERLINK(...)</code> raw, so a spreadsheet would run them. Cells that start a formula are now quoted.</li>
+          <li>Merchant names were sent to the model before dates and long numbers were taken out. They are now masked in the browser.</li>
+          <li>A model that never closed its thinking block could have its draft JSON parsed as the answer.</li>
+          <li>"Pay within 12 hours" counted as confirming a $12 amount. Amounts followed by a time unit no longer count.</li>
+        </ul>
+        <p>
+          The suite now has 366 unit and API tests and 268 browser tests across desktop Chromium, a 390 px phone in Chromium, and
+          WebKit. Browser tests fail if a page makes any request outside the app and its API.
+        </p>
+      </section>
+
+      <section id="cost" class="ov-sec">
+        <h2>Cost and limits</h2>
+        <p>
+          Pocket runs on Cloudflare's free tier: a Worker, a D1 database, and Workers AI's 10,000 free "neurons" a day. By the Worker's own
+          estimate a trip sentence costs about 8 neurons and a letter about 11, but that estimate is too low: the account's free
+          allowance ran out partway through stage B, well before the estimate said it would. The Worker stops each task group at a daily cap
+          based on that estimate, so the caps have to be recalibrated against Cloudflare's own figures. When the allowance is gone, people are
+          told when it resets and the forms still work by hand. The OCR models (13 MB) and pdf.js run in the browser and are cached
+          after the first use.
+        </p>
+      </section>
+
+      <section id="gaps" class="ov-sec">
+        <h2>What it cannot show, and what comes next</h2>
+        <ul class="ov-list">
+          <li>Every test set was written for this project. Real bank exports, real letters and real people's sentences will be messier, and no real user has tried it.</li>
+          <li>Stage B ran half the trip sentences and receipts, once each, and answered only 41 of the 60 letters, with 5 of the 20 scams among them. Small differences between results are within noise.</li>
+          <li>A fifth testing agent, for accessibility, translation and layout, stopped halfway. About half of the 25 gaps it found are fixed (page titles, contrast, a skip link, Chinese fonts and line height, narrow screens); the rest, mostly focus handling after a screen changes, are listed in the project notes.</li>
+          <li>The scam rules are tuned for US scams that target Chinese-speaking families. They will miss new kinds of scam.</li>
+          <li>Next: recalibrate the neuron caps, run the rest of stage B on a second day, finish the accessibility pass, and let a few families use it for a month.</li>
+        </ul>
+      </section>
+
+      <section class="ov-sec ov-stack">
+        <h2>Stack and code</h2>
+        <p>
+          React 19 and Vite; a Cloudflare Worker with D1 and Workers AI; shared TypeScript for money, parsing, masking and rules, with zod
+          schemas; PaddleOCR through onnxruntime-web; pdf.js; Vitest and Playwright. The code is MIT licensed on
+          <a href="https://github.com/lyhjeremy/pocket">GitHub</a>.
+        </p>
+        <p class="ov-end"><a class="btn btn--primary" href="/pocket/">Open Pocket</a></p>
+      </section>
+    </main>
+  </body>
+</html>
