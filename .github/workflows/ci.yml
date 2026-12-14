@@ -22,7 +22,12 @@ jobs:
       - run: npm -w worker run test
       - run: npm run build
       - run: npx playwright install --with-deps chromium webkit
-      - run: npx playwright test
+      # One run per project: a single wrangler dev process exited about five minutes into the full 426-test run.
+      - run: npx playwright test --project=chromium-desktop
+      - run: npx playwright test --project=chromium-390
+        if: success() || failure()
+      - run: npx playwright test --project=webkit-390
+        if: success() || failure()
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
