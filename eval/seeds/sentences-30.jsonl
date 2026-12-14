@@ -1,0 +1,30 @@
+{"id":1,"trip":"Tokyo","text":"I paid 3,200 yen for ramen for all of us","payer":"Jamie","amount":3200,"currency":"JPY","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":2,"trip":"Tokyo","text":"Amy got the Suica top ups, 2000 each for her, Ben and Chloe","payer":"Amy","amount":6000,"currency":"JPY","split":{"Amy":1,"Ben":1,"Chloe":1}}
+{"id":3,"trip":"Tokyo","text":"Ben paid ¥18,400 for the izakaya but Chloe didn't drink so she owes nothing","payer":"Ben","amount":18400,"currency":"JPY","split":{"Jamie":1,"Amy":1,"Ben":1}}
+{"id":4,"trip":"Tokyo","text":"hotel 2 nights $640 on my card, split evenly","payer":"Jamie","amount":640,"currency":"USD","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":5,"trip":"Tokyo","text":"Chloe bought teamLab tickets 3800 yen x4","payer":"Chloe","amount":15200,"currency":"JPY","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":6,"trip":"Tokyo","text":"taxi from Shibuya 4,560 JPY, Amy paid, only Amy and me in the car","payer":"Amy","amount":4560,"currency":"JPY","split":{"Jamie":1,"Amy":1}}
+{"id":7,"trip":"Tokyo","text":"我請大家食早餐 2,750円","payer":"Jamie","amount":2750,"currency":"JPY","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":8,"trip":"Tokyo","text":"Ben paid 9,000 yen for the onsen, Ben and Chloe paid double because they got the private room (2 shares each)","payer":"Ben","amount":9000,"currency":"JPY","split":{"Jamie":1,"Amy":1,"Ben":2,"Chloe":2}}
+{"id":9,"trip":"Hong Kong","text":"Amy 俾咗 680蚊 飲茶","payer":"Amy","amount":680,"currency":"HKD","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":10,"trip":"Hong Kong","text":"I paid HK$1,240 for the junk boat deposit, everyone in","payer":"Jamie","amount":1240,"currency":"HKD","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":11,"trip":"Hong Kong","text":"Chloe: Octopus for Ben and me, 150 each","payer":"Chloe","amount":300,"currency":"HKD","split":{"Ben":1,"Chloe":1}}
+{"id":12,"trip":"Hong Kong","text":"Ben 畀咗 $2,100 港幣 打邊爐, 我同Amy冇去","payer":"Ben","amount":2100,"currency":"HKD","split":{"Ben":1,"Chloe":1}}
+{"id":13,"trip":"Hong Kong","text":"peak tram tickets 4 x 88 HKD, I paid","payer":"Jamie","amount":352,"currency":"HKD","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":14,"trip":"Hong Kong","text":"Amy paid the 7-Eleven run 96 dollars, just her and Chloe","payer":"Amy","amount":96,"currency":"HKD","split":{"Amy":1,"Chloe":1}}
+{"id":15,"trip":"Shanghai","text":"我付咗酒店 2,380块 两晚 大家平分","payer":"Jamie","amount":2380,"currency":"CNY","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":16,"trip":"Shanghai","text":"Ben paid 小笼包 186元 for everyone","payer":"Ben","amount":186,"currency":"CNY","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":17,"trip":"Shanghai","text":"Chloe paid ¥460 for Didi rides this week, all four of us","payer":"Chloe","amount":460,"currency":"CNY","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":18,"trip":"Shanghai","text":"Amy bought museum tickets 60 RMB each for me and Ben too","payer":"Amy","amount":180,"currency":"CNY","split":{"Jamie":1,"Amy":1,"Ben":1}}
+{"id":19,"trip":"Shanghai","text":"I paid 1,050 for the Bund dinner; Ben's birthday so he pays nothing","payer":"Jamie","amount":1050,"currency":"CNY","split":{"Jamie":1,"Amy":1,"Chloe":1}}
+{"id":20,"trip":"Bangkok","text":"Ben paid 1,800 baht for massages for all 4","payer":"Ben","amount":1800,"currency":"THB","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":21,"trip":"Bangkok","text":"Chloe paid THB 3,450 at the night market, split 3 ways without Amy","payer":"Chloe","amount":3450,"currency":"THB","split":{"Jamie":1,"Ben":1,"Chloe":1}}
+{"id":22,"trip":"Bangkok","text":"I covered the Grab to the airport 420 baht for me and Amy","payer":"Jamie","amount":420,"currency":"THB","split":{"Jamie":1,"Amy":1}}
+{"id":23,"trip":"Bangkok","text":"Amy paid $85 USD for the cooking class, for Amy and Chloe","payer":"Amy","amount":85,"currency":"USD","split":{"Amy":1,"Chloe":1}}
+{"id":24,"trip":"Bangkok","text":"Ben: boat tour 2,400 THB, he and Jamie paid for 2 seats each since they brought friends","payer":"Ben","amount":2400,"currency":"THB","split":{"Jamie":2,"Ben":2}}
+{"id":25,"trip":"Seoul","text":"I paid ₩96,000 for Korean BBQ, everyone","payer":"Jamie","amount":96000,"currency":"KRW","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":26,"trip":"Seoul","text":"Amy paid 54000 won for the palace hanbok rental, Amy Chloe and Ben","payer":"Amy","amount":54000,"currency":"KRW","split":{"Amy":1,"Ben":1,"Chloe":1}}
+{"id":27,"trip":"Seoul","text":"Chloe 付了 KTX 车票 一共 237,600 韩元 四个人","payer":"Chloe","amount":237600,"currency":"KRW","split":{"Jamie":1,"Amy":1,"Ben":1,"Chloe":1}}
+{"id":28,"trip":"Seoul","text":"Ben paid 18k won for coffee for me and him","payer":"Ben","amount":18000,"currency":"KRW","split":{"Jamie":1,"Ben":1}}
+{"id":29,"trip":"Paris","text":"I paid €126.50 for the wine bar, Chloe and Amy and me","payer":"Jamie","amount":126.5,"currency":"EUR","split":{"Jamie":1,"Amy":1,"Chloe":1}}
+{"id":30,"trip":"Paris","text":"Amy paid 38 euros for Ben's Louvre ticket and hers","payer":"Amy","amount":38,"currency":"EUR","split":{"Amy":1,"Ben":1}}

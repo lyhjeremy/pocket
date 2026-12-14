@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.hallmark/
+design.md
+test-results/
+playwright-report/
+eval/.cache/
+*.log
+.DS_Store

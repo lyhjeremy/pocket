@@ -1,0 +1,29 @@
+{
+  "name": "pocket",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "app",
+    "worker"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "test:worker": "npm -w worker run test",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc -p shared --noEmit && tsc -p app --noEmit && tsc -p worker --noEmit",
+    "build": "npm -w app run build",
+    "dev": "npm -w app run dev"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "fast-check": "^4.11.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

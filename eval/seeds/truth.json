@@ -1,0 +1,113 @@
+[
+ {
+  "name": "Netflix",
+  "cadence": "monthly",
+  "event": [
+   "hike",
+   "2026-04",
+   17.99
+  ]
+ },
+ {
+  "name": "Spotify",
+  "cadence": "monthly",
+  "event": null
+ },
+ {
+  "name": "Spotify (second account)",
+  "cadence": "monthly",
+  "event": [
+   "start",
+   "2026-06",
+   null
+  ]
+ },
+ {
+  "name": "iCloud+",
+  "cadence": "monthly",
+  "event": null
+ },
+ {
+  "name": "Apple TV+",
+  "cadence": "monthly",
+  "event": null
+ },
+ {
+  "name": "ChatGPT Plus",
+  "cadence": "monthly",
+  "event": null
+ },
+ {
+  "name": "Planet Fitness",
+  "cadence": "monthly",
+  "event": [
+   "hike",
+   "2026-07",
+   25.0
+  ]
+ },
+ {
+  "name": "Amazon Prime",
+  "cadence": "annual",
+  "event": [
+   "month",
+   "2026-03",
+   null
+  ]
+ },
+ {
+  "name": "NYTimes",
+  "cadence": "weekly4",
+  "event": [
+   "hike",
+   "2026-01",
+   25.0
+  ]
+ },
+ {
+  "name": "Duolingo",
+  "cadence": "annual",
+  "event": [
+   "month",
+   "2026-08",
+   null
+  ]
+ },
+ {
+  "name": "Hulu trial",
+  "cadence": "monthly",
+  "event": [
+   "start",
+   "2026-09",
+   null
+  ]
+ },
+ {
+  "name": "Microsoft 365",
+  "cadence": "annual",
+  "event": [
+   "month",
+   "2026-10",
+   null
+  ]
+ },
+ {
+  "name": "Google One",
+  "cadence": "monthly",
+  "event": null
+ },
+ {
+  "name": "T-Mobile",
+  "cadence": "monthly",
+  "event": null
+ },
+ {
+  "name": "Peloton App",
+  "cadence": "monthly",
+  "event": [
+   "stop",
+   "2026-05",
+   null
+  ]
+ }
+]

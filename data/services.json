@@ -1,0 +1,2920 @@
+[
+ {
+  "id": "netflix",
+  "name": "Netflix",
+  "name_zh_hant": "Netflix",
+  "name_zh_hans": "Netflix",
+  "patterns": [
+   "NETFLIX"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": false,
+  "cancel_method": "web",
+  "cancel_url": "https://help.netflix.com/en/node/407",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Netflix account on the web.",
+    "Open help.netflix.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Netflix 帳戶。",
+    "打開 help.netflix.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Netflix 账户。",
+    "打开 help.netflix.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.netflix.com/en/node/407",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "hulu",
+  "name": "Hulu",
+  "name_zh_hant": "Hulu",
+  "name_zh_hans": "Hulu",
+  "patterns": [
+   "\\bHULU\\b",
+   "^HLU\\*"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.hulu.com/article/hulu-cancel-subscription",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Hulu account on the web.",
+    "Open help.hulu.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Hulu 帳戶。",
+    "打開 help.hulu.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Hulu 账户。",
+    "打开 help.hulu.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.hulu.com/article/hulu-cancel-subscription",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "disney_plus",
+  "name": "Disney+",
+  "name_zh_hant": "Disney+",
+  "name_zh_hans": "Disney+",
+  "patterns": [
+   "DISNEY ?PLUS",
+   "DISNEY\\+",
+   "DISNEYPLUS"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.disneyplus.com/article/disneyplus-cancel-subscription",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Disney+ account on the web.",
+    "Open help.disneyplus.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Disney+ 帳戶。",
+    "打開 help.disneyplus.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Disney+ 账户。",
+    "打开 help.disneyplus.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.disneyplus.com/article/disneyplus-cancel-subscription",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "max",
+  "name": "Max",
+  "name_zh_hant": "Max",
+  "name_zh_hans": "Max",
+  "patterns": [
+   "^MAX\\b",
+   "HBO ?MAX",
+   "\\bHBOMAX"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.max.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Max account on the web.",
+    "Open help.max.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Max 帳戶。",
+    "打開 help.max.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Max 账户。",
+    "打开 help.max.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.max.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "peacock",
+  "name": "Peacock",
+  "name_zh_hant": "Peacock",
+  "name_zh_hans": "Peacock",
+  "patterns": [
+   "PEACOCK"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.peacocktv.com/help",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Peacock account on the web.",
+    "Open www.peacocktv.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Peacock 帳戶。",
+    "打開 www.peacocktv.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Peacock 账户。",
+    "打开 www.peacocktv.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.peacocktv.com/help",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "paramount_plus",
+  "name": "Paramount+",
+  "name_zh_hant": "Paramount+",
+  "name_zh_hans": "Paramount+",
+  "patterns": [
+   "PARAMOUNT"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.paramountplus.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Paramount+ account on the web.",
+    "Open help.paramountplus.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Paramount+ 帳戶。",
+    "打開 help.paramountplus.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Paramount+ 账户。",
+    "打开 help.paramountplus.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.paramountplus.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "youtube_premium",
+  "name": "YouTube Premium",
+  "name_zh_hant": "YouTube Premium",
+  "name_zh_hans": "YouTube Premium",
+  "patterns": [
+   "YOUTUBE ?PREMIUM",
+   "GOOGLE\\*YOUTUBE ?PREM",
+   "YOUTUBEPREMIUM"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "google",
+  "cancel_url": "https://support.google.com/youtube/answer/6308278",
+  "cancel_steps": {
+   "en": [
+    "Sign in to the Google account that pays for YouTube Premium.",
+    "Open support.google.com and follow the steps for cancelling.",
+    "Check that the end date is shown on your account."
+   ],
+   "zh-Hant": [
+    "登入付款給 YouTube Premium 的 Google 帳戶。",
+    "打開 support.google.com，按取消步驟操作。",
+    "確認帳戶上顯示了結束日期。"
+   ],
+   "zh-Hans": [
+    "登录付款给 YouTube Premium 的 Google 账户。",
+    "打开 support.google.com，按取消步骤操作。",
+    "确认账户上显示了结束日期。"
+   ]
+  },
+  "source_url": "https://support.google.com/youtube/answer/6308278",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "youtube_tv",
+  "name": "YouTube TV",
+  "name_zh_hant": "YouTube TV",
+  "name_zh_hans": "YouTube TV",
+  "patterns": [
+   "YOUTUBE ?TV",
+   "GOOGLE\\*YOUTUBE ?TV"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": false,
+  "cancel_method": "google",
+  "cancel_url": "https://support.google.com/youtubetv/answer/7128580",
+  "cancel_steps": {
+   "en": [
+    "Sign in to the Google account that pays for YouTube TV.",
+    "Open support.google.com and follow the steps for cancelling.",
+    "Check that the end date is shown on your account."
+   ],
+   "zh-Hant": [
+    "登入付款給 YouTube TV 的 Google 帳戶。",
+    "打開 support.google.com，按取消步驟操作。",
+    "確認帳戶上顯示了結束日期。"
+   ],
+   "zh-Hans": [
+    "登录付款给 YouTube TV 的 Google 账户。",
+    "打开 support.google.com，按取消步骤操作。",
+    "确认账户上显示了结束日期。"
+   ]
+  },
+  "source_url": "https://support.google.com/youtubetv/answer/7128580",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "crunchyroll",
+  "name": "Crunchyroll",
+  "name_zh_hant": "Crunchyroll",
+  "name_zh_hans": "Crunchyroll",
+  "patterns": [
+   "CRUNCHYROLL"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.crunchyroll.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Crunchyroll account on the web.",
+    "Open help.crunchyroll.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Crunchyroll 帳戶。",
+    "打開 help.crunchyroll.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Crunchyroll 账户。",
+    "打开 help.crunchyroll.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.crunchyroll.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "espn_plus",
+  "name": "ESPN+",
+  "name_zh_hant": "ESPN+",
+  "name_zh_hans": "ESPN+",
+  "patterns": [
+   "ESPN"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.espnplus.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your ESPN+ account on the web.",
+    "Open help.espnplus.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 ESPN+ 帳戶。",
+    "打開 help.espnplus.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 ESPN+ 账户。",
+    "打开 help.espnplus.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.espnplus.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "sling",
+  "name": "Sling TV",
+  "name_zh_hant": "Sling TV",
+  "name_zh_hans": "Sling TV",
+  "patterns": [
+   "\\bSLING"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": false,
+  "cancel_method": "web",
+  "cancel_url": "https://www.sling.com/help",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Sling TV account on the web.",
+    "Open www.sling.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Sling TV 帳戶。",
+    "打開 www.sling.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Sling TV 账户。",
+    "打开 www.sling.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.sling.com/help",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "fubo",
+  "name": "Fubo",
+  "name_zh_hant": "Fubo",
+  "name_zh_hans": "Fubo",
+  "patterns": [
+   "FUBO"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": false,
+  "cancel_method": "web",
+  "cancel_url": "https://support.fubo.tv/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Fubo account on the web.",
+    "Open support.fubo.tv and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Fubo 帳戶。",
+    "打開 support.fubo.tv，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Fubo 账户。",
+    "打开 support.fubo.tv，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.fubo.tv/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "starz",
+  "name": "Starz",
+  "name_zh_hant": "Starz",
+  "name_zh_hans": "Starz",
+  "patterns": [
+   "\\bSTARZ"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.starz.com/us/en/faq",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Starz account on the web.",
+    "Open www.starz.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Starz 帳戶。",
+    "打開 www.starz.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Starz 账户。",
+    "打开 www.starz.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.starz.com/us/en/faq",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "discovery_plus",
+  "name": "discovery+",
+  "name_zh_hant": "discovery+",
+  "name_zh_hans": "discovery+",
+  "patterns": [
+   "DISCOVERY ?PLUS",
+   "DISCOVERY\\+"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.discoveryplus.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your discovery+ account on the web.",
+    "Open help.discoveryplus.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 discovery+ 帳戶。",
+    "打開 help.discoveryplus.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 discovery+ 账户。",
+    "打开 help.discoveryplus.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.discoveryplus.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "amc_plus",
+  "name": "AMC+",
+  "name_zh_hant": "AMC+",
+  "name_zh_hans": "AMC+",
+  "patterns": [
+   "AMC ?PLUS",
+   "AMC\\+"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.amcplus.com/faq",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your AMC+ account on the web.",
+    "Open www.amcplus.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 AMC+ 帳戶。",
+    "打開 www.amcplus.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 AMC+ 账户。",
+    "打开 www.amcplus.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.amcplus.com/faq",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "britbox",
+  "name": "BritBox",
+  "name_zh_hant": "BritBox",
+  "name_zh_hans": "BritBox",
+  "patterns": [
+   "BRITBOX"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.britbox.com/us/help",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your BritBox account on the web.",
+    "Open www.britbox.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 BritBox 帳戶。",
+    "打開 www.britbox.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 BritBox 账户。",
+    "打开 www.britbox.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.britbox.com/us/help",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "iqiyi",
+  "name": "iQIYI",
+  "name_zh_hant": "愛奇藝",
+  "name_zh_hans": "爱奇艺",
+  "patterns": [
+   "IQIYI",
+   "IQ\\.COM"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.iq.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your iQIYI account on the web.",
+    "Open www.iq.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 愛奇藝 帳戶。",
+    "打開 www.iq.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 爱奇艺 账户。",
+    "打开 www.iq.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.iq.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "youku",
+  "name": "Youku",
+  "name_zh_hant": "優酷",
+  "name_zh_hans": "优酷",
+  "patterns": [
+   "YOUKU"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.youku.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Youku account on the web.",
+    "Open www.youku.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 優酷 帳戶。",
+    "打開 www.youku.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 优酷 账户。",
+    "打开 www.youku.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.youku.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "wetv",
+  "name": "WeTV (Tencent Video)",
+  "name_zh_hant": "WeTV 騰訊視頻",
+  "name_zh_hans": "WeTV 腾讯视频",
+  "patterns": [
+   "\\bWETV\\b",
+   "TENCENT ?VIDEO"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://wetv.vip/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your WeTV (Tencent Video) account on the web.",
+    "Open wetv.vip and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 WeTV 騰訊視頻 帳戶。",
+    "打開 wetv.vip，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 WeTV 腾讯视频 账户。",
+    "打开 wetv.vip，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://wetv.vip/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "tvb_anywhere",
+  "name": "TVB Anywhere",
+  "name_zh_hant": "TVB Anywhere",
+  "name_zh_hans": "TVB Anywhere",
+  "patterns": [
+   "TVB"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.tvbanywhere.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your TVB Anywhere account on the web.",
+    "Open www.tvbanywhere.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 TVB Anywhere 帳戶。",
+    "打開 www.tvbanywhere.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 TVB Anywhere 账户。",
+    "打开 www.tvbanywhere.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.tvbanywhere.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "viki",
+  "name": "Rakuten Viki",
+  "name_zh_hant": "Rakuten Viki",
+  "name_zh_hans": "Rakuten Viki",
+  "patterns": [
+   "\\bVIKI\\b"
+  ],
+  "category": "video",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.viki.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Rakuten Viki account on the web.",
+    "Open support.viki.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Rakuten Viki 帳戶。",
+    "打開 support.viki.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Rakuten Viki 账户。",
+    "打开 support.viki.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.viki.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "name_zh_hant": "Spotify",
+  "name_zh_hans": "Spotify",
+  "patterns": [
+   "SPOTIFY"
+  ],
+  "category": "music",
+  "kind": "subscription",
+  "yearly_possible": false,
+  "cancel_method": "web",
+  "cancel_url": "https://support.spotify.com/us/article/cancel-premium/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Spotify account on the web.",
+    "Open support.spotify.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Spotify 帳戶。",
+    "打開 support.spotify.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Spotify 账户。",
+    "打开 support.spotify.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.spotify.com/us/article/cancel-premium/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "apple",
+  "name": "Apple (App Store, iCloud+, Apple TV+, Apple Music)",
+  "name_zh_hant": "Apple（App Store、iCloud+、Apple TV+、Apple Music）",
+  "name_zh_hans": "Apple（App Store、iCloud+、Apple TV+、Apple Music）",
+  "patterns": [
+   "APPLE\\.COM/BILL",
+   "^APPLE\\.COM",
+   "ITUNES"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "apple",
+  "cancel_url": "https://support.apple.com/en-us/118428",
+  "cancel_steps": {
+   "en": [
+    "On iPhone or iPad, open Settings and tap your name.",
+    "Tap Subscriptions, then the one you want to stop.",
+    "Tap Cancel Subscription. Apple's guide has other devices."
+   ],
+   "zh-Hant": [
+    "在 iPhone 或 iPad 打開「設定」，點你的名字。",
+    "點「訂閱項目」，再點想停止的那一項。",
+    "點「取消訂閱」。其他裝置可看 Apple 的說明。"
+   ],
+   "zh-Hans": [
+    "在 iPhone 或 iPad 打开“设置”，点你的名字。",
+    "点“订阅”，再点想停止的那一项。",
+    "点“取消订阅”。其他设备可看 Apple 的说明。"
+   ]
+  },
+  "source_url": "https://support.apple.com/en-us/118428",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "amazon_music",
+  "name": "Amazon Music Unlimited",
+  "name_zh_hant": "Amazon Music Unlimited",
+  "name_zh_hans": "Amazon Music Unlimited",
+  "patterns": [
+   "AMAZON ?MUSIC",
+   "AMZN ?MUSIC"
+  ],
+  "category": "music",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "amazon",
+  "cancel_url": "https://www.amazon.com/music/settings",
+  "cancel_steps": {
+   "en": [
+    "Sign in to Amazon.",
+    "Open www.amazon.com (Memberships and Subscriptions).",
+    "Choose the membership and end it, then check the end date."
+   ],
+   "zh-Hant": [
+    "登入 Amazon。",
+    "打開 www.amazon.com（Memberships and Subscriptions）。",
+    "選擇該會籍並結束它，再確認結束日期。"
+   ],
+   "zh-Hans": [
+    "登录 Amazon。",
+    "打开 www.amazon.com（Memberships and Subscriptions）。",
+    "选择该会籍并结束它，再确认结束日期。"
+   ]
+  },
+  "source_url": "https://www.amazon.com/music/settings",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "tidal",
+  "name": "Tidal",
+  "name_zh_hant": "Tidal",
+  "name_zh_hans": "Tidal",
+  "patterns": [
+   "\\bTIDAL\\b"
+  ],
+  "category": "music",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.tidal.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Tidal account on the web.",
+    "Open support.tidal.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Tidal 帳戶。",
+    "打開 support.tidal.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Tidal 账户。",
+    "打开 support.tidal.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.tidal.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "pandora",
+  "name": "Pandora",
+  "name_zh_hant": "Pandora",
+  "name_zh_hans": "Pandora",
+  "patterns": [
+   "PANDORA"
+  ],
+  "category": "music",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.pandora.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Pandora account on the web.",
+    "Open help.pandora.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Pandora 帳戶。",
+    "打開 help.pandora.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Pandora 账户。",
+    "打开 help.pandora.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.pandora.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "siriusxm",
+  "name": "SiriusXM",
+  "name_zh_hant": "SiriusXM",
+  "name_zh_hans": "SiriusXM",
+  "patterns": [
+   "SIRIUS"
+  ],
+  "category": "music",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.siriusxm.com/support",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your SiriusXM account on the web.",
+    "Open www.siriusxm.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 SiriusXM 帳戶。",
+    "打開 www.siriusxm.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 SiriusXM 账户。",
+    "打开 www.siriusxm.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.siriusxm.com/support",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "audible",
+  "name": "Audible",
+  "name_zh_hant": "Audible",
+  "name_zh_hans": "Audible",
+  "patterns": [
+   "AUDIBLE"
+  ],
+  "category": "books",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.audible.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Audible account on the web.",
+    "Open help.audible.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Audible 帳戶。",
+    "打開 help.audible.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Audible 账户。",
+    "打开 help.audible.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.audible.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "kindle_unlimited",
+  "name": "Kindle Unlimited",
+  "name_zh_hant": "Kindle Unlimited",
+  "name_zh_hans": "Kindle Unlimited",
+  "patterns": [
+   "KINDLE ?(UNLTD|UNLIMITED|SVCS)"
+  ],
+  "category": "books",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "amazon",
+  "cancel_url": "https://www.amazon.com/kindle-dbs/ku/ku-central",
+  "cancel_steps": {
+   "en": [
+    "Sign in to Amazon.",
+    "Open www.amazon.com (Memberships and Subscriptions).",
+    "Choose the membership and end it, then check the end date."
+   ],
+   "zh-Hant": [
+    "登入 Amazon。",
+    "打開 www.amazon.com（Memberships and Subscriptions）。",
+    "選擇該會籍並結束它，再確認結束日期。"
+   ],
+   "zh-Hans": [
+    "登录 Amazon。",
+    "打开 www.amazon.com（Memberships and Subscriptions）。",
+    "选择该会籍并结束它，再确认结束日期。"
+   ]
+  },
+  "source_url": "https://www.amazon.com/kindle-dbs/ku/ku-central",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "kkbox",
+  "name": "KKBOX",
+  "name_zh_hant": "KKBOX",
+  "name_zh_hans": "KKBOX",
+  "patterns": [
+   "KKBOX"
+  ],
+  "category": "music",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.kkbox.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your KKBOX account on the web.",
+    "Open help.kkbox.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 KKBOX 帳戶。",
+    "打開 help.kkbox.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 KKBOX 账户。",
+    "打开 help.kkbox.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.kkbox.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "amazon_prime",
+  "name": "Amazon Prime",
+  "name_zh_hant": "Amazon Prime",
+  "name_zh_hans": "Amazon Prime",
+  "patterns": [
+   "AMAZON PRIME",
+   "PRIME MEMBERSHIP",
+   "AMZN PRIME"
+  ],
+  "category": "shopping",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "amazon",
+  "cancel_url": "https://www.amazon.com/mc",
+  "cancel_steps": {
+   "en": [
+    "Sign in to Amazon.",
+    "Open www.amazon.com (Memberships and Subscriptions).",
+    "Choose the membership and end it, then check the end date."
+   ],
+   "zh-Hant": [
+    "登入 Amazon。",
+    "打開 www.amazon.com（Memberships and Subscriptions）。",
+    "選擇該會籍並結束它，再確認結束日期。"
+   ],
+   "zh-Hans": [
+    "登录 Amazon。",
+    "打开 www.amazon.com（Memberships and Subscriptions）。",
+    "选择该会籍并结束它，再确认结束日期。"
+   ]
+  },
+  "source_url": "https://www.amazon.com/mc",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "chatgpt",
+  "name": "ChatGPT Plus",
+  "name_zh_hant": "ChatGPT Plus",
+  "name_zh_hans": "ChatGPT Plus",
+  "patterns": [
+   "OPENAI",
+   "CHATGPT"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-plus-subscription",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your ChatGPT Plus account on the web.",
+    "Open help.openai.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 ChatGPT Plus 帳戶。",
+    "打開 help.openai.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 ChatGPT Plus 账户。",
+    "打开 help.openai.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-plus-subscription",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "microsoft_365",
+  "name": "Microsoft 365",
+  "name_zh_hant": "Microsoft 365",
+  "name_zh_hans": "Microsoft 365",
+  "patterns": [
+   "MICROSOFT\\*?.*365",
+   "MSFT\\*?.*365",
+   "MICROSOFT\\*MICROSOFT 365"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.microsoft.com/en-us/account-billing/cancel-a-microsoft-subscription-b1c8be5d-f1b6-4b5c-8f8f-8a7a1d0d55e5",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Microsoft 365 account on the web.",
+    "Open support.microsoft.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Microsoft 365 帳戶。",
+    "打開 support.microsoft.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Microsoft 365 账户。",
+    "打开 support.microsoft.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.microsoft.com/en-us/account-billing/cancel-a-microsoft-subscription-b1c8be5d-f1b6-4b5c-8f8f-8a7a1d0d55e5",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "xbox",
+  "name": "Xbox Game Pass",
+  "name_zh_hant": "Xbox Game Pass",
+  "name_zh_hans": "Xbox Game Pass",
+  "patterns": [
+   "XBOX",
+   "GAME ?PASS"
+  ],
+  "category": "gaming",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscriptions",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Xbox Game Pass account on the web.",
+    "Open support.xbox.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Xbox Game Pass 帳戶。",
+    "打開 support.xbox.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Xbox Game Pass 账户。",
+    "打开 support.xbox.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscriptions",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "playstation_plus",
+  "name": "PlayStation Plus",
+  "name_zh_hant": "PlayStation Plus",
+  "name_zh_hans": "PlayStation Plus",
+  "patterns": [
+   "PLAYSTATION",
+   "SONY ?INTERACTIVE",
+   "\\bPSN\\b"
+  ],
+  "category": "gaming",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-subscription/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your PlayStation Plus account on the web.",
+    "Open www.playstation.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 PlayStation Plus 帳戶。",
+    "打開 www.playstation.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 PlayStation Plus 账户。",
+    "打开 www.playstation.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-subscription/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "nintendo_online",
+  "name": "Nintendo Switch Online",
+  "name_zh_hant": "Nintendo Switch Online",
+  "name_zh_hans": "Nintendo Switch Online",
+  "patterns": [
+   "NINTENDO"
+  ],
+  "category": "gaming",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://en-americas-support.nintendo.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Nintendo Switch Online account on the web.",
+    "Open en-americas-support.nintendo.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Nintendo Switch Online 帳戶。",
+    "打開 en-americas-support.nintendo.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Nintendo Switch Online 账户。",
+    "打开 en-americas-support.nintendo.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://en-americas-support.nintendo.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "adobe",
+  "name": "Adobe",
+  "name_zh_hant": "Adobe",
+  "name_zh_hans": "Adobe",
+  "patterns": [
+   "ADOBE"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://helpx.adobe.com/manage-account/using/cancel-subscription.html",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Adobe account on the web.",
+    "Open helpx.adobe.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Adobe 帳戶。",
+    "打開 helpx.adobe.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Adobe 账户。",
+    "打开 helpx.adobe.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://helpx.adobe.com/manage-account/using/cancel-subscription.html",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "dropbox",
+  "name": "Dropbox",
+  "name_zh_hant": "Dropbox",
+  "name_zh_hans": "Dropbox",
+  "patterns": [
+   "DROPBOX"
+  ],
+  "category": "storage",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.dropbox.com/plans/downgrade-dropbox-plans",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Dropbox account on the web.",
+    "Open help.dropbox.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Dropbox 帳戶。",
+    "打開 help.dropbox.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Dropbox 账户。",
+    "打开 help.dropbox.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.dropbox.com/plans/downgrade-dropbox-plans",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "google_one",
+  "name": "Google One",
+  "name_zh_hant": "Google One",
+  "name_zh_hans": "Google One",
+  "patterns": [
+   "GOOGLE ?\\*?GOOGLE ?ONE",
+   "GOOGLE ?\\*?GOOGLE STORAGE",
+   "GOOGLE ?\\*?STORAGE",
+   "GOOGLE ONE"
+  ],
+  "category": "storage",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "google",
+  "cancel_url": "https://support.google.com/googleone/answer/9140429",
+  "cancel_steps": {
+   "en": [
+    "Sign in to the Google account that pays for Google One.",
+    "Open support.google.com and follow the steps for cancelling.",
+    "Check that the end date is shown on your account."
+   ],
+   "zh-Hant": [
+    "登入付款給 Google One 的 Google 帳戶。",
+    "打開 support.google.com，按取消步驟操作。",
+    "確認帳戶上顯示了結束日期。"
+   ],
+   "zh-Hans": [
+    "登录付款给 Google One 的 Google 账户。",
+    "打开 support.google.com，按取消步骤操作。",
+    "确认账户上显示了结束日期。"
+   ]
+  },
+  "source_url": "https://support.google.com/googleone/answer/9140429",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "name_zh_hant": "Canva",
+  "name_zh_hans": "Canva",
+  "patterns": [
+   "CANVA"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.canva.com/help/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Canva account on the web.",
+    "Open www.canva.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Canva 帳戶。",
+    "打開 www.canva.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Canva 账户。",
+    "打开 www.canva.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.canva.com/help/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "grammarly",
+  "name": "Grammarly",
+  "name_zh_hant": "Grammarly",
+  "name_zh_hans": "Grammarly",
+  "patterns": [
+   "GRAMMARLY"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.grammarly.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Grammarly account on the web.",
+    "Open support.grammarly.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Grammarly 帳戶。",
+    "打開 support.grammarly.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Grammarly 账户。",
+    "打开 support.grammarly.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.grammarly.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "onepassword",
+  "name": "1Password",
+  "name_zh_hant": "1Password",
+  "name_zh_hans": "1Password",
+  "patterns": [
+   "1PASSWORD"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.1password.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your 1Password account on the web.",
+    "Open support.1password.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 1Password 帳戶。",
+    "打開 support.1password.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 1Password 账户。",
+    "打开 support.1password.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.1password.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "nordvpn",
+  "name": "NordVPN",
+  "name_zh_hant": "NordVPN",
+  "name_zh_hans": "NordVPN",
+  "patterns": [
+   "NORD ?VPN",
+   "NORDSEC"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.nordvpn.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your NordVPN account on the web.",
+    "Open support.nordvpn.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 NordVPN 帳戶。",
+    "打開 support.nordvpn.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 NordVPN 账户。",
+    "打开 support.nordvpn.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.nordvpn.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "expressvpn",
+  "name": "ExpressVPN",
+  "name_zh_hant": "ExpressVPN",
+  "name_zh_hans": "ExpressVPN",
+  "patterns": [
+   "EXPRESS ?VPN"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.expressvpn.com/support/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your ExpressVPN account on the web.",
+    "Open www.expressvpn.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 ExpressVPN 帳戶。",
+    "打開 www.expressvpn.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 ExpressVPN 账户。",
+    "打开 www.expressvpn.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.expressvpn.com/support/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "zoom",
+  "name": "Zoom",
+  "name_zh_hant": "Zoom",
+  "name_zh_hans": "Zoom",
+  "patterns": [
+   "ZOOM\\.US",
+   "\\bZOOM\\b"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.zoom.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Zoom account on the web.",
+    "Open support.zoom.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Zoom 帳戶。",
+    "打開 support.zoom.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Zoom 账户。",
+    "打开 support.zoom.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.zoom.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "name_zh_hant": "Notion",
+  "name_zh_hans": "Notion",
+  "patterns": [
+   "NOTION"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.notion.com/help",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Notion account on the web.",
+    "Open www.notion.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Notion 帳戶。",
+    "打開 www.notion.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Notion 账户。",
+    "打开 www.notion.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.notion.com/help",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "duolingo",
+  "name": "Duolingo",
+  "name_zh_hant": "Duolingo",
+  "name_zh_hans": "Duolingo",
+  "patterns": [
+   "DUOLINGO"
+  ],
+  "category": "education",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.duolingo.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Duolingo account on the web.",
+    "Open support.duolingo.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Duolingo 帳戶。",
+    "打開 support.duolingo.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Duolingo 账户。",
+    "打开 support.duolingo.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.duolingo.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "linkedin_premium",
+  "name": "LinkedIn Premium",
+  "name_zh_hant": "LinkedIn Premium",
+  "name_zh_hans": "LinkedIn Premium",
+  "patterns": [
+   "LINKEDIN"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.linkedin.com/help/linkedin/answer/a1338574",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your LinkedIn Premium account on the web.",
+    "Open www.linkedin.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 LinkedIn Premium 帳戶。",
+    "打開 www.linkedin.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 LinkedIn Premium 账户。",
+    "打开 www.linkedin.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.linkedin.com/help/linkedin/answer/a1338574",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "name_zh_hant": "GitHub",
+  "name_zh_hans": "GitHub",
+  "patterns": [
+   "GITHUB"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://docs.github.com/en/billing",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your GitHub account on the web.",
+    "Open docs.github.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 GitHub 帳戶。",
+    "打開 docs.github.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 GitHub 账户。",
+    "打开 docs.github.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://docs.github.com/en/billing",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "norton",
+  "name": "Norton",
+  "name_zh_hant": "Norton",
+  "name_zh_hans": "Norton",
+  "patterns": [
+   "NORTON"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.norton.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Norton account on the web.",
+    "Open support.norton.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Norton 帳戶。",
+    "打開 support.norton.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Norton 账户。",
+    "打开 support.norton.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.norton.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "mcafee",
+  "name": "McAfee",
+  "name_zh_hant": "McAfee",
+  "name_zh_hans": "McAfee",
+  "patterns": [
+   "MCAFEE"
+  ],
+  "category": "software",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.mcafee.com/support/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your McAfee account on the web.",
+    "Open www.mcafee.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 McAfee 帳戶。",
+    "打開 www.mcafee.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 McAfee 账户。",
+    "打开 www.mcafee.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.mcafee.com/support/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "nytimes",
+  "name": "New York Times",
+  "name_zh_hant": "紐約時報",
+  "name_zh_hans": "纽约时报",
+  "patterns": [
+   "NYTIMES",
+   "NEW YORK TIMES",
+   "\\bNYT\\b"
+  ],
+  "category": "news",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.nytimes.com/hc/en-us",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your New York Times account on the web.",
+    "Open help.nytimes.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 紐約時報 帳戶。",
+    "打開 help.nytimes.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 纽约时报 账户。",
+    "打开 help.nytimes.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.nytimes.com/hc/en-us",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "wsj",
+  "name": "Wall Street Journal",
+  "name_zh_hant": "華爾街日報",
+  "name_zh_hans": "华尔街日报",
+  "patterns": [
+   "\\bWSJ\\b",
+   "WALL ST(REET)? JOURNAL",
+   "DOW JONES"
+  ],
+  "category": "news",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://customercenter.wsj.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Wall Street Journal account on the web.",
+    "Open customercenter.wsj.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 華爾街日報 帳戶。",
+    "打開 customercenter.wsj.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 华尔街日报 账户。",
+    "打开 customercenter.wsj.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://customercenter.wsj.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "washington_post",
+  "name": "Washington Post",
+  "name_zh_hant": "華盛頓郵報",
+  "name_zh_hans": "华盛顿邮报",
+  "patterns": [
+   "WASHINGTON ?POST",
+   "WAPO"
+  ],
+  "category": "news",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://helpcenter.washingtonpost.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Washington Post account on the web.",
+    "Open helpcenter.washingtonpost.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 華盛頓郵報 帳戶。",
+    "打開 helpcenter.washingtonpost.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 华盛顿邮报 账户。",
+    "打开 helpcenter.washingtonpost.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://helpcenter.washingtonpost.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "economist",
+  "name": "The Economist",
+  "name_zh_hant": "經濟學人",
+  "name_zh_hans": "经济学人",
+  "patterns": [
+   "ECONOMIST"
+  ],
+  "category": "news",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://myaccount.economist.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your The Economist account on the web.",
+    "Open myaccount.economist.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 經濟學人 帳戶。",
+    "打開 myaccount.economist.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 经济学人 账户。",
+    "打开 myaccount.economist.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://myaccount.economist.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "la_times",
+  "name": "Los Angeles Times",
+  "name_zh_hant": "洛杉磯時報",
+  "name_zh_hans": "洛杉矶时报",
+  "patterns": [
+   "LA ?TIMES",
+   "LOS ANGELES TIMES"
+  ],
+  "category": "news",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://membership.latimes.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Los Angeles Times account on the web.",
+    "Open membership.latimes.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 洛杉磯時報 帳戶。",
+    "打開 membership.latimes.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 洛杉矶时报 账户。",
+    "打开 membership.latimes.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://membership.latimes.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "medium",
+  "name": "Medium",
+  "name_zh_hant": "Medium",
+  "name_zh_hans": "Medium",
+  "patterns": [
+   "MEDIUM\\.COM",
+   "\\bMEDIUM\\b"
+  ],
+  "category": "news",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.medium.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Medium account on the web.",
+    "Open help.medium.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Medium 帳戶。",
+    "打開 help.medium.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Medium 账户。",
+    "打开 help.medium.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.medium.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "patreon",
+  "name": "Patreon",
+  "name_zh_hant": "Patreon",
+  "name_zh_hans": "Patreon",
+  "patterns": [
+   "PATREON"
+  ],
+  "category": "other",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.patreon.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Patreon account on the web.",
+    "Open support.patreon.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Patreon 帳戶。",
+    "打開 support.patreon.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Patreon 账户。",
+    "打开 support.patreon.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.patreon.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "planet_fitness",
+  "name": "Planet Fitness",
+  "name_zh_hant": "Planet Fitness",
+  "name_zh_hans": "Planet Fitness",
+  "patterns": [
+   "PLANET ?FIT",
+   "^PF\\*PLANET"
+  ],
+  "category": "fitness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "store",
+  "cancel_url": "https://www.planetfitness.com/about-planet-fitness/customer-service",
+  "cancel_steps": {
+   "en": [
+    "Planet Fitness may not let you cancel online.",
+    "Check www.planetfitness.com for the current way to cancel, such as at your club or by letter.",
+    "Ask for written confirmation and keep it."
+   ],
+   "zh-Hant": [
+    "Planet Fitness 可能不能在網上取消。",
+    "到 www.planetfitness.com 查看現時的取消方法，例如到分店或寄信。",
+    "要求書面確認並保留。"
+   ],
+   "zh-Hans": [
+    "Planet Fitness 可能不能在网上取消。",
+    "到 www.planetfitness.com 查看现时的取消方法，例如到门店或寄信。",
+    "要求书面确认并保留。"
+   ]
+  },
+  "source_url": "https://www.planetfitness.com/about-planet-fitness/customer-service",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "peloton",
+  "name": "Peloton",
+  "name_zh_hant": "Peloton",
+  "name_zh_hans": "Peloton",
+  "patterns": [
+   "PELOTON"
+  ],
+  "category": "fitness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.onepeloton.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Peloton account on the web.",
+    "Open support.onepeloton.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Peloton 帳戶。",
+    "打開 support.onepeloton.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Peloton 账户。",
+    "打开 support.onepeloton.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.onepeloton.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "strava",
+  "name": "Strava",
+  "name_zh_hant": "Strava",
+  "name_zh_hans": "Strava",
+  "patterns": [
+   "STRAVA"
+  ],
+  "category": "fitness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.strava.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Strava account on the web.",
+    "Open support.strava.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Strava 帳戶。",
+    "打開 support.strava.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Strava 账户。",
+    "打开 support.strava.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.strava.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "classpass",
+  "name": "ClassPass",
+  "name_zh_hant": "ClassPass",
+  "name_zh_hans": "ClassPass",
+  "patterns": [
+   "CLASSPASS"
+  ],
+  "category": "fitness",
+  "kind": "subscription",
+  "yearly_possible": false,
+  "cancel_method": "web",
+  "cancel_url": "https://help.classpass.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your ClassPass account on the web.",
+    "Open help.classpass.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 ClassPass 帳戶。",
+    "打開 help.classpass.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 ClassPass 账户。",
+    "打开 help.classpass.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.classpass.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "la_fitness",
+  "name": "LA Fitness",
+  "name_zh_hant": "LA Fitness",
+  "name_zh_hans": "LA Fitness",
+  "patterns": [
+   "LA ?FITNESS"
+  ],
+  "category": "fitness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "store",
+  "cancel_url": "https://www.lafitness.com/",
+  "cancel_steps": {
+   "en": [
+    "LA Fitness may not let you cancel online.",
+    "Check www.lafitness.com for the current way to cancel, such as at your club or by letter.",
+    "Ask for written confirmation and keep it."
+   ],
+   "zh-Hant": [
+    "LA Fitness 可能不能在網上取消。",
+    "到 www.lafitness.com 查看現時的取消方法，例如到分店或寄信。",
+    "要求書面確認並保留。"
+   ],
+   "zh-Hans": [
+    "LA Fitness 可能不能在网上取消。",
+    "到 www.lafitness.com 查看现时的取消方法，例如到门店或寄信。",
+    "要求书面确认并保留。"
+   ]
+  },
+  "source_url": "https://www.lafitness.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "twenty_four_hour",
+  "name": "24 Hour Fitness",
+  "name_zh_hant": "24 Hour Fitness",
+  "name_zh_hans": "24 Hour Fitness",
+  "patterns": [
+   "24 ?HOUR ?FIT"
+  ],
+  "category": "fitness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "store",
+  "cancel_url": "https://www.24hourfitness.com/",
+  "cancel_steps": {
+   "en": [
+    "24 Hour Fitness may not let you cancel online.",
+    "Check www.24hourfitness.com for the current way to cancel, such as at your club or by letter.",
+    "Ask for written confirmation and keep it."
+   ],
+   "zh-Hant": [
+    "24 Hour Fitness 可能不能在網上取消。",
+    "到 www.24hourfitness.com 查看現時的取消方法，例如到分店或寄信。",
+    "要求書面確認並保留。"
+   ],
+   "zh-Hans": [
+    "24 Hour Fitness 可能不能在网上取消。",
+    "到 www.24hourfitness.com 查看现时的取消方法，例如到门店或寄信。",
+    "要求书面确认并保留。"
+   ]
+  },
+  "source_url": "https://www.24hourfitness.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "headspace",
+  "name": "Headspace",
+  "name_zh_hant": "Headspace",
+  "name_zh_hans": "Headspace",
+  "patterns": [
+   "HEADSPACE"
+  ],
+  "category": "wellness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.headspace.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Headspace account on the web.",
+    "Open help.headspace.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Headspace 帳戶。",
+    "打開 help.headspace.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Headspace 账户。",
+    "打开 help.headspace.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.headspace.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "calm",
+  "name": "Calm",
+  "name_zh_hant": "Calm",
+  "name_zh_hans": "Calm",
+  "patterns": [
+   "\\bCALM\\b",
+   "CALM\\.COM"
+  ],
+  "category": "wellness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.calm.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Calm account on the web.",
+    "Open support.calm.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Calm 帳戶。",
+    "打開 support.calm.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Calm 账户。",
+    "打开 support.calm.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.calm.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "noom",
+  "name": "Noom",
+  "name_zh_hant": "Noom",
+  "name_zh_hans": "Noom",
+  "patterns": [
+   "\\bNOOM\\b"
+  ],
+  "category": "wellness",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.noom.com/support/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Noom account on the web.",
+    "Open www.noom.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Noom 帳戶。",
+    "打開 www.noom.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Noom 账户。",
+    "打开 www.noom.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.noom.com/support/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "dashpass",
+  "name": "DoorDash DashPass",
+  "name_zh_hant": "DoorDash DashPass",
+  "name_zh_hans": "DoorDash DashPass",
+  "patterns": [
+   "DASHPASS",
+   "DOORDASH ?DASHPASS"
+  ],
+  "category": "food",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.doordash.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your DoorDash DashPass account on the web.",
+    "Open help.doordash.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 DoorDash DashPass 帳戶。",
+    "打開 help.doordash.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 DoorDash DashPass 账户。",
+    "打开 help.doordash.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.doordash.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "uber_one",
+  "name": "Uber One",
+  "name_zh_hant": "Uber One",
+  "name_zh_hans": "Uber One",
+  "patterns": [
+   "UBER ?\\*?ONE",
+   "UBER ?\\*?PASS"
+  ],
+  "category": "food",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://help.uber.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Uber One account on the web.",
+    "Open help.uber.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Uber One 帳戶。",
+    "打開 help.uber.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Uber One 账户。",
+    "打开 help.uber.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://help.uber.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "instacart_plus",
+  "name": "Instacart+",
+  "name_zh_hant": "Instacart+",
+  "name_zh_hans": "Instacart+",
+  "patterns": [
+   "INSTACART ?\\+?\\s?(PLUS|MEMBERSHIP)",
+   "INSTACART\\+"
+  ],
+  "category": "food",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.instacart.com/help",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Instacart+ account on the web.",
+    "Open www.instacart.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Instacart+ 帳戶。",
+    "打開 www.instacart.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Instacart+ 账户。",
+    "打开 www.instacart.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.instacart.com/help",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "grubhub_plus",
+  "name": "Grubhub+",
+  "name_zh_hant": "Grubhub+",
+  "name_zh_hans": "Grubhub+",
+  "patterns": [
+   "GRUBHUB ?\\+",
+   "GRUBHUB ?PLUS"
+  ],
+  "category": "food",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://customer-care.grubhub.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Grubhub+ account on the web.",
+    "Open customer-care.grubhub.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Grubhub+ 帳戶。",
+    "打開 customer-care.grubhub.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Grubhub+ 账户。",
+    "打开 customer-care.grubhub.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://customer-care.grubhub.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "hellofresh",
+  "name": "HelloFresh",
+  "name_zh_hant": "HelloFresh",
+  "name_zh_hans": "HelloFresh",
+  "patterns": [
+   "HELLO ?FRESH"
+  ],
+  "category": "food",
+  "kind": "subscription",
+  "yearly_possible": false,
+  "cancel_method": "web",
+  "cancel_url": "https://www.hellofresh.com/about/faq",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your HelloFresh account on the web.",
+    "Open www.hellofresh.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 HelloFresh 帳戶。",
+    "打開 www.hellofresh.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 HelloFresh 账户。",
+    "打开 www.hellofresh.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.hellofresh.com/about/faq",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "walmart_plus",
+  "name": "Walmart+",
+  "name_zh_hant": "Walmart+",
+  "name_zh_hans": "Walmart+",
+  "patterns": [
+   "WALMART ?\\+",
+   "WALMART ?PLUS",
+   "WMT ?PLUS"
+  ],
+  "category": "shopping",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://www.walmart.com/help",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Walmart+ account on the web.",
+    "Open www.walmart.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Walmart+ 帳戶。",
+    "打開 www.walmart.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Walmart+ 账户。",
+    "打开 www.walmart.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://www.walmart.com/help",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "costco",
+  "name": "Costco membership",
+  "name_zh_hant": "Costco 會籍",
+  "name_zh_hans": "Costco 会籍",
+  "patterns": [
+   "COSTCO ?(MEMBER|MBR|ANNUAL)"
+  ],
+  "category": "shopping",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "store",
+  "cancel_url": "https://customerservice.costco.com/",
+  "cancel_steps": {
+   "en": [
+    "Costco membership may not let you cancel online.",
+    "Check customerservice.costco.com for the current way to cancel, such as at your club or by letter.",
+    "Ask for written confirmation and keep it."
+   ],
+   "zh-Hant": [
+    "Costco 會籍 可能不能在網上取消。",
+    "到 customerservice.costco.com 查看現時的取消方法，例如到分店或寄信。",
+    "要求書面確認並保留。"
+   ],
+   "zh-Hans": [
+    "Costco 会籍 可能不能在网上取消。",
+    "到 customerservice.costco.com 查看现时的取消方法，例如到门店或寄信。",
+    "要求书面确认并保留。"
+   ]
+  },
+  "source_url": "https://customerservice.costco.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "ring",
+  "name": "Ring Protect",
+  "name_zh_hant": "Ring Protect",
+  "name_zh_hans": "Ring Protect",
+  "patterns": [
+   "\\bRING\\b.*(PROTECT|PLAN|SUBSCR)",
+   "RING\\.COM"
+  ],
+  "category": "home",
+  "kind": "subscription",
+  "yearly_possible": true,
+  "cancel_method": "web",
+  "cancel_url": "https://support.ring.com/",
+  "cancel_steps": {
+   "en": [
+    "Sign in to your Ring Protect account on the web.",
+    "Open support.ring.com and find the page about cancelling.",
+    "Cancel there and keep the confirmation email."
+   ],
+   "zh-Hant": [
+    "在網頁登入你的 Ring Protect 帳戶。",
+    "打開 support.ring.com，找到取消訂閱的頁面。",
+    "在那裏取消，並保留確認電郵。"
+   ],
+   "zh-Hans": [
+    "在网页登录你的 Ring Protect 账户。",
+    "打开 support.ring.com，找到取消订阅的页面。",
+    "在那里取消，并保留确认邮件。"
+   ]
+  },
+  "source_url": "https://support.ring.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "tmobile",
+  "name": "T-Mobile",
+  "name_zh_hant": "T-Mobile",
+  "name_zh_hans": "T-Mobile",
+  "patterns": [
+   "T-?MOBILE"
+  ],
+  "category": "phone",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.t-mobile.com/contact-us",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact T-Mobile through www.t-mobile.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.t-mobile.com 聯絡 T-Mobile。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.t-mobile.com 联系 T-Mobile。"
+   ]
+  },
+  "source_url": "https://www.t-mobile.com/contact-us",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "verizon",
+  "name": "Verizon",
+  "name_zh_hant": "Verizon",
+  "name_zh_hans": "Verizon",
+  "patterns": [
+   "VERIZON",
+   "\\bVZW"
+  ],
+  "category": "phone",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.verizon.com/support/contact-us/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact Verizon through www.verizon.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.verizon.com 聯絡 Verizon。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.verizon.com 联系 Verizon。"
+   ]
+  },
+  "source_url": "https://www.verizon.com/support/contact-us/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "att",
+  "name": "AT&T",
+  "name_zh_hant": "AT&T",
+  "name_zh_hans": "AT&T",
+  "patterns": [
+   "\\bAT ?& ?T\\b",
+   "\\bATT\\b"
+  ],
+  "category": "phone",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.att.com/support/contact-us/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact AT&T through www.att.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.att.com 聯絡 AT&T。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.att.com 联系 AT&T。"
+   ]
+  },
+  "source_url": "https://www.att.com/support/contact-us/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "mint_mobile",
+  "name": "Mint Mobile",
+  "name_zh_hant": "Mint Mobile",
+  "name_zh_hans": "Mint Mobile",
+  "patterns": [
+   "MINT ?MOBILE"
+  ],
+  "category": "phone",
+  "kind": "bill",
+  "yearly_possible": true,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.mintmobile.com/help/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact Mint Mobile through www.mintmobile.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.mintmobile.com 聯絡 Mint Mobile。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.mintmobile.com 联系 Mint Mobile。"
+   ]
+  },
+  "source_url": "https://www.mintmobile.com/help/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "google_fi",
+  "name": "Google Fi",
+  "name_zh_hant": "Google Fi",
+  "name_zh_hans": "Google Fi",
+  "patterns": [
+   "GOOGLE ?\\*?FI\\b"
+  ],
+  "category": "phone",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://support.google.com/fi",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact Google Fi through support.google.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 support.google.com 聯絡 Google Fi。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 support.google.com 联系 Google Fi。"
+   ]
+  },
+  "source_url": "https://support.google.com/fi",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "spectrum",
+  "name": "Spectrum",
+  "name_zh_hant": "Spectrum",
+  "name_zh_hans": "Spectrum",
+  "patterns": [
+   "SPECTRUM",
+   "CHARTER COMM"
+  ],
+  "category": "internet",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.spectrum.net/contact-us",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact Spectrum through www.spectrum.net."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.spectrum.net 聯絡 Spectrum。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.spectrum.net 联系 Spectrum。"
+   ]
+  },
+  "source_url": "https://www.spectrum.net/contact-us",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "xfinity",
+  "name": "Xfinity",
+  "name_zh_hant": "Xfinity",
+  "name_zh_hans": "Xfinity",
+  "patterns": [
+   "XFINITY",
+   "COMCAST"
+  ],
+  "category": "internet",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.xfinity.com/support/contact-us",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact Xfinity through www.xfinity.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.xfinity.com 聯絡 Xfinity。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.xfinity.com 联系 Xfinity。"
+   ]
+  },
+  "source_url": "https://www.xfinity.com/support/contact-us",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "ladwp",
+  "name": "LADWP",
+  "name_zh_hant": "洛杉磯水電局",
+  "name_zh_hans": "洛杉矶水电局",
+  "patterns": [
+   "LADWP",
+   "LA DEPT OF WATER"
+  ],
+  "category": "utilities",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.ladwp.com/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact LADWP through www.ladwp.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.ladwp.com 聯絡 洛杉磯水電局。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.ladwp.com 联系 洛杉矶水电局。"
+   ]
+  },
+  "source_url": "https://www.ladwp.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "socalgas",
+  "name": "SoCalGas",
+  "name_zh_hant": "SoCalGas",
+  "name_zh_hans": "SoCalGas",
+  "patterns": [
+   "SOCALGAS",
+   "SO CAL GAS",
+   "SOUTHERN CALIFORNIA GAS"
+  ],
+  "category": "utilities",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.socalgas.com/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact SoCalGas through www.socalgas.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.socalgas.com 聯絡 SoCalGas。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.socalgas.com 联系 SoCalGas。"
+   ]
+  },
+  "source_url": "https://www.socalgas.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "sce",
+  "name": "Southern California Edison",
+  "name_zh_hant": "南加州愛迪生",
+  "name_zh_hans": "南加州爱迪生",
+  "patterns": [
+   "\\bSCE\\b",
+   "SO CAL EDISON",
+   "SOUTHERN CALIFORNIA EDISON"
+  ],
+  "category": "utilities",
+  "kind": "bill",
+  "yearly_possible": false,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.sce.com/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact Southern California Edison through www.sce.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.sce.com 聯絡 南加州愛迪生。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.sce.com 联系 南加州爱迪生。"
+   ]
+  },
+  "source_url": "https://www.sce.com/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "geico",
+  "name": "GEICO",
+  "name_zh_hant": "GEICO",
+  "name_zh_hans": "GEICO",
+  "patterns": [
+   "GEICO"
+  ],
+  "category": "insurance",
+  "kind": "bill",
+  "yearly_possible": true,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.geico.com/contact-us/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact GEICO through www.geico.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.geico.com 聯絡 GEICO。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.geico.com 联系 GEICO。"
+   ]
+  },
+  "source_url": "https://www.geico.com/contact-us/",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "state_farm",
+  "name": "State Farm",
+  "name_zh_hant": "State Farm",
+  "name_zh_hans": "State Farm",
+  "patterns": [
+   "STATE ?FARM"
+  ],
+  "category": "insurance",
+  "kind": "bill",
+  "yearly_possible": true,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.statefarm.com/customer-care",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact State Farm through www.statefarm.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.statefarm.com 聯絡 State Farm。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.statefarm.com 联系 State Farm。"
+   ]
+  },
+  "source_url": "https://www.statefarm.com/customer-care",
+  "checked_on": "2026-12-14"
+ },
+ {
+  "id": "progressive",
+  "name": "Progressive",
+  "name_zh_hant": "Progressive",
+  "name_zh_hans": "Progressive",
+  "patterns": [
+   "PROGRESSIVE"
+  ],
+  "category": "insurance",
+  "kind": "bill",
+  "yearly_possible": true,
+  "cancel_method": "bill",
+  "cancel_url": "https://www.progressive.com/contact-us/",
+  "cancel_steps": {
+   "en": [
+    "This is a household bill, not a subscription.",
+    "To change or stop it, contact Progressive through www.progressive.com."
+   ],
+   "zh-Hant": [
+    "這是家庭賬單，不是訂閱。",
+    "如要更改或停止，請透過 www.progressive.com 聯絡 Progressive。"
+   ],
+   "zh-Hans": [
+    "这是家庭账单，不是订阅。",
+    "如要更改或停止，请通过 www.progressive.com 联系 Progressive。"
+   ]
+  },
+  "source_url": "https://www.progressive.com/contact-us/",
+  "checked_on": "2026-12-14"
+ }
+]
