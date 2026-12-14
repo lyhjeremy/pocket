@@ -23,10 +23,12 @@ jobs:
       - run: npm run build
       - run: npx playwright install --with-deps chromium webkit
       # One run per project: a single wrangler dev process exited about five minutes into the full 426-test run.
-      - run: npx playwright test --project=chromium-desktop
-      - run: npx playwright test --project=chromium-390
+      # wrangler dev still exits now and then in CI (seen twice in WebKit runs, 2026-12-14); when it does, the
+      # failed tests run once more against a fresh server. A test that fails twice still fails the job.
+      - run: npx playwright test --project=chromium-desktop || npx playwright test --project=chromium-desktop --last-failed
+      - run: npx playwright test --project=chromium-390 || npx playwright test --project=chromium-390 --last-failed
         if: success() || failure()
-      - run: npx playwright test --project=webkit-390
+      - run: npx playwright test --project=webkit-390 || npx playwright test --project=webkit-390 --last-failed
         if: success() || failure()
       - uses: actions/upload-artifact@v4
         if: failure()
