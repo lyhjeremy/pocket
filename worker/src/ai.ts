@@ -185,7 +185,9 @@ export async function runTask<T>(env: Env, o: RunOpts<T>): Promise<AiResult & { 
     } catch (e) {
       console.log(JSON.stringify({ ai_error: o.task, model, message: String((e as Error)?.message ?? e).slice(0, 300) }));
       await record(env, o.task, (e as { neurons?: number }).neurons ?? 0, 'error');
-      if (!geminiOk) throw new HttpError(503, 'ai_unavailable', 'The AI could not answer.');
+      // 4006: Cloudflare's own count says the free daily allowance is gone, which the Worker's estimate can miss.
+      if (/\b4006\b/.test(String((e as Error)?.message))) { if (!geminiOk) throw new HttpError(503, 'budget_used'); }
+      else if (!geminiOk) throw new HttpError(503, 'ai_unavailable', 'The AI could not answer.');
     }
   } else if (!geminiOk) {
     throw new HttpError(503, overBudget ? 'budget_used' : 'ai_unavailable');

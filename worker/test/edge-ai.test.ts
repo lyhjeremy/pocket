@@ -299,3 +299,16 @@ describe('paperwork contact filter and scam rules', () => {
     }
   });
 });
+
+describe('Cloudflare allowance used up', () => {
+  it('reports budget_used, so people are told when it resets', async () => {
+    const { runTask } = await import('../src/ai');
+    const { t1OutputSchema } = await import('../../shared/src/schemas');
+    const env = {
+      AI_MODE: 'live',
+      AI: { run: async () => { throw new Error('4006: you have used up your daily free allocation of 10,000 neurons'); } },
+      DB: { prepare: () => ({ bind: () => ({ first: async () => ({ n: 0 }), run: async () => ({}) }) }) },
+    } as never;
+    await expect(runTask(env, { task: 'T1', system: 's', user: 'u', schema: t1OutputSchema as never, mock: () => ({}) as never, allowGemini: false })).rejects.toMatchObject({ code: 'budget_used' });
+  });
+});
