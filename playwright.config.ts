@@ -16,7 +16,7 @@ export default defineConfig({
   ],
   webServer: [
     {
-      command: 'cd worker && WRANGLER_SEND_METRICS=false npx wrangler d1 migrations apply pocket --local --persist-to .wrangler/e2e && npx wrangler dev --port 8788 --ip 127.0.0.1 --inspector-port 9330 --persist-to .wrangler/e2e --var AI_MODE:mock --var TEST_NO_LIMITS:1 --var DEV_ROUTES:0 --var ALLOWED_ORIGINS:http://localhost:5174',
+      command: 'cd worker && WRANGLER_SEND_METRICS=false npx wrangler d1 migrations apply pocket-test -c wrangler.test.toml --local --persist-to .wrangler/e2e && WRANGLER_SEND_METRICS=false npx wrangler dev -c wrangler.test.toml --port 8788 --ip 127.0.0.1 --inspector-port 9330 --persist-to .wrangler/e2e --var AI_MODE:mock --var TEST_NO_LIMITS:1 --var DEV_ROUTES:0 --var ALLOWED_ORIGINS:http://localhost:5174',
       url: 'http://127.0.0.1:8788/api/health',
       reuseExistingServer: true,
       timeout: 120_000,
