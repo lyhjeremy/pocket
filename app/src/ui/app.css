@@ -83,6 +83,8 @@ mark { background: color-mix(in oklab, var(--color-accent) 60%, transparent); co
   .lang { margin-left: auto; }
   .bottom-tabs { display: flex; position: sticky; bottom: 0; margin-top: auto; z-index: var(--z-sticky-nav); background: var(--grain), var(--color-paper-2); clip-path: var(--torn-top); padding: var(--space-sm) var(--space-xs) calc(var(--space-xs) + env(safe-area-inset-bottom)); justify-content: space-around; filter: var(--shadow-paper); }
   .bottom-tabs .tab { flex: 1; justify-content: center; min-height: 44px; }
+  /* Keeps buttons and focused fields that are scrolled into view clear of the bottom tab bar. */
+  html { scroll-padding-bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
 }
 
 main { flex: 1; width: 100%; max-width: var(--app-width); margin-inline: auto; padding: var(--space-xl) var(--space-md) var(--space-2xl); }
