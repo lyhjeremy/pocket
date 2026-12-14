@@ -250,7 +250,7 @@
   "kind": "subscription",
   "yearly_possible": false,
   "cancel_method": "google",
-  "cancel_url": "https://support.google.com/youtubetv/answer/7128580",
+  "cancel_url": "https://support.google.com/youtubetv",
   "cancel_steps": {
    "en": [
     "Sign in to the Google account that pays for YouTube TV.",
@@ -268,7 +268,7 @@
     "确认账户上显示了结束日期。"
    ]
   },
-  "source_url": "https://support.google.com/youtubetv/answer/7128580",
+  "source_url": "https://support.google.com/youtubetv",
   "checked_on": "2026-12-14"
  },
  {
@@ -316,25 +316,25 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "web",
-  "cancel_url": "https://help.espnplus.com/",
+  "cancel_url": "https://plus.espn.com/",
   "cancel_steps": {
    "en": [
     "Sign in to your ESPN+ account on the web.",
-    "Open help.espnplus.com and find the page about cancelling.",
+    "Open plus.espn.com and find the page about cancelling.",
     "Cancel there and keep the confirmation email."
    ],
    "zh-Hant": [
     "在網頁登入你的 ESPN+ 帳戶。",
-    "打開 help.espnplus.com，找到取消訂閱的頁面。",
+    "打開 plus.espn.com，找到取消訂閱的頁面。",
     "在那裏取消，並保留確認電郵。"
    ],
    "zh-Hans": [
     "在网页登录你的 ESPN+ 账户。",
-    "打开 help.espnplus.com，找到取消订阅的页面。",
+    "打开 plus.espn.com，找到取消订阅的页面。",
     "在那里取消，并保留确认邮件。"
    ]
   },
-  "source_url": "https://help.espnplus.com/",
+  "source_url": "https://plus.espn.com/",
   "checked_on": "2026-12-14"
  },
  {
@@ -415,25 +415,25 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "web",
-  "cancel_url": "https://www.starz.com/us/en/faq",
+  "cancel_url": "https://support.starz.com/",
   "cancel_steps": {
    "en": [
     "Sign in to your Starz account on the web.",
-    "Open www.starz.com and find the page about cancelling.",
+    "Open support.starz.com and find the page about cancelling.",
     "Cancel there and keep the confirmation email."
    ],
    "zh-Hant": [
     "在網頁登入你的 Starz 帳戶。",
-    "打開 www.starz.com，找到取消訂閱的頁面。",
+    "打開 support.starz.com，找到取消訂閱的頁面。",
     "在那裏取消，並保留確認電郵。"
    ],
    "zh-Hans": [
     "在网页登录你的 Starz 账户。",
-    "打开 www.starz.com，找到取消订阅的页面。",
+    "打开 support.starz.com，找到取消订阅的页面。",
     "在那里取消，并保留确认邮件。"
    ]
   },
-  "source_url": "https://www.starz.com/us/en/faq",
+  "source_url": "https://support.starz.com/",
   "checked_on": "2026-12-14"
  },
  {
@@ -1087,7 +1087,7 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "web",
-  "cancel_url": "https://support.microsoft.com/en-us/account-billing/cancel-a-microsoft-subscription-b1c8be5d-f1b6-4b5c-8f8f-8a7a1d0d55e5",
+  "cancel_url": "https://support.microsoft.com/",
   "cancel_steps": {
    "en": [
     "Sign in to your Microsoft 365 account on the web.",
@@ -1105,7 +1105,7 @@
     "在那里取消，并保留确认邮件。"
    ]
   },
-  "source_url": "https://support.microsoft.com/en-us/account-billing/cancel-a-microsoft-subscription-b1c8be5d-f1b6-4b5c-8f8f-8a7a1d0d55e5",
+  "source_url": "https://support.microsoft.com/",
   "checked_on": "2026-12-14"
  },
  {
@@ -1156,7 +1156,7 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "web",
-  "cancel_url": "https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-subscription/",
+  "cancel_url": "https://www.playstation.com/en-us/support/",
   "cancel_steps": {
    "en": [
     "Sign in to your PlayStation Plus account on the web.",
@@ -1174,7 +1174,7 @@
     "在那里取消，并保留确认邮件。"
    ]
   },
-  "source_url": "https://www.playstation.com/en-us/support/subscriptions/cancel-playstation-subscription/",
+  "source_url": "https://www.playstation.com/en-us/support/",
   "checked_on": "2026-12-14"
  },
  {
@@ -1255,7 +1255,7 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "web",
-  "cancel_url": "https://help.dropbox.com/plans/downgrade-dropbox-plans",
+  "cancel_url": "https://help.dropbox.com/",
   "cancel_steps": {
    "en": [
     "Sign in to your Dropbox account on the web.",
@@ -1273,7 +1273,7 @@
     "在那里取消，并保留确认邮件。"
    ]
   },
-  "source_url": "https://help.dropbox.com/plans/downgrade-dropbox-plans",
+  "source_url": "https://help.dropbox.com/",
   "checked_on": "2026-12-14"
  },
  {
@@ -1291,7 +1291,7 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "google",
-  "cancel_url": "https://support.google.com/googleone/answer/9140429",
+  "cancel_url": "https://support.google.com/googleone",
   "cancel_steps": {
    "en": [
     "Sign in to the Google account that pays for Google One.",
@@ -1309,7 +1309,7 @@
     "确认账户上显示了结束日期。"
    ]
   },
-  "source_url": "https://support.google.com/googleone/answer/9140429",
+  "source_url": "https://support.google.com/googleone",
   "checked_on": "2026-12-14"
  },
  {
@@ -2294,25 +2294,25 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "web",
-  "cancel_url": "https://help.uber.com/",
+  "cancel_url": "https://www.uber.com/us/en/help/",
   "cancel_steps": {
    "en": [
     "Sign in to your Uber One account on the web.",
-    "Open help.uber.com and find the page about cancelling.",
+    "Open www.uber.com and find the page about cancelling.",
     "Cancel there and keep the confirmation email."
    ],
    "zh-Hant": [
     "在網頁登入你的 Uber One 帳戶。",
-    "打開 help.uber.com，找到取消訂閱的頁面。",
+    "打開 www.uber.com，找到取消訂閱的頁面。",
     "在那裏取消，並保留確認電郵。"
    ],
    "zh-Hans": [
     "在网页登录你的 Uber One 账户。",
-    "打开 help.uber.com，找到取消订阅的页面。",
+    "打开 www.uber.com，找到取消订阅的页面。",
     "在那里取消，并保留确认邮件。"
    ]
   },
-  "source_url": "https://help.uber.com/",
+  "source_url": "https://www.uber.com/us/en/help/",
   "checked_on": "2026-12-14"
  },
  {
@@ -2362,25 +2362,25 @@
   "kind": "subscription",
   "yearly_possible": true,
   "cancel_method": "web",
-  "cancel_url": "https://customer-care.grubhub.com/",
+  "cancel_url": "https://www.grubhub.com/help",
   "cancel_steps": {
    "en": [
     "Sign in to your Grubhub+ account on the web.",
-    "Open customer-care.grubhub.com and find the page about cancelling.",
+    "Open www.grubhub.com and find the page about cancelling.",
     "Cancel there and keep the confirmation email."
    ],
    "zh-Hant": [
     "在網頁登入你的 Grubhub+ 帳戶。",
-    "打開 customer-care.grubhub.com，找到取消訂閱的頁面。",
+    "打開 www.grubhub.com，找到取消訂閱的頁面。",
     "在那裏取消，並保留確認電郵。"
    ],
    "zh-Hans": [
     "在网页登录你的 Grubhub+ 账户。",
-    "打开 customer-care.grubhub.com，找到取消订阅的页面。",
+    "打开 www.grubhub.com，找到取消订阅的页面。",
     "在那里取消，并保留确认邮件。"
    ]
   },
-  "source_url": "https://customer-care.grubhub.com/",
+  "source_url": "https://www.grubhub.com/help",
   "checked_on": "2026-12-14"
  },
  {

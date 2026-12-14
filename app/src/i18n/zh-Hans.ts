@@ -203,7 +203,7 @@ export const zhHans: Messages = {
   'subs.refunds': '退款',
   'subs.cancel_how': '怎样取消',
   'subs.cancel_none': 'Pocket 没有这项服务的取消步骤。请在你的账户设置里找，或联系该公司。',
-  'subs.cancel_source': '步骤来自 {host}，{date} 核对。',
+  'subs.cancel_source': '这是同类订阅的一般步骤。该公司的帮助页面在 {host}。',
   'subs.not_sub': '不是订阅',
   'subs.hidden': '已隐藏 {n} 项',
   'subs.export': '导出',

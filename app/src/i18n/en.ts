@@ -202,7 +202,7 @@ export const en = {
   'subs.refunds': 'Refunds',
   'subs.cancel_how': 'How to cancel',
   'subs.cancel_none': 'Pocket does not have cancel steps for this service. Look for it in your account settings, or contact the company.',
-  'subs.cancel_source': 'Steps from {host}, checked {date}.',
+  'subs.cancel_source': 'General steps for services you sign up for this way. The company help page is on {host}.',
   'subs.not_sub': 'Not a subscription',
   'subs.hidden': '{n} hidden',
   'subs.export': 'Export',

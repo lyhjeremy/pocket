@@ -1,0 +1,445 @@
+{
+ "checked_on": "2026-12-14",
+ "results": [
+  {
+   "url": "https://customercenter.wsj.com/",
+   "status": 200,
+   "final": "https://customercenter.wsj.com/public"
+  },
+  {
+   "url": "https://customerservice.costco.com/",
+   "status": 200,
+   "final": "https://customerservice.costco.com/"
+  },
+  {
+   "url": "https://docs.github.com/en/billing",
+   "status": 200,
+   "final": "https://docs.github.com/en/billing"
+  },
+  {
+   "url": "https://en-americas-support.nintendo.com/",
+   "status": 200,
+   "final": "https://en-americas-support.nintendo.com/"
+  },
+  {
+   "url": "https://help.audible.com/",
+   "status": 200,
+   "final": "https://www.audible.com/help"
+  },
+  {
+   "url": "https://help.classpass.com/",
+   "status": 200,
+   "final": "https://help.classpass.com/hc/en-us"
+  },
+  {
+   "url": "https://help.crunchyroll.com/",
+   "status": 200,
+   "final": "https://help.crunchyroll.com/"
+  },
+  {
+   "url": "https://help.discoveryplus.com/",
+   "status": 200,
+   "final": "https://help.discoveryplus.com/hc/en-us"
+  },
+  {
+   "url": "https://help.disneyplus.com/article/disneyplus-cancel-subscription",
+   "status": 200,
+   "final": "https://help.disneyplus.com/article/disneyplus-cancel-subscription"
+  },
+  {
+   "url": "https://help.doordash.com/",
+   "status": 200,
+   "final": "https://help.doordash.com/en-us"
+  },
+  {
+   "url": "https://help.dropbox.com/",
+   "status": 200,
+   "final": "https://help.dropbox.com/"
+  },
+  {
+   "url": "https://help.headspace.com/",
+   "status": 200,
+   "final": "https://help.headspace.com/hc/en-us"
+  },
+  {
+   "url": "https://help.hulu.com/article/hulu-cancel-subscription",
+   "status": 200,
+   "final": "https://help.hulu.com/article/hulu-cancel-subscription"
+  },
+  {
+   "url": "https://help.kkbox.com/",
+   "status": 200,
+   "final": "https://help.kkbox.com/tw/zh-tw"
+  },
+  {
+   "url": "https://help.max.com/",
+   "status": 200,
+   "final": "https://help.hbomax.com/us/Home/Index"
+  },
+  {
+   "url": "https://help.medium.com/",
+   "status": 200,
+   "final": "https://help.medium.com/hc/en-us"
+  },
+  {
+   "url": "https://help.netflix.com/en/node/407",
+   "status": 200,
+   "final": "https://help.netflix.com/en/node/407"
+  },
+  {
+   "url": "https://help.nytimes.com/hc/en-us",
+   "status": 200,
+   "final": "https://help.nytimes.com/"
+  },
+  {
+   "url": "https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-plus-subscription",
+   "status": 200,
+   "final": "https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subscription"
+  },
+  {
+   "url": "https://help.pandora.com/",
+   "status": 200,
+   "final": "https://help.pandora.com/s/?language=en_US"
+  },
+  {
+   "url": "https://help.paramountplus.com/",
+   "status": 200,
+   "final": "https://help.paramountplus.com/s/"
+  },
+  {
+   "url": "https://helpcenter.washingtonpost.com/",
+   "status": 200,
+   "final": "https://helpcenter.washingtonpost.com/hc/en-us"
+  },
+  {
+   "url": "https://helpx.adobe.com/manage-account/using/cancel-subscription.html",
+   "status": 403,
+   "final": null
+  },
+  {
+   "url": "https://membership.latimes.com/",
+   "status": 200,
+   "final": "https://membership.latimes.com/"
+  },
+  {
+   "url": "https://myaccount.economist.com/",
+   "status": 200,
+   "final": "https://myaccount.economist.com/s/"
+  },
+  {
+   "url": "https://plus.espn.com/",
+   "status": 200,
+   "final": "https://plus.espn.com/"
+  },
+  {
+   "url": "https://support.1password.com/",
+   "status": 200,
+   "final": "https://support.1password.com/"
+  },
+  {
+   "url": "https://support.apple.com/en-us/118428",
+   "status": 200,
+   "final": "https://support.apple.com/en-us/118428"
+  },
+  {
+   "url": "https://support.calm.com/",
+   "status": 200,
+   "final": "https://support.calm.com/hc/en-us"
+  },
+  {
+   "url": "https://support.duolingo.com/",
+   "status": 200,
+   "final": "https://www.duolingo.com/help"
+  },
+  {
+   "url": "https://support.fubo.tv/",
+   "status": 200,
+   "final": "https://support.fubo.tv/hc/en-us"
+  },
+  {
+   "url": "https://support.google.com/fi",
+   "status": 200,
+   "final": "https://support.google.com/fi"
+  },
+  {
+   "url": "https://support.google.com/googleone",
+   "status": 200,
+   "final": "https://support.google.com/googleone"
+  },
+  {
+   "url": "https://support.google.com/youtube/answer/6308278",
+   "status": 200,
+   "final": "https://support.google.com/youtube/answer/6308278"
+  },
+  {
+   "url": "https://support.google.com/youtubetv",
+   "status": 200,
+   "final": "https://support.google.com/youtubetv"
+  },
+  {
+   "url": "https://support.grammarly.com/",
+   "status": 200,
+   "final": "https://support.grammarly.com/hc/en-us"
+  },
+  {
+   "url": "https://support.microsoft.com/",
+   "status": 200,
+   "final": "https://support.microsoft.com/en-us/"
+  },
+  {
+   "url": "https://support.nordvpn.com/",
+   "status": 200,
+   "final": "https://support.nordvpn.com/hc/en-us"
+  },
+  {
+   "url": "https://support.norton.com/",
+   "status": 200,
+   "final": "https://support.norton.com/sp/en/us/home/current/help-center"
+  },
+  {
+   "url": "https://support.onepeloton.com/",
+   "status": 200,
+   "final": "https://support.onepeloton.com/s/?language=en_US"
+  },
+  {
+   "url": "https://support.patreon.com/",
+   "status": 200,
+   "final": "https://support.patreon.com/hc/en-us"
+  },
+  {
+   "url": "https://support.ring.com/",
+   "status": 200,
+   "final": "https://ring.com/support"
+  },
+  {
+   "url": "https://support.spotify.com/us/article/cancel-premium/",
+   "status": 200,
+   "final": "https://support.spotify.com/us/article/cancel-premium/"
+  },
+  {
+   "url": "https://support.starz.com/",
+   "status": 200,
+   "final": "https://support.starz.com/"
+  },
+  {
+   "url": "https://support.strava.com/",
+   "status": 200,
+   "final": "https://support.strava.com/en-us/"
+  },
+  {
+   "url": "https://support.tidal.com/",
+   "status": 200,
+   "final": "https://support.tidal.com/hc/en-us"
+  },
+  {
+   "url": "https://support.viki.com/",
+   "status": 200,
+   "final": "https://support.viki.com/hc/en-us"
+  },
+  {
+   "url": "https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscriptions",
+   "status": 200,
+   "final": "https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscriptions"
+  },
+  {
+   "url": "https://support.zoom.com/",
+   "status": 200,
+   "final": "https://support.zoom.com/hc"
+  },
+  {
+   "url": "https://wetv.vip/",
+   "status": 200,
+   "final": "https://wetv.vip/en?__cv=2"
+  },
+  {
+   "url": "https://www.24hourfitness.com/",
+   "status": 200,
+   "final": "https://www.24hourfitness.com/"
+  },
+  {
+   "url": "https://www.amazon.com/kindle-dbs/ku/ku-central",
+   "status": 200,
+   "final": "https://www.amazon.com/ax/claim?arb=ffe6b9cc-109a-4539-b456-74520adfcdae"
+  },
+  {
+   "url": "https://www.amazon.com/mc",
+   "status": 200,
+   "final": "https://www.amazon.com/ax/claim?arb=0d020d6d-4df8-4377-8444-00252d15d4fc"
+  },
+  {
+   "url": "https://www.amazon.com/music/settings",
+   "status": 200,
+   "final": "https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%3A443%2Fmusic%2Fsettings&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=amzn_webamp_us&openid.mode=checkid_setup&language=en_US&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&pageId=amzn_music_webplayer_with_tou&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0"
+  },
+  {
+   "url": "https://www.amcplus.com/faq",
+   "status": 200,
+   "final": "https://watch.amcplus.com/home"
+  },
+  {
+   "url": "https://www.att.com/support/contact-us/",
+   "status": 200,
+   "final": "https://www.att.com/support/contact-us/"
+  },
+  {
+   "url": "https://www.britbox.com/us/help",
+   "status": 200,
+   "final": "https://www.britbox.com/us/help"
+  },
+  {
+   "url": "https://www.canva.com/help/",
+   "status": 403,
+   "final": null
+  },
+  {
+   "url": "https://www.expressvpn.com/support/",
+   "status": 200,
+   "final": "https://www.expressvpn.com/support/"
+  },
+  {
+   "url": "https://www.geico.com/contact-us/",
+   "status": 200,
+   "final": "https://www.geico.com/contact-us/"
+  },
+  {
+   "url": "https://www.grubhub.com/help",
+   "status": 200,
+   "final": "https://www.grubhub.com/help/contact-us"
+  },
+  {
+   "url": "https://www.hellofresh.com/about/faq",
+   "status": 200,
+   "final": "https://www.hellofresh.com/about/faq"
+  },
+  {
+   "url": "https://www.instacart.com/help",
+   "status": 200,
+   "final": "https://www.instacart.com/help"
+  },
+  {
+   "url": "https://www.iq.com/",
+   "status": 200,
+   "final": "https://www.iq.com/"
+  },
+  {
+   "url": "https://www.ladwp.com/",
+   "status": 200,
+   "final": "https://www.ladwp.com/"
+  },
+  {
+   "url": "https://www.lafitness.com/",
+   "status": 200,
+   "final": "https://www.lafitness.com/Pages/Default.aspx"
+  },
+  {
+   "url": "https://www.linkedin.com/help/linkedin/answer/a1338574",
+   "status": 200,
+   "final": "https://www.linkedin.com/help/linkedin/answer/a1338574"
+  },
+  {
+   "url": "https://www.mcafee.com/support/",
+   "status": 403,
+   "final": null
+  },
+  {
+   "url": "https://www.mintmobile.com/help/",
+   "status": 403,
+   "final": null
+  },
+  {
+   "url": "https://www.noom.com/support/",
+   "status": 200,
+   "final": "https://www.noom.com/support/"
+  },
+  {
+   "url": "https://www.notion.com/help",
+   "status": 200,
+   "final": "https://www.notion.com/help"
+  },
+  {
+   "url": "https://www.peacocktv.com/help",
+   "status": 200,
+   "final": "https://www.peacocktv.com/help"
+  },
+  {
+   "url": "https://www.planetfitness.com/about-planet-fitness/customer-service",
+   "status": 403,
+   "final": null
+  },
+  {
+   "url": "https://www.playstation.com/en-us/support/",
+   "status": 200,
+   "final": "https://www.playstation.com/en-us/support/"
+  },
+  {
+   "url": "https://www.progressive.com/contact-us/",
+   "status": 200,
+   "final": "https://www.progressive.com/contact-us/"
+  },
+  {
+   "url": "https://www.sce.com/",
+   "status": 200,
+   "final": "https://www.sce.com/"
+  },
+  {
+   "url": "https://www.siriusxm.com/support",
+   "status": 303,
+   "final": null
+  },
+  {
+   "url": "https://www.sling.com/help",
+   "status": 200,
+   "final": "https://www.sling.com/help/en"
+  },
+  {
+   "url": "https://www.socalgas.com/",
+   "status": 200,
+   "final": "https://www.socalgas.com/"
+  },
+  {
+   "url": "https://www.spectrum.net/contact-us",
+   "status": 200,
+   "final": "https://www.spectrum.net/contact-us"
+  },
+  {
+   "url": "https://www.statefarm.com/customer-care",
+   "status": 200,
+   "final": "https://www.statefarm.com/customer-care"
+  },
+  {
+   "url": "https://www.t-mobile.com/contact-us",
+   "status": 200,
+   "final": "https://www.t-mobile.com/contact-us"
+  },
+  {
+   "url": "https://www.tvbanywhere.com/",
+   "status": 200,
+   "final": "https://www.tvbanywhere.com:443/en/webtv"
+  },
+  {
+   "url": "https://www.uber.com/us/en/help/",
+   "status": 406,
+   "final": null
+  },
+  {
+   "url": "https://www.verizon.com/support/contact-us/",
+   "status": 200,
+   "final": "https://www.verizon.com/digital/nsa/nos/ui/ngd/contactus"
+  },
+  {
+   "url": "https://www.walmart.com/help",
+   "status": 200,
+   "final": "https://www.walmart.com/help"
+  },
+  {
+   "url": "https://www.xfinity.com/support/contact-us",
+   "status": 200,
+   "final": "https://www.xfinity.com/support/contact-us"
+  },
+  {
+   "url": "https://www.youku.com/",
+   "status": 200,
+   "final": "https://www.youku.com/ku/webhome"
+  }
+ ]
+}

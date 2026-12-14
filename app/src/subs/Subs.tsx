@@ -320,7 +320,7 @@ function SubList({ title, help, list, displayName, hide }: { title: string; help
                     {steps ? (
                       <>
                         <ol className="steps">{steps.map((x, i) => <li key={i}>{x}</li>)}</ol>
-                        <p className="help">{t('subs.cancel_source', { host: new URL(svc!.source_url).host, date: dateLong(svc!.checked_on, lang) })}</p>
+                        <p className="help">{t('subs.cancel_source', { host: new URL(svc!.source_url).host })}</p>
                       </>
                     ) : (
                       <p className="help">{t('subs.cancel_none')}</p>
