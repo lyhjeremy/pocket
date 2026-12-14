@@ -1,0 +1,19 @@
+{
+  "name": "@pocket/worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "vitest run",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@pocket/shared": "1.0.0",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "@cloudflare/workers-types": "^5.20261211.1",
+    "wrangler": "^4.124.0"
+  }
+}

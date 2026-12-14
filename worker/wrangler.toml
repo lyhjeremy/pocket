@@ -1,0 +1,34 @@
+name = "pocket-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+ALLOWED_ORIGINS = "https://lyhjeremy.com"
+MODEL_PARSE = "@cf/qwen/qwen3-30b-a3b-fp8"
+MODEL_NAME = "@cf/qwen/qwen3-30b-a3b-fp8"
+MODEL_EXPLAIN = "@cf/qwen/qwen3-30b-a3b-fp8"
+GEMINI_MODEL = "gemini-flash-latest"
+AI_MODE = "live"
+DEV_ROUTES = "0"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pocket"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[ai]
+binding = "AI"
+
+[[ratelimits]]
+name = "BURST"
+namespace_id = "4401"
+simple = { limit = 20, period = 60 }
+
+[triggers]
+crons = ["0 9 * * *"]
+
+[observability]
+enabled = true

@@ -1,0 +1,19 @@
+# Test-only config: no AI binding (mock mode), local D1.
+name = "pocket-api-test"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://lyhjeremy.com,http://localhost:5173"
+MODEL_PARSE = "@cf/qwen/qwen3-30b-a3b-fp8"
+MODEL_NAME = "@cf/qwen/qwen3-30b-a3b-fp8"
+MODEL_EXPLAIN = "@cf/qwen/qwen3-30b-a3b-fp8"
+GEMINI_MODEL = "gemini-flash-latest"
+AI_MODE = "mock"
+DEV_ROUTES = "0"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pocket-test"
+database_id = "00000000-0000-0000-0000-000000000001"
+migrations_dir = "migrations"

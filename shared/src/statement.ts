@@ -34,7 +34,7 @@ export interface ParseResult {
 /** Decodes bytes as UTF-8 (BOM allowed), falling back to Windows-1252 when UTF-8 is not valid. */
 export function decodeBytes(bytes: Uint8Array): string {
   try {
-    return new TextDecoder('utf-8', { fatal: true }).decode(bytes).replace(/^﻿/, '');
+    return new TextDecoder('utf-8', { fatal: true, ignoreBOM: false }).decode(bytes).replace(/^﻿/, '');
   } catch {
     return new TextDecoder('windows-1252').decode(bytes);
   }
